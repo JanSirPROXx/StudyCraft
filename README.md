@@ -34,7 +34,6 @@ Deck aufgebaut ist und wie man den Katalog neu erzeugt, steht in [`Discover/READ
 | Pubquiz – Edition 1 | Deutsch | 101 | Knifflige Fragen in neun Kategorien, jede Woche eine neue Edition |
 | Pubquiz – Edition 2 | Deutsch | 102 | Die zweite Woche, wieder neun Kategorien |
 | Geschichte und Erfindungen | Deutsch | 149 | Römisches Reich bis 2026, Revolutionen, Erfindungen und Zufallsentdeckungen |
-| Economics 2026 | Deutsch | 48 | Zinsen, Inflation, Gold, Öl, Zölle und Schweizer Wirtschaft im Jahr 2026 |
 
 ## Lernordner
 

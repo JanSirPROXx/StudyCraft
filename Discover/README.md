@@ -74,7 +74,7 @@ unsicheren Pfaden (`..`, absolute Pfade, versteckte Dateien) oder anderen Dateit
 | `gen_photo_decks.py` | Sehenswürdigkeiten der Welt und Seltene Tiere (Daten in `landmarks_data.py`, `animals_data.py`; Fotos über `wmphotos.py`) |
 | `gen_flags.py` | Flaggen der Welt (Bilder von flagcdn.com, Namen in `countries_de.py`) |
 | `gen_cs.py` | 100 Computer Science Questions |
-| `gen_text_decks.py` | Pubquiz-Editionen, Geschichte und Erfindungen, Economics 2026 (Daten in `pubquiz_NN.py`, `history_data.py`, `economics_data.py`) |
+| `gen_text_decks.py` | Pubquiz-Editionen, Geschichte und Erfindungen (Daten in `pubquiz_NN.py`, `history_data.py`) |
 | `gen_thumbnails.py` | Vorschaubilder |
 | `new_pubquiz_edition.py` | legt eine neue Pubquiz-Woche an |
 | `build_catalog.py` | `catalog.json` |

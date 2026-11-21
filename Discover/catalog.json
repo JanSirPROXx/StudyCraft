@@ -1054,33 +1054,6 @@
    ]
   },
   {
-   "id": "economics-2026",
-   "title": "Economics 2026",
-   "subtitle": "Zinsen, Inflation, Gold, Öl und Zölle: die Wirtschaft im Jahr 2026",
-   "description": "Was hat die Wirtschaft 2026 bewegt? Leitzinsen von SNB, Fed und EZB, Inflation, Goldpreis, Ölpreis und Iran-Krieg, Zölle und das Urteil des Supreme Court, die 13. AHV-Rente und mehr. Mit Datumsangaben, damit du weisst, wie aktuell eine Zahl ist.",
-   "language": "de",
-   "tags": [
-    "Wirtschaft",
-    "Finanzen",
-    "Aktuell",
-    "Schweiz",
-    "2026"
-   ],
-   "cardCount": 48,
-   "thumbnail": "thumbnail.jpg",
-   "folderName": "Economics 2026",
-   "revision": 1,
-   "size": 9039,
-   "files": [
-    "Handel und Zölle/Fragen.md",
-    "Inflation und Preise/Fragen.md",
-    "Konjunktur und Märkte/Fragen.md",
-    "Notenbanken und Zinsen/Fragen.md",
-    "Rohstoffe und Energie/Fragen.md",
-    "Schweizer Wirtschaft/Fragen.md"
-   ]
-  },
-  {
    "id": "pubquiz-edition-02",
    "title": "Pubquiz – Edition 2",
    "subtitle": "Knifflige Fragen aus allen Gebieten, jede Woche neu",
