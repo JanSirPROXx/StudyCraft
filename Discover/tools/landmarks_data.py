@@ -1,0 +1,100 @@
+"""Landmarks: (Wikipedia title, slug, German name, country, place, short fact). Continent is the section key."""
+
+EUROPA = [
+    ("Sagrada_Família", "sagrada-familia", "Sagrada Família", "Spanien", "Barcelona", "Der Bau der Basilika von Antoni Gaudí begann 1882 und dauert bis heute an."),
+    ("Alhambra", "alhambra", "Alhambra", "Spanien", "Granada", "Maurische Palaststadt auf einem Hügel, hauptsächlich im 13. und 14. Jahrhundert erbaut."),
+    ("Mont-Saint-Michel", "mont-saint-michel", "Mont-Saint-Michel", "Frankreich", "Normandie", "Klosterinsel, die bei Flut vom Meer umschlossen wird."),
+    ("Pont_du_Gard", "pont-du-gard", "Pont du Gard", "Frankreich", "bei Nîmes (Okzitanien)", "Römisches Aquädukt aus dem 1. Jahrhundert n. Chr., rund 49 m hoch."),
+    ("Neuschwanstein_Castle", "neuschwanstein", "Schloss Neuschwanstein", "Deutschland", "Schwangau (Bayern)", "König Ludwig II. liess es ab 1869 bauen; es diente als Vorbild für Disneys Märchenschloss."),
+    ("Cologne_Cathedral", "koelner-dom", "Kölner Dom", "Deutschland", "Köln", "Die Bauzeit zog sich von 1248 bis 1880 hin."),
+    ("Brandenburg_Gate", "brandenburger-tor", "Brandenburger Tor", "Deutschland", "Berlin", "Klassizistisches Stadttor, 1791 vollendet."),
+    ("Colosseum", "kolosseum", "Kolosseum", "Italien", "Rom", "Das grösste römische Amphitheater, um 80 n. Chr. eröffnet."),
+    ("Leaning_Tower_of_Pisa", "schiefer-turm-pisa", "Schiefer Turm von Pisa", "Italien", "Pisa", "Der Glockenturm begann sich schon während des Baus ab 1173 zu neigen."),
+    ("Alberobello", "alberobello", "Trulli von Alberobello", "Italien", "Apulien", "Kegeldachhäuser aus Trockenmauerwerk, UNESCO-Welterbe."),
+    ("Pompeii", "pompeji", "Pompeji", "Italien", "bei Neapel", "Die Stadt wurde 79 n. Chr. beim Ausbruch des Vesuvs unter Asche begraben."),
+    ("Meteora", "meteora", "Meteora-Klöster", "Griechenland", "Thessalien", "Klöster auf bis zu 400 m hohen Sandsteinfelsen."),
+    ("Acropolis_of_Athens", "akropolis", "Akropolis", "Griechenland", "Athen", "Der Parthenon wurde zwischen 447 und 432 v. Chr. gebaut."),
+    ("Hagia_Sophia", "hagia-sophia", "Hagia Sophia", "Türkei", "Istanbul", "537 als Kirche eingeweiht, später Moschee, dann Museum, seit 2020 wieder Moschee."),
+    ("Cappadocia", "kappadokien", "Kappadokien", "Türkei", "Zentralanatolien", "Landschaft mit Tuffsteinkegeln, den „Feenkaminen“, und Höhlenwohnungen."),
+    ("Pamukkale", "pamukkale", "Pamukkale", "Türkei", "Provinz Denizli", "Weisse Kalksinterterrassen, deren Name „Baumwollburg“ bedeutet."),
+    ("Stonehenge", "stonehenge", "Stonehenge", "England", "Wiltshire", "Steinkreis aus der Jungsteinzeit, entstanden vor rund 4500 bis 5000 Jahren."),
+    ("Giant's_Causeway", "giants-causeway", "Giant's Causeway", "Nordirland", "Grafschaft Antrim", "Rund 40 000 Basaltsäulen, die vor etwa 60 Millionen Jahren erstarrten."),
+    ("Cliffs_of_Moher", "cliffs-of-moher", "Cliffs of Moher", "Irland", "County Clare", "Steilklippen an der Atlantikküste, bis zu 214 m hoch."),
+    ("Tower_Bridge", "tower-bridge", "Tower Bridge", "England", "London", "Die Klappbrücke über die Themse wurde 1894 eröffnet."),
+    ("Hallstatt", "hallstatt", "Hallstatt", "Österreich", "Salzkammergut", "Ort am Hallstätter See, nach dem eine ganze Epoche der Eisenzeit benannt ist."),
+    ("Schönbrunn_Palace", "schoenbrunn", "Schloss Schönbrunn", "Österreich", "Wien", "Ehemalige Sommerresidenz der Habsburger."),
+    ("Charles_Bridge", "karlsbruecke", "Karlsbrücke", "Tschechien", "Prag", "Die Steinbrücke über die Moldau wurde 1357 begonnen."),
+    ("Bran_Castle", "schloss-bran", "Schloss Bran", "Rumänien", "bei Brașov (Siebenbürgen)", "Wird oft mit der Dracula-Legende in Verbindung gebracht."),
+    ("Saint_Basil's_Cathedral", "basilius-kathedrale", "Basilius-Kathedrale", "Russland", "Moskau", "Zwischen 1555 und 1561 am Roten Platz erbaut."),
+    ("Atomium", "atomium", "Atomium", "Belgien", "Brüssel", "Für die Weltausstellung 1958 gebaut; es stellt ein Eisenkristall 165-milliardenfach vergrössert dar."),
+    ("Geirangerfjord", "geirangerfjord", "Geirangerfjord", "Norwegen", "Møre og Romsdal", "Fjord mit Wasserfällen, UNESCO-Welterbe."),
+    ("Gullfoss", "gullfoss", "Gullfoss", "Island", "Fluss Hvítá (Golden Circle)", "Zweistufiger Wasserfall, der „Goldene Wasserfall“."),
+    ("Plitvice_Lakes_National_Park", "plitvicer-seen", "Plitvicer Seen", "Kroatien", "Lika", "16 Seen, die über Kalktuffbarrieren und Wasserfälle verbunden sind."),
+    ("Pena_Palace", "pena-palast", "Palácio da Pena", "Portugal", "Sintra", "Bunter romantischer Palast aus dem 19. Jahrhundert."),
+    ("Belém_Tower", "torre-de-belem", "Torre de Belém", "Portugal", "Lissabon", "Befestigter Turm am Tejo, 1515 bis 1521 gebaut."),
+    ("Stari_Most", "stari-most", "Stari Most", "Bosnien und Herzegowina", "Mostar", "Osmanische Bogenbrücke von 1566, im Krieg zerstört und 2004 wieder aufgebaut."),
+    ("Santorini", "santorini", "Santorin", "Griechenland", "Kykladen", "Inselgruppe um die Caldera eines Vulkans, der um 1600 v. Chr. ausbrach."),
+]
+
+ASIEN = [
+    ("Taj_Mahal", "taj-mahal", "Taj Mahal", "Indien", "Agra", "Mausoleum, das Shah Jahan von 1632 bis etwa 1653 für seine Frau bauen liess."),
+    ("Angkor_Wat", "angkor-wat", "Angkor Wat", "Kambodscha", "bei Siem Reap", "Tempelanlage aus dem 12. Jahrhundert, das grösste religiöse Bauwerk der Welt."),
+    ("Petra", "petra", "Petra", "Jordanien", "Wadi Musa", "Felsenstadt der Nabatäer, bekannt für die Fassade Al-Khazneh."),
+    ("Great_Wall_of_China", "chinesische-mauer", "Chinesische Mauer", "China", "Nordchina", "Die Mauern wurden über Jahrhunderte gebaut; der bekannteste Teil stammt aus der Ming-Zeit."),
+    ("Forbidden_City", "verbotene-stadt", "Verbotene Stadt", "China", "Peking", "Kaiserpalast, der 1420 fertiggestellt wurde."),
+    ("Terracotta_Army", "terrakotta-armee", "Terrakotta-Armee", "China", "Xi'an", "Tausende Tonfiguren im Grab des ersten Kaisers Qin Shihuangdi, um 210 v. Chr."),
+    ("Borobudur", "borobudur", "Borobudur", "Indonesien", "Java", "Buddhistischer Tempel aus dem 9. Jahrhundert, der grösste der Welt."),
+    ("Burj_Khalifa", "burj-khalifa", "Burj Khalifa", "Vereinigte Arabische Emirate", "Dubai", "Mit 828 m das höchste Gebäude der Welt (eröffnet 2010)."),
+    ("Petronas_Towers", "petronas-towers", "Petronas Towers", "Malaysia", "Kuala Lumpur", "452 m hohe Zwillingstürme, 1998 fertiggestellt."),
+    ("Fushimi_Inari-taisha", "fushimi-inari", "Fushimi-Inari-Taisha", "Japan", "Kyoto", "Schrein mit Tausenden roten Torii-Toren."),
+    ("Himeji_Castle", "himeji", "Burg Himeji", "Japan", "Präfektur Hyōgo", "Wegen ihrer weissen Mauern auch „Weisser Reiher“ genannt."),
+    ("Harmandir_Sahib", "goldener-tempel", "Goldener Tempel (Harmandir Sahib)", "Indien", "Amritsar", "Das wichtigste Heiligtum der Sikhs."),
+    ("Sigiriya", "sigiriya", "Sigiriya", "Sri Lanka", "Zentralprovinz", "Festung auf einem 180 m hohen Felsen aus dem 5. Jahrhundert."),
+    ("Ha_Long_Bay", "ha-long-bucht", "Ha-Long-Bucht", "Vietnam", "Provinz Quảng Ninh", "Rund 1600 Kalksteininseln im Golf von Tonkin."),
+    ("Zhangjiajie_National_Forest_Park", "zhangjiajie", "Zhangjiajie", "China", "Provinz Hunan", "Quarzsandstein-Säulen, die als Vorbild für die schwebenden Berge in „Avatar“ galten."),
+    ("Potala_Palace", "potala-palast", "Potala-Palast", "China (Tibet)", "Lhasa", "Ehemalige Winterresidenz der Dalai Lamas, im 17. Jahrhundert errichtet."),
+    ("Bagan", "bagan", "Bagan", "Myanmar", "Region Mandalay", "Ebene mit Tausenden Tempeln und Pagoden aus dem 11. bis 13. Jahrhundert."),
+    ("Registan", "registan", "Registan", "Usbekistan", "Samarkand", "Platz mit drei Medresen aus dem 15. und 17. Jahrhundert."),
+    ("Sheikh_Zayed_Grand_Mosque", "sheikh-zayed-moschee", "Scheich-Zayid-Moschee", "Vereinigte Arabische Emirate", "Abu Dhabi", "2007 eröffnet, mit über 80 Kuppeln."),
+]
+
+AFRIKA = [
+    ("Great_Pyramid_of_Giza", "cheops-pyramide", "Cheops-Pyramide", "Ägypten", "Gizeh", "Um 2560 v. Chr. erbaut, ursprünglich rund 146 m hoch."),
+    ("Abu_Simbel_temples", "abu-simbel", "Tempel von Abu Simbel", "Ägypten", "Nubien", "Felsentempel von Ramses II., in den 1960er-Jahren wegen des Assuan-Staudamms versetzt."),
+    ("Victoria_Falls", "victoriafaelle", "Victoriafälle", "Sambia / Simbabwe", "Sambesi", "Einer der grössten Wasserfälle der Erde, auf Lozi „der donnernde Rauch“."),
+    ("Table_Mountain", "tafelberg", "Tafelberg", "Südafrika", "Kapstadt", "Flacher Berg über der Stadt, oft von einer „Tischdecke“ aus Wolken bedeckt."),
+    ("Sossusvlei", "sossusvlei", "Sossusvlei", "Namibia", "Namib-Wüste", "Salz-Ton-Pfanne, umgeben von bis zu 300 m hohen roten Sanddünen."),
+    ("Rock-Hewn_Churches,_Lalibela", "lalibela", "Felsenkirchen von Lalibela", "Äthiopien", "Lalibela", "Elf Kirchen, im 12. und 13. Jahrhundert direkt aus dem Fels geschlagen."),
+    ("Great_Mosque_of_Djenné", "moschee-djenne", "Grosse Moschee von Djenné", "Mali", "Djenné", "Das grösste Lehmgebäude der Welt, jedes Jahr wird sie neu verputzt."),
+    ("Aït_Benhaddou", "ait-benhaddou", "Aït-Ben-Haddou", "Marokko", "Atlasgebirge", "Befestigtes Lehmdorf (Ksar), Kulisse für viele Filme."),
+    ("Chefchaouen", "chefchaouen", "Chefchaouen", "Marokko", "Rifgebirge", "Die Altstadt ist in Blautönen gestrichen."),
+    ("Mount_Kilimanjaro", "kilimandscharo", "Kilimandscharo", "Tansania", "Nordosten", "Mit 5895 m der höchste Berg Afrikas."),
+]
+
+AMERIKA = [
+    ("Machu_Picchu", "machu-picchu", "Machu Picchu", "Peru", "Anden bei Cusco", "Inka-Stadt aus dem 15. Jahrhundert auf rund 2430 m Höhe."),
+    ("Chichen_Itza", "chichen-itza", "Chichén Itzá", "Mexiko", "Halbinsel Yucatán", "Maya-Stadt mit der Stufenpyramide El Castillo."),
+    ("Christ_the_Redeemer_(statue)", "cristo-redentor", "Cristo Redentor", "Brasilien", "Rio de Janeiro", "Die 30 m hohe Christusstatue auf dem Corcovado wurde 1931 eingeweiht."),
+    ("Iguazu_Falls", "iguazu-faelle", "Iguazú-Wasserfälle", "Argentinien / Brasilien", "Grenzgebiet", "Rund 275 einzelne Fälle, darunter die „Teufelsschlucht“."),
+    ("Salar_de_Uyuni", "salar-de-uyuni", "Salar de Uyuni", "Bolivien", "Altiplano", "Die grösste Salzwüste der Erde, auf etwa 3650 m Höhe."),
+    ("Moai", "moai", "Moai", "Chile", "Osterinsel (Rapa Nui)", "Monumentale Steinfiguren, die zwischen etwa 1250 und 1500 entstanden."),
+    ("Grand_Canyon", "grand-canyon", "Grand Canyon", "USA", "Arizona", "Vom Colorado River gegrabene Schlucht, rund 446 km lang."),
+    ("Golden_Gate_Bridge", "golden-gate-bridge", "Golden Gate Bridge", "USA", "San Francisco", "Die Hängebrücke wurde 1937 eröffnet."),
+    ("Statue_of_Liberty", "freiheitsstatue", "Freiheitsstatue", "USA", "New York", "Geschenk Frankreichs, 1886 eingeweiht."),
+    ("Antelope_Canyon", "antelope-canyon", "Antelope Canyon", "USA", "Arizona (Page)", "Schlitzschlucht im Sandstein, die von Flutwasser geformt wird."),
+    ("CN_Tower", "cn-tower", "CN Tower", "Kanada", "Toronto", "Mit 553 m war er bei der Eröffnung 1976 das höchste freistehende Bauwerk der Welt."),
+    ("Torres_del_Paine_National_Park", "torres-del-paine", "Torres del Paine", "Chile", "Patagonien", "Granittürme in einem Nationalpark in Südpatagonien."),
+    ("Perito_Moreno_Glacier", "perito-moreno", "Perito-Moreno-Gletscher", "Argentinien", "Patagonien", "Einer der wenigen Gletscher, der trotz Klimawandel lange stabil blieb."),
+    ("Tikal", "tikal", "Tikal", "Guatemala", "Region Petén", "Maya-Stadt im Regenwald mit hohen Stufenpyramiden."),
+]
+
+OZEANIEN = [
+    ("Sydney_Opera_House", "sydney-opera-house", "Sydney Opera House", "Australien", "Sydney", "1973 eröffnet; der Architekt war Jørn Utzon."),
+    ("Uluru", "uluru", "Uluru (Ayers Rock)", "Australien", "Northern Territory", "Heiliger Felsen der Anangu, rund 348 m hoch."),
+    ("Milford_Sound", "milford-sound", "Milford Sound", "Neuseeland", "Fiordland (Südinsel)", "Fjord mit Wasserfällen und dem Mitre Peak."),
+    ("Great_Barrier_Reef", "great-barrier-reef", "Great Barrier Reef", "Australien", "Queensland", "Das grösste Korallenriffsystem der Erde, aus dem All sichtbar."),
+]
+
+SECTIONS = {
+    "Europa": EUROPA, "Asien": ASIEN, "Afrika": AFRIKA, "Amerika": AMERIKA, "Ozeanien": OZEANIEN,
+}

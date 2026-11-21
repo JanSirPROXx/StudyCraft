@@ -120,6 +120,16 @@ Computer scientist who invented the World Wide Web in 1989.
 
 _Photo: Summit, CC BY 4.0, via Wikimedia Commons_
 ===
+![[person-claude-shannon.jpg]]
+
+**Who is this?**
+---
+**Claude Shannon** (1916–2001)
+
+American mathematician and engineer, the father of information theory (“A Mathematical Theory of Communication”, 1948) and of the bit as a unit of information.
+
+_Photo: Public domain, via Wikimedia Commons_
+===
 ![[person-linus-torvalds.jpg]]
 
 **Who is this?**

@@ -1,0 +1,17 @@
+{
+  "order": 10,
+  "title": "Schweiz auf der Karte",
+  "subtitle": "Seen, Berge, Pässe und Orte auf der Karte finden",
+  "description": "Karten mit einem roten Punkt oder einem markierten See: Welcher See, welcher Berg, welcher Pass, welcher Ort ist es? Dazu Höhe, Kanton und eine Besonderheit. 25 Seen, 24 Berge, 20 Pässe und 53 Orte, auch die kleinen.",
+  "language": "de",
+  "tags": [
+    "Schweiz",
+    "Karten",
+    "Seen",
+    "Berge",
+    "Pässe"
+  ],
+  "folderName": "Schweiz auf der Karte",
+  "revision": 1,
+  "thumbnail": "thumbnail.jpg"
+}

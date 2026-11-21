@@ -188,6 +188,158 @@ def computer_science():
     save(img, "computer-science-100")
 
 
+def fit(path, w, h):
+    im = Image.open(path).convert("RGB")
+    r = max(w / im.width, h / im.height)
+    im = im.resize((int(im.width * r) + 1, int(im.height * r) + 1), Image.LANCZOS)
+    x, y = (im.width - w) // 2, (im.height - h) // 3
+    return im.crop((x, y, x + w, y + h))
+
+
+def rounded(im, radius):
+    mask = Image.new("L", im.size, 0)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, im.width - 1, im.height - 1], radius=radius, fill=255)
+    out = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    out.paste(im, (0, 0), mask)
+    return out
+
+
+def banner(img, height, color, strength=235):
+    img = img.convert("RGBA")
+    b = Image.new("RGBA", (TW, height), (0, 0, 0, 0))
+    bd = ImageDraw.Draw(b)
+    for y in range(height):
+        bd.line([(0, y), (TW, y)], fill=color + (int(strength * (y / height) ** 1.3),))
+    img.alpha_composite(b, (0, TH - height))
+    return img
+
+
+def flags_deck():
+    files = sorted(glob.glob(os.path.join(DECKS, "flaggen-der-welt", "Bilder", "*.png")))
+    pick = [f for f in files if os.path.basename(f)[7:9] in ("ch", "jp", "br", "za", "in", "ca", "au", "fr", "eg", "ke", "no", "ar", "kr", "tr", "pe", "nz", "mx", "it")]
+    img = gradient((14, 36, 74), (8, 16, 38)).convert("RGBA")
+    cw, chh, gap = 120, 80, 12
+    cols = 6
+    x0, y0 = (TW - (cols * cw + (cols - 1) * gap)) // 2, 20
+    for i, f in enumerate(pick[:18]):
+        fl = Image.open(f).convert("RGB")
+        fl = fl.resize((cw, int(cw * fl.height / fl.width)), Image.LANCZOS)
+        fl = fl.crop((0, max(0, (fl.height - chh) // 2), cw, max(0, (fl.height - chh) // 2) + min(chh, fl.height)))
+        tile = rounded(fl, 8)
+        x, y = x0 + (i % cols) * (cw + gap), y0 + (i // cols) * (chh + gap)
+        img.alpha_composite(tile, (x, y))
+    img = banner(img, 190, (6, 12, 30))
+    d = ImageDraw.Draw(img)
+    text_shadow(d, (36, TH - 112), "Flaggen der Welt", font(BOLD, 62), (255, 255, 255))
+    text_shadow(d, (38, TH - 44), "194 Länder erkennen", font(BOLD, 28), (255, 214, 102), offset=2)
+    save(img, "flaggen-der-welt")
+
+
+def photo_collage(deck_id, folder, title, subtitle, colors, circles=False):
+    files = sorted(glob.glob(os.path.join(DECKS, folder, "Bilder", "*.jpg")))
+    random.Random(11).shuffle(files)
+    img = gradient(*colors).convert("RGBA")
+    if circles:
+        d = ImageDraw.Draw(img, "RGBA")
+        slots = [(130, 150, 104), (300, 95, 84), (470, 170, 108), (650, 110, 90), (250, 300, 90), (420, 330, 80), (610, 310, 96), (60, 320, 62), (745, 240, 56)]
+        ring = [(255, 214, 102), (255, 255, 255), (120, 230, 150), (80, 200, 255)]
+        for i, (cx, cy, r) in enumerate(slots):
+            if i >= len(files):
+                break
+            p = fit(files[i], 2 * r, 2 * r)
+            mask = Image.new("L", (2 * r, 2 * r), 0)
+            ImageDraw.Draw(mask).ellipse([0, 0, 2 * r - 1, 2 * r - 1], fill=255)
+            d.ellipse([cx - r - 6, cy - r - 6, cx + r + 6, cy + r + 6], fill=ring[i % 4] + (255,))
+            img.paste(p, (cx - r, cy - r), mask)
+    else:
+        layout = [(24, 24, 380, 250), (420, 24, 356, 150), (420, 190, 168, 84), (608, 190, 168, 84), (24, 266, 250, 110), (290, 290, 486, 90)]
+        for i, (x, y, w, h) in enumerate(layout):
+            if i >= len(files):
+                break
+            img.alpha_composite(rounded(fit(files[i], w, h), 18), (x, y))
+    img = banner(img, 170, colors[1])
+    d = ImageDraw.Draw(img)
+    text_shadow(d, (36, TH - 106), title, font(BOLD, 56), (255, 255, 255))
+    text_shadow(d, (38, TH - 40), subtitle, font(BOLD, 26), (255, 226, 140), offset=2)
+    save(img, deck_id)
+
+
+def swiss_map_deck():
+    base = Image.open(os.path.join(DECKS, "schweiz-auf-der-karte", "Bilder", "see-05.png")).convert("RGB").resize((TW, TH * 4 // 3))
+    img = base.crop((0, 60, TW, 60 + TH)).convert("RGBA")
+    img = banner(img, 230, (170, 22, 14), 240)
+    d = ImageDraw.Draw(img)
+    r = 52
+    cx, cy = 620, 150
+    d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(255, 255, 255, 235))
+    d.polygon([(cx, cy + 46), (cx - 22, cy + 8), (cx + 22, cy + 8)], fill=(213, 43, 30, 255))
+    d.ellipse([cx - 22, cy - 34, cx + 22, cy + 10], fill=(213, 43, 30, 255))
+    d.ellipse([cx - 9, cy - 21, cx + 9, cy - 3], fill=(255, 255, 255, 255))
+    text_shadow(d, (36, TH - 130), "Schweiz auf der Karte", font(BOLD, 54), (255, 255, 255), shadow=(80, 0, 0, 120))
+    text_shadow(d, (38, TH - 60), "Seen, Berge, Pässe, Orte", font(BOLD, 30), (255, 232, 228), shadow=(80, 0, 0, 120), offset=2)
+    save(img, "schweiz-auf-der-karte")
+
+
+def history_deck():
+    img = gradient((92, 64, 38), (38, 24, 14))
+    d = ImageDraw.Draw(img, "RGBA")
+    serif = "/System/Library/Fonts/Supplemental/Georgia Bold.ttf"
+    if not os.path.exists(serif):
+        serif = BOLD
+    years = [("476", 34, 30, 70), ("1066", 330, 60, 84), ("1492", 560, 30, 78), ("1789", 60, 150, 92), ("1876", 360, 170, 74), ("1969", 560, 140, 96)]
+    for text, x, y, size in years:
+        d.text((x + 3, y + 3), text, font=font(serif, size), fill=(0, 0, 0, 90))
+        d.text((x, y), text, font=font(serif, size), fill=(236, 210, 150, 235))
+    img = banner(img, 190, (24, 14, 8))
+    d = ImageDraw.Draw(img)
+    text_shadow(d, (36, TH - 112), "Geschichte & Erfindungen", font(BOLD, 52), (255, 255, 255))
+    text_shadow(d, (38, TH - 44), "Wer, wann, wo?", font(BOLD, 28), (240, 200, 120), offset=2)
+    save(img, "geschichte-und-erfindungen")
+
+
+def economics_deck():
+    img = gradient((6, 40, 36), (4, 14, 20))
+    d = ImageDraw.Draw(img, "RGBA")
+    for gx in range(0, TW, 80):
+        d.line([(gx, 0), (gx, TH)], fill=(255, 255, 255, 14), width=1)
+    for gy in range(0, TH, 60):
+        d.line([(0, gy), (TW, gy)], fill=(255, 255, 255, 14), width=1)
+    rnd = random.Random(5)
+    pts, y = [], 250
+    for i in range(0, 13):
+        y += rnd.randint(-48, 40) - 8
+        pts.append((i * 66, max(40, min(300, y))))
+    d.line(pts, fill=(48, 209, 120, 255), width=5, joint="curve")
+    d.polygon(pts + [(pts[-1][0], TH), (0, TH)], fill=(48, 209, 120, 40))
+    for p in pts[::3]:
+        d.ellipse([p[0] - 7, p[1] - 7, p[0] + 7, p[1] + 7], fill=(255, 255, 255, 255), outline=(48, 209, 120, 255), width=3)
+    text_shadow(d, (440, 30), "2026", font(BOLD, 130), (255, 214, 102))
+    img = banner(img, 180, (4, 14, 20))
+    d = ImageDraw.Draw(img)
+    text_shadow(d, (36, TH - 108), "Economics 2026", font(BOLD, 62), (255, 255, 255))
+    text_shadow(d, (38, TH - 42), "Zinsen, Inflation, Gold, Öl, Zölle", font(BOLD, 26), (140, 235, 180), offset=2)
+    save(img, "economics-2026")
+
+
+def pubquiz(n):
+    img = gradient((88, 40, 150), (232, 98, 60))
+    d = ImageDraw.Draw(img, "RGBA")
+    for cx, cy, r, a in [(660, 120, 210, 40), (730, 360, 150, 30), (120, 400, 160, 25)]:
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(255, 255, 255, a))
+    f = font(BOLD, 330)
+    w = d.textlength("?", font=f)
+    d.text((630 - w / 2 + 6, 20 + 6), "?", font=f, fill=(0, 0, 0, 70))
+    d.text((630 - w / 2, 20), "?", font=f, fill=(255, 226, 140, 255))
+    text_shadow(d, (40, 70), "PUBQUIZ", font(BOLD, 96), (255, 255, 255))
+    d.rounded_rectangle([40, 200, 330, 270], radius=35, fill=(255, 255, 255, 255))
+    f2 = font(BOLD, 40)
+    t = f"Edition {n}"
+    d.text((185 - d.textlength(t, font=f2) / 2, 212), t, font=f2, fill=(88, 40, 150, 255))
+    text_shadow(d, (40, 330), "Knifflig, aber fair.", font(BOLD, 36), (255, 255, 255), offset=2)
+    text_shadow(d, (40, 380), "Jede Woche neu", font(BOLD, 30), (255, 226, 140), offset=2)
+    save(img, f"pubquiz-edition-{n:02d}")
+
+
 if __name__ == "__main__":
     only = set(sys.argv[1:])
     polys = None
@@ -206,3 +358,22 @@ if __name__ == "__main__":
         persons()
     if not only or "cs" in only:
         computer_science()
+    if not only or "flags" in only:
+        flags_deck()
+    if not only or "landmarks" in only:
+        photo_collage("sehenswuerdigkeiten-der-welt", "sehenswuerdigkeiten-der-welt", "Sehenswürdigkeiten", "der Welt: Foto sehen, Ort nennen", ((12, 62, 96), (8, 24, 48)))
+    if not only or "animals" in only:
+        photo_collage("seltene-tiere", "seltene-tiere", "Seltene Tiere", "Nicht die üblichen Verdächtigen", ((20, 92, 64), (8, 36, 28)), circles=True)
+    if not only or "swissmap" in only:
+        swiss_map_deck()
+    if not only or "history" in only:
+        history_deck()
+    if not only or "economics" in only:
+        economics_deck()
+    if not only or "pubquiz" in only:
+        import glob
+        nums = sorted(int(a) for a in only if a.isdigit())
+        if not nums:  # without a number: every edition that exists
+            nums = sorted(int(os.path.basename(f)[8:10]) for f in glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "pubquiz_[0-9][0-9].py")))
+        for n in nums:
+            pubquiz(n)

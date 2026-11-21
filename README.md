@@ -24,9 +24,17 @@ Deck aufgebaut ist und wie man den Katalog neu erzeugt, steht in [`Discover/READ
 |---|---|---|---|
 | Capitals of the World | Englisch | 194 | Land → Hauptstadt, nach Kontinenten |
 | Countries on the Map | Englisch | 194 | Leere Karte, ein Land ist markiert: Name nennen |
-| Schweiz – Allgemeinwissen | Deutsch | 344 | Kantonskarten, Wappen, Hauptorte, Einwohner, Geschichte, Politik, Geografie, Personen, Brauchtum, Essen, Rekorde |
-| Famous Persons | Englisch | 78 | Foto → Name, mit Lebensdaten und Kurzbeschreibung |
+| Famous Persons | Englisch | 79 | Foto → Name, mit Lebensdaten und Kurzbeschreibung |
 | 100 Computer Science Questions | Englisch | 100 | von leicht bis schwer |
+| Schweiz – Allgemeinwissen | Deutsch | 344 | Kantonskarten, Wappen, Hauptorte, Einwohner, Geschichte, Politik, Geografie, Personen, Brauchtum, Essen, Rekorde |
+| Schweiz auf der Karte | Deutsch | 122 | Seen, Berge, Pässe und Orte auf der Karte finden |
+| Flaggen der Welt | Deutsch | 194 | Flagge → Land, Hauptstadt, Kontinent |
+| Sehenswürdigkeiten der Welt | Deutsch | 75 | Foto → Name, Land und Ort |
+| Seltene Tiere | Deutsch | 42 | Foto → Name, lateinischer Name, Vorkommen |
+| Pubquiz – Edition 1 | Deutsch | 101 | Knifflige Fragen in neun Kategorien, jede Woche eine neue Edition |
+| Pubquiz – Edition 2 | Deutsch | 102 | Die zweite Woche, wieder neun Kategorien |
+| Geschichte und Erfindungen | Deutsch | 149 | Römisches Reich bis 2026, Revolutionen, Erfindungen und Zufallsentdeckungen |
+| Economics 2026 | Deutsch | 48 | Zinsen, Inflation, Gold, Öl, Zölle und Schweizer Wirtschaft im Jahr 2026 |
 
 ## Lernordner
 

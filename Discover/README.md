@@ -56,7 +56,7 @@ unsicheren Pfaden (`..`, absolute Pfade, versteckte Dateien) oder anderen Dateit
 ## Lizenzen und Quellen
 
 - Karten und Texte wurden für StudyCraft verfasst.
-- Landkarten sind aus [Natural Earth](https://www.naturalearthdata.com/) gezeichnet (gemeinfrei).
+- Landkarten sind aus [Natural Earth](https://www.naturalearthdata.com/) gezeichnet (gemeinfrei), die Seen der Schweiz-Karten stammen aus OpenStreetMap (© OpenStreetMap-Mitwirkende, ODbL). Flaggen: flagcdn.com.
 - Kantonswappen und Porträts stammen von Wikimedia Commons. Es werden nur gemeinfreie Bilder und solche unter
   Creative-Commons-Lizenzen (CC0, CC BY, CC BY-SA) verwendet; Urheber und Lizenz stehen im Deck in `Credits.md` bzw.
   `Bildnachweise.md` und auf den Karten.
@@ -69,10 +69,27 @@ unsicheren Pfaden (`..`, absolute Pfade, versteckte Dateien) oder anderen Dateit
 |---|---|
 | `gen_geography.py` | Capitals of the World, Countries on the Map (Karten aus Natural Earth, `ne_10m_admin_0_countries.geojson`) |
 | `gen_switzerland.py` | Schweiz – Allgemeinwissen (Kantonskarten aus `ne_10m_admin_1_states_provinces.geojson`, Wappen von Wikimedia) |
+| `gen_swiss_map.py` | Schweiz auf der Karte (Seen aus OpenStreetMap über die Overpass-API, `swissgeo.py`, Daten in `swiss_map_data.py`) |
 | `gen_persons.py` | Famous Persons (Wikipedia-Titelbilder mit Lizenzprüfung) |
+| `gen_photo_decks.py` | Sehenswürdigkeiten der Welt und Seltene Tiere (Daten in `landmarks_data.py`, `animals_data.py`; Fotos über `wmphotos.py`) |
+| `gen_flags.py` | Flaggen der Welt (Bilder von flagcdn.com, Namen in `countries_de.py`) |
 | `gen_cs.py` | 100 Computer Science Questions |
+| `gen_text_decks.py` | Pubquiz-Editionen, Geschichte und Erfindungen, Economics 2026 (Daten in `pubquiz_NN.py`, `history_data.py`, `economics_data.py`) |
 | `gen_thumbnails.py` | Vorschaubilder |
+| `new_pubquiz_edition.py` | legt eine neue Pubquiz-Woche an |
 | `build_catalog.py` | `catalog.json` |
+
+## Jede Woche eine Pubquiz-Edition
+
+```bash
+python3 -I Discover/tools/new_pubquiz_edition.py 2      # legt pubquiz_02.py und den Deck-Ordner an
+# Fragen in Discover/tools/pubquiz_02.py eintragen, dann:
+PUBQUIZ=pubquiz_02 python3 -I Discover/tools/gen_text_decks.py pubquiz
+python3 -I Discover/tools/gen_thumbnails.py pubquiz       # Vorschaubild (Nummer anpassen)
+python3 -I Discover/tools/build_catalog.py
+```
+
+Jede Edition ist ein eigenes Deck (die App aktualisiert bereits geladene Decks nicht), sie erscheint in „Entdecken“, sobald sie auf `main` liegt.
 
 Die Natural-Earth-Dateien liegen nicht im Repository; die Skripte lesen sie über die Umgebungsvariablen `NE_COUNTRIES` und
 `NE_ADMIN1`. Bilder von Wikimedia werden in `WM_CACHE` zwischengespeichert.

@@ -1,0 +1,16 @@
+{
+  "order": 7,
+  "title": "Flaggen der Welt",
+  "subtitle": "Alle 194 Länderflaggen, mit Hauptstadt und Kontinent",
+  "description": "Erkenne die Flagge, nenne das Land. Auf der Rückseite stehen die Hauptstadt und der Kontinent, bei verwechselbaren Flaggen auch ein Hinweis, worin sie sich unterscheiden (zum Beispiel Rumänien und der Tschad). Gegliedert nach Kontinenten.",
+  "language": "de",
+  "tags": [
+    "Flaggen",
+    "Geografie",
+    "Länder",
+    "Visual"
+  ],
+  "folderName": "Flaggen der Welt",
+  "revision": 1,
+  "thumbnail": "thumbnail.jpg"
+}

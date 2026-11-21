@@ -101,7 +101,7 @@ def pixel_extent(view, polys):
     return allp[:, 0].min(), allp[:, 1].min(), allp[:, 0].max(), allp[:, 1].max()
 
 
-def render(view, polys, targets, ring_if_small=True, line=1.2, fills=None, ring_px=48):
+def render(view, polys, targets, ring_if_small=True, line=1.2, fills=None, ring_px=48, pin=None):
     """polys: every polygon to draw as land. targets: set of keys highlighted."""
     img = Image.new("RGB", (W * SS, H * SS), SEA)
     d = ImageDraw.Draw(img)
@@ -153,6 +153,13 @@ def render(view, polys, targets, ring_if_small=True, line=1.2, fills=None, ring_
             cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
             r = 22 * SS
             d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=TARGET, width=3 * SS)
+    if pin is not None:  # a marker for a point: a ring with a dot in the middle
+        x, y = view.project(np.array([[pin[0] + (360 if view.wrap and pin[0] < 0 else 0), pin[1]]]))[0]
+        r = 16 * SS
+        d.ellipse([x - r, y - r, x + r, y + r], outline=(255, 255, 255), width=5 * SS)
+        d.ellipse([x - r, y - r, x + r, y + r], outline=TARGET, width=3 * SS)
+        r2 = 5 * SS
+        d.ellipse([x - r2, y - r2, x + r2, y + r2], fill=TARGET, outline=(255, 255, 255), width=2 * SS)
     out = img.resize((W, H), Image.LANCZOS)
     return out
 

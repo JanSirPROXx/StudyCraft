@@ -154,7 +154,7 @@ struct CreditsView: View {
         )
         block(
           "Landkarten",
-          "Die Länder- und Kantonskarten sind aus Natural Earth gezeichnet (gemeinfrei, naturalearthdata.com)."
+          "Die Länder- und Kantonskarten sind aus Natural Earth gezeichnet (gemeinfrei, naturalearthdata.com). Die Seen der Schweiz-Karten stammen von OpenStreetMap (© OpenStreetMap-Mitwirkende, ODbL). Flaggenbilder: flagcdn.com."
         )
         block(
           "Kantonswappen und Porträts",

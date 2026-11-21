@@ -18,6 +18,7 @@ PERSONS = [
     ("Ada_Lovelace", "Ada Lovelace", "1815–1852", SCI, "Wrote the first published algorithm intended for a machine, Babbage’s Analytical Engine."),
     ("Grace_Hopper", "Grace Hopper", "1906–1992", SCI, "Computer scientist and US Navy rear admiral who developed one of the first compilers and shaped COBOL."),
     ("Tim_Berners-Lee", "Tim Berners-Lee", "born 1955", SCI, "Computer scientist who invented the World Wide Web in 1989."),
+    ("Claude_Shannon", "Claude Shannon", "1916–2001", SCI, "American mathematician and engineer, the father of information theory (“A Mathematical Theory of Communication”, 1948) and of the bit as a unit of information."),
     ("Linus_Torvalds", "Linus Torvalds", "born 1969", SCI, "Finnish-American developer who created the Linux kernel and Git."),
     ("Sigmund_Freud", "Sigmund Freud", "1856–1939", SCI, "Austrian neurologist and founder of psychoanalysis."),
     ("Louis_Pasteur", "Louis Pasteur", "1822–1895", SCI, "French chemist and microbiologist who developed vaccines and pasteurization."),

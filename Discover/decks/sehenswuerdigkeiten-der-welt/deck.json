@@ -1,0 +1,16 @@
+{
+  "order": 8,
+  "title": "Sehenswürdigkeiten der Welt",
+  "subtitle": "Foto sehen, Namen und Ort nennen",
+  "description": "Von der Alhambra über Petra bis zum Salar de Uyuni: Jede Karte zeigt ein Foto, die Rückseite nennt Name, Land und Ort und eine Besonderheit. Bekannte und weniger bekannte Orte, nach Kontinenten sortiert. Die Fotos stammen von Wikimedia Commons.",
+  "language": "de",
+  "tags": [
+    "Reisen",
+    "Geografie",
+    "Sehenswürdigkeiten",
+    "Visual"
+  ],
+  "folderName": "Sehenswürdigkeiten der Welt",
+  "revision": 1,
+  "thumbnail": "thumbnail.jpg"
+}

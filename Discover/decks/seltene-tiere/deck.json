@@ -1,0 +1,16 @@
+{
+  "order": 9,
+  "title": "Seltene Tiere",
+  "subtitle": "Nicht die üblichen Verdächtigen: Foto, Name und Vorkommen",
+  "description": "Okapi, Schuhschnabel, Fingertier oder Grottenolm: Tiere, die nicht jeder kennt. Die Karte zeigt ein Foto, die Rückseite nennt den Namen, den lateinischen Namen, wo das Tier lebt und was es besonders macht. Die Fotos stammen von Wikimedia Commons.",
+  "language": "de",
+  "tags": [
+    "Tiere",
+    "Natur",
+    "Visual",
+    "Biologie"
+  ],
+  "folderName": "Seltene Tiere",
+  "revision": 1,
+  "thumbnail": "thumbnail.jpg"
+}

@@ -12,6 +12,7 @@ Photos from Wikimedia Commons (public domain or Creative Commons licences):
 - Ada Lovelace: https://commons.wikimedia.org/wiki/File:Ada_Lovelace_daguerreotype_by_Antoine_Claudet_1843_-_cropped.png (Public domain, Antoine Claudet)
 - Grace Hopper: https://commons.wikimedia.org/wiki/File:Commodore_Grace_M._Hopper,_USN_(covered)_head_and_shoulders_crop.jpg (Public domain, James S. Davis)
 - Tim Berners-Lee: https://commons.wikimedia.org/wiki/File:Tim_Berners-Lee_at_the_2025_Web_Summit_(Cropped).jpg (CC BY 4.0, Summit)
+- Claude Shannon: https://commons.wikimedia.org/wiki/File:C.E._Shannon._Tekniska_museet_43069_(2x3_crop).jpg (Public domain, Unknown photographer, Bell Telephone Laboratories)
 - Linus Torvalds: https://commons.wikimedia.org/wiki/File:LinuxCon_Europe_Linus_Torvalds_03_(cropped).jpg (CC BY-SA 4.0, Krd (photo)Von Sprat (crop/extraction))
 - Sigmund Freud: https://commons.wikimedia.org/wiki/File:Sigmund_Freud,_by_Max_Halberstadt_(cropped).jpg (Public domain, Max Halberstadt)
 - Louis Pasteur: https://commons.wikimedia.org/wiki/File:Louis_Pasteur,_foto_av_Paul_Nadar,_Crisco_edit.jpg (Public domain, Paul Nadar)
