@@ -1,6 +1,6 @@
 """Generates the deck "Famous Persons" from Wikipedia lead images with an acceptable licence.
 
-Usage: WM_CACHE=/some/dir python3 -I gen_persons.py
+Usage: WM_CACHE=/some/dir python3 -I gen_persons.py [2]   (2 = Edition 2 from persons_data_02.py)
 Only images that Wikimedia Commons lists as public domain, CC0, CC BY or CC BY-SA are used; the credit is
 written onto the answer side and into Credits.md.
 """
@@ -14,11 +14,16 @@ import urllib.parse
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from PIL import Image
-from persons_data import ART, PERSONS, POL, SCI, SPO
+from persons_data import ART, POL, SCI, SPO
 from wm import CACHE, clean, commons_info, fetch, get_json
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(HERE, "..", "decks", "famous-persons")
+if "2" in sys.argv[1:]:
+    from persons_data_02 import PERSONS
+    OUT = os.path.join(HERE, "..", "decks", "famous-persons-02")
+else:
+    from persons_data import PERSONS
+    OUT = os.path.join(HERE, "..", "decks", "famous-persons")
 OK = re.compile(r"^(public domain|pd[- ]|cc0|cc[- ]by|attribution|no restrictions)", re.I)
 
 

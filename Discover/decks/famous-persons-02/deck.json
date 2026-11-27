@@ -1,0 +1,18 @@
+{
+  "order": 5,
+  "title": "Famous Persons – Edition 2",
+  "subtitle": "Even more faces: scientists, rulers, artists and sports stars",
+  "description": "Who is this? More than 170 famous people, from Max Planck and Marie Antoinette to Michael Jackson and Reinhold Messner. Every card shows a photo or portrait; the back tells you the name, the years they lived and what they are known for. Photos come from Wikimedia Commons and carry their credits on the card.",
+  "language": "en",
+  "tags": [
+    "People",
+    "History",
+    "Science",
+    "Art",
+    "Sport",
+    "Visual"
+  ],
+  "folderName": "Famous Persons 2",
+  "revision": 1,
+  "thumbnail": "thumbnail.jpg"
+}

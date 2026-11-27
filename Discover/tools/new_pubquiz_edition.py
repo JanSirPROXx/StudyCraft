@@ -25,7 +25,7 @@ open(module, "w", encoding="utf-8").write(head + body)
 deck = os.path.join(HERE, "..", "decks", f"pubquiz-edition-{n:02d}")
 os.makedirs(deck, exist_ok=True)
 meta = dict(
-    order=20 + n, title=f"Pubquiz – Edition {n}", subtitle="Knifflige Fragen aus allen Gebieten, jede Woche neu",
+    order=11 + n, title=f"Pubquiz – Edition {n}", subtitle="Knifflige Fragen aus allen Gebieten, jede Woche neu",
     description="Neun Kategorien mit je rund zehn Fragen: Geografie, Geschichte, Wissenschaft, Natur, Essen, Kultur, Sport, Sprache und Schätzfragen. Nicht die ganz leichten, sondern die, bei denen am Tisch diskutiert wird.",
     language="de", tags=["Pubquiz", "Allgemeinwissen", "Quiz"], folderName=f"Pubquiz - Edition {n}", revision=1,
     thumbnail="thumbnail.jpg",

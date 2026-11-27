@@ -119,10 +119,10 @@ def switzerland(polys_admin1):
     save(img, "schweiz-allgemeinwissen")
 
 
-def persons():
-    files = sorted(glob.glob(os.path.join(DECKS, "famous-persons", "Bilder", "*.jpg")))
+def persons(deck="famous-persons", title="Famous Persons", colors=((53, 28, 96), (18, 12, 44))):
+    files = sorted(glob.glob(os.path.join(DECKS, deck, "Bilder", "*.jpg")))
     random.Random(7).shuffle(files)
-    img = gradient((53, 28, 96), (18, 12, 44))
+    img = gradient(*colors)
     d = ImageDraw.Draw(img, "RGBA")
     for _ in range(40):  # confetti dots
         x, y, r = random.randint(0, TW), random.randint(0, TH), random.randint(2, 5)
@@ -147,8 +147,8 @@ def persons():
     img = img.convert("RGBA")
     img.alpha_composite(banner, (0, TH - 150))
     d = ImageDraw.Draw(img)
-    text_shadow(d, (36, TH - 96), "Famous Persons", font(BOLD, 62), (255, 255, 255))
-    save(img, "famous-persons")
+    text_shadow(d, (36, TH - 96), title, font(BOLD, 62), (255, 255, 255))
+    save(img, deck)
 
 
 def computer_science():
@@ -321,8 +321,16 @@ def economics_deck():
     save(img, "economics-2026")
 
 
+PUBQUIZ_PALETTES = [  # one per edition from 3 on, so the editions are easy to tell apart in the list
+    ((20, 80, 160), (60, 200, 190)), ((150, 30, 80), (250, 150, 60)), ((20, 110, 80), (150, 210, 80)),
+    ((70, 50, 150), (220, 80, 160)), ((160, 60, 20), (240, 190, 60)), ((30, 60, 110), (110, 150, 230)),
+    ((110, 30, 120), (240, 110, 140)), ((10, 90, 110), (70, 190, 120)),
+]
+
+
 def pubquiz(n):
-    img = gradient((88, 40, 150), (232, 98, 60))
+    top, bottom = ((88, 40, 150), (232, 98, 60)) if n < 3 else PUBQUIZ_PALETTES[(n - 3) % len(PUBQUIZ_PALETTES)]
+    img = gradient(top, bottom)
     d = ImageDraw.Draw(img, "RGBA")
     for cx, cy, r, a in [(660, 120, 210, 40), (730, 360, 150, 30), (120, 400, 160, 25)]:
         d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(255, 255, 255, a))
@@ -334,7 +342,7 @@ def pubquiz(n):
     d.rounded_rectangle([40, 200, 330, 270], radius=35, fill=(255, 255, 255, 255))
     f2 = font(BOLD, 40)
     t = f"Edition {n}"
-    d.text((185 - d.textlength(t, font=f2) / 2, 212), t, font=f2, fill=(88, 40, 150, 255))
+    d.text((185 - d.textlength(t, font=f2) / 2, 212), t, font=f2, fill=top + (255,))
     text_shadow(d, (40, 330), "Knifflig, aber fair.", font(BOLD, 36), (255, 255, 255), offset=2)
     text_shadow(d, (40, 380), "Jede Woche neu", font(BOLD, 30), (255, 226, 140), offset=2)
     save(img, f"pubquiz-edition-{n:02d}")
@@ -356,6 +364,8 @@ if __name__ == "__main__":
         switzerland(cantons)
     if not only or "persons" in only:
         persons()
+    if not only or "persons2" in only:
+        persons("famous-persons-02", "Famous Persons 2", ((16, 66, 104), (8, 20, 48)))
     if not only or "cs" in only:
         computer_science()
     if not only or "flags" in only:

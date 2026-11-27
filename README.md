@@ -33,6 +33,14 @@ Deck aufgebaut ist und wie man den Katalog neu erzeugt, steht in [`Discover/READ
 | Seltene Tiere | Deutsch | 42 | Foto → Name, lateinischer Name, Vorkommen |
 | Pubquiz – Edition 1 | Deutsch | 101 | Knifflige Fragen in neun Kategorien, jede Woche eine neue Edition |
 | Pubquiz – Edition 2 | Deutsch | 102 | Die zweite Woche, wieder neun Kategorien |
+| Pubquiz – Edition 3 | Deutsch | 102 | Neue Woche, neue Fragen in neun Kategorien |
+| Pubquiz – Edition 4 | Deutsch | 102 | Neue Woche, neue Fragen in neun Kategorien |
+| Pubquiz – Edition 5 | Deutsch | 102 | Neue Woche, neue Fragen in neun Kategorien |
+| Pubquiz – Edition 6 | Deutsch | 102 | Neue Woche, neue Fragen in neun Kategorien |
+| Pubquiz – Edition 7 | Deutsch | 102 | Neue Woche, neue Fragen in neun Kategorien |
+| Pubquiz – Edition 8 | Deutsch | 102 | Neue Woche, neue Fragen in neun Kategorien |
+| Pubquiz – Edition 9 | Deutsch | 102 | Neue Woche, neue Fragen in neun Kategorien |
+| Pubquiz – Edition 10 | Deutsch | 102 | Neue Woche, neue Fragen in neun Kategorien |
 | Geschichte und Erfindungen | Deutsch | 149 | Römisches Reich bis 2026, Revolutionen, Erfindungen und Zufallsentdeckungen |
 
 ## Lernordner

@@ -4,9 +4,9 @@
 ---
 Rund **9 Millionen**.
 ===
-**Wie hoch ist der Eiffelturm inklusive Antenne?**
+**Wie hoch ist der Turm des Ulmer Münsters, des höchsten Kirchturms der Welt?**
 ---
-Rund **330 m**.
+Rund **161,5 m**.
 ===
 **Wie viele Tasten hat ein Standard-Klavier?**
 ---
@@ -16,9 +16,9 @@ Rund **330 m**.
 ---
 **193**.
 ===
-**Wie lange dauert ein Marstag, also eine Drehung des Mars?**
+**Wie viele Kilometer entspricht eine Seemeile?**
 ---
-Rund **24 Stunden und 37 Minuten**.
+**1,852 km**.
 ===
 **Wie lang ist ein Venustag (eine Drehung der Venus) in Erdtagen?**
 ---
