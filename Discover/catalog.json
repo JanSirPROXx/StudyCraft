@@ -26,7 +26,11 @@
     "North America/Capitals.md",
     "Oceania/Capitals.md",
     "South America/Capitals.md"
-   ]
+   ],
+   "categories": [
+    "geografie"
+   ],
+   "added": "2026-11-20"
   },
   {
    "id": "countries-on-the-map",
@@ -246,7 +250,11 @@
     "North America/Map Quiz.md",
     "Oceania/Map Quiz.md",
     "South America/Map Quiz.md"
-   ]
+   ],
+   "categories": [
+    "geografie"
+   ],
+   "added": "2026-11-20"
   },
   {
    "id": "schweiz-allgemeinwissen",
@@ -332,7 +340,12 @@
     "Persönlichkeiten/Karten.md",
     "Politik/Karten.md",
     "Zahlen und Rekorde/Karten.md"
-   ]
+   ],
+   "categories": [
+    "schweiz",
+    "quiz"
+   ],
+   "added": "2026-11-20"
   },
   {
    "id": "famous-persons",
@@ -438,7 +451,13 @@
     "Politics and History/Portraits.md",
     "Science and Technology/Portraits.md",
     "Sports and Exploration/Portraits.md"
-   ]
+   ],
+   "categories": [
+    "menschen"
+   ],
+   "series": "famous-persons",
+   "seriesOrder": 1,
+   "added": "2026-11-20"
   },
   {
    "id": "famous-persons-02",
@@ -637,7 +656,14 @@
     "Politics and History/Portraits.md",
     "Science and Technology/Portraits.md",
     "Sports and Exploration/Portraits.md"
-   ]
+   ],
+   "categories": [
+    "menschen"
+   ],
+   "series": "famous-persons",
+   "seriesOrder": 2,
+   "added": "2026-11-27",
+   "featured": true
   },
   {
    "id": "computer-science-100",
@@ -661,7 +687,11 @@
     "Level 1 - Easy/Questions.md",
     "Level 2 - Medium/Questions.md",
     "Level 3 - Hard/Questions.md"
-   ]
+   ],
+   "categories": [
+    "wissenschaft"
+   ],
+   "added": "2026-11-20"
   },
   {
    "id": "flaggen-der-welt",
@@ -882,7 +912,12 @@
     "Nordamerika/Flaggen.md",
     "Ozeanien/Flaggen.md",
     "Südamerika/Flaggen.md"
-   ]
+   ],
+   "categories": [
+    "geografie"
+   ],
+   "added": "2026-11-21",
+   "featured": true
   },
   {
    "id": "sehenswuerdigkeiten-der-welt",
@@ -980,7 +1015,11 @@
     "Bildnachweise.md",
     "Europa/Karten.md",
     "Ozeanien/Karten.md"
-   ]
+   ],
+   "categories": [
+    "geografie"
+   ],
+   "added": "2026-11-21"
   },
   {
    "id": "seltene-tiere",
@@ -1046,7 +1085,12 @@
     "Reptilien und Amphibien/Karten.md",
     "Säugetiere/Karten.md",
     "Vögel/Karten.md"
-   ]
+   ],
+   "categories": [
+    "natur"
+   ],
+   "added": "2026-11-21",
+   "featured": true
   },
   {
    "id": "schweiz-auf-der-karte",
@@ -1194,7 +1238,13 @@
     "Pässe/Karten.md",
     "Seen/Karten.md",
     "Städte und Orte/Karten.md"
-   ]
+   ],
+   "categories": [
+    "schweiz",
+    "geografie"
+   ],
+   "added": "2026-11-21",
+   "featured": true
   },
   {
    "id": "geschichte-und-erfindungen",
@@ -1221,7 +1271,12 @@
     "Erfindungen und Entdeckungen/Fragen.md",
     "Neuzeit und Revolutionen/Fragen.md",
     "Zufällig entdeckt/Fragen.md"
-   ]
+   ],
+   "categories": [
+    "geschichte"
+   ],
+   "added": "2026-11-21",
+   "featured": true
   },
   {
    "id": "pubquiz-edition-01",
@@ -1250,7 +1305,13 @@
     "Sport/Fragen.md",
     "Sprache und Wörter/Fragen.md",
     "Wissenschaft und Technik/Fragen.md"
-   ]
+   ],
+   "categories": [
+    "quiz"
+   ],
+   "series": "pubquiz",
+   "seriesOrder": 1,
+   "added": "2026-11-21"
   },
   {
    "id": "pubquiz-edition-02",
@@ -1278,7 +1339,13 @@
     "Sport/Fragen.md",
     "Sprache und Wörter/Fragen.md",
     "Wissenschaft und Technik/Fragen.md"
-   ]
+   ],
+   "categories": [
+    "quiz"
+   ],
+   "series": "pubquiz",
+   "seriesOrder": 2,
+   "added": "2026-11-21"
   },
   {
    "id": "pubquiz-edition-03",
@@ -1306,7 +1373,13 @@
     "Sport/Fragen.md",
     "Sprache und Wörter/Fragen.md",
     "Wissenschaft und Technik/Fragen.md"
-   ]
+   ],
+   "categories": [
+    "quiz"
+   ],
+   "series": "pubquiz",
+   "seriesOrder": 3,
+   "added": "2026-11-27"
   },
   {
    "id": "pubquiz-edition-04",
@@ -1334,7 +1407,13 @@
     "Sport/Fragen.md",
     "Sprache und Wörter/Fragen.md",
     "Wissenschaft und Technik/Fragen.md"
-   ]
+   ],
+   "categories": [
+    "quiz"
+   ],
+   "series": "pubquiz",
+   "seriesOrder": 4,
+   "added": "2026-11-27"
   },
   {
    "id": "pubquiz-edition-05",
@@ -1362,7 +1441,13 @@
     "Sport/Fragen.md",
     "Sprache und Wörter/Fragen.md",
     "Wissenschaft und Technik/Fragen.md"
-   ]
+   ],
+   "categories": [
+    "quiz"
+   ],
+   "series": "pubquiz",
+   "seriesOrder": 5,
+   "added": "2026-11-27"
   },
   {
    "id": "pubquiz-edition-06",
@@ -1390,7 +1475,13 @@
     "Sport/Fragen.md",
     "Sprache und Wörter/Fragen.md",
     "Wissenschaft und Technik/Fragen.md"
-   ]
+   ],
+   "categories": [
+    "quiz"
+   ],
+   "series": "pubquiz",
+   "seriesOrder": 6,
+   "added": "2026-11-27"
   },
   {
    "id": "pubquiz-edition-07",
@@ -1418,7 +1509,13 @@
     "Sport/Fragen.md",
     "Sprache und Wörter/Fragen.md",
     "Wissenschaft und Technik/Fragen.md"
-   ]
+   ],
+   "categories": [
+    "quiz"
+   ],
+   "series": "pubquiz",
+   "seriesOrder": 7,
+   "added": "2026-11-27"
   },
   {
    "id": "pubquiz-edition-08",
@@ -1446,7 +1543,13 @@
     "Sport/Fragen.md",
     "Sprache und Wörter/Fragen.md",
     "Wissenschaft und Technik/Fragen.md"
-   ]
+   ],
+   "categories": [
+    "quiz"
+   ],
+   "series": "pubquiz",
+   "seriesOrder": 8,
+   "added": "2026-11-27"
   },
   {
    "id": "pubquiz-edition-09",
@@ -1474,7 +1577,13 @@
     "Sport/Fragen.md",
     "Sprache und Wörter/Fragen.md",
     "Wissenschaft und Technik/Fragen.md"
-   ]
+   ],
+   "categories": [
+    "quiz"
+   ],
+   "series": "pubquiz",
+   "seriesOrder": 9,
+   "added": "2026-11-27"
   },
   {
    "id": "pubquiz-edition-10",
@@ -1502,7 +1611,78 @@
     "Sport/Fragen.md",
     "Sprache und Wörter/Fragen.md",
     "Wissenschaft und Technik/Fragen.md"
-   ]
+   ],
+   "categories": [
+    "quiz"
+   ],
+   "series": "pubquiz",
+   "seriesOrder": 10,
+   "added": "2026-11-27"
+  }
+ ],
+ "categories": [
+  {
+   "id": "quiz",
+   "title": "Quiz und Allgemeinwissen",
+   "symbol": "questionmark.bubble.fill",
+   "color": "#E4572E",
+   "deckCount": 11
+  },
+  {
+   "id": "geografie",
+   "title": "Geografie",
+   "symbol": "globe.europe.africa.fill",
+   "color": "#2E86DE",
+   "deckCount": 5
+  },
+  {
+   "id": "schweiz",
+   "title": "Schweiz",
+   "symbol": "mountain.2.fill",
+   "color": "#D7263D",
+   "deckCount": 2
+  },
+  {
+   "id": "geschichte",
+   "title": "Geschichte",
+   "symbol": "building.columns.fill",
+   "color": "#A0702F",
+   "deckCount": 1
+  },
+  {
+   "id": "menschen",
+   "title": "Menschen",
+   "symbol": "person.2.fill",
+   "color": "#7B4FD8",
+   "deckCount": 2
+  },
+  {
+   "id": "wissenschaft",
+   "title": "Wissenschaft und Technik",
+   "symbol": "atom",
+   "color": "#10A5A5",
+   "deckCount": 1
+  },
+  {
+   "id": "natur",
+   "title": "Natur und Tiere",
+   "symbol": "pawprint.fill",
+   "color": "#3C9D4E",
+   "deckCount": 1
+  }
+ ],
+ "series": [
+  {
+   "id": "pubquiz",
+   "title": "Pubquiz",
+   "subtitle": "Jede Edition mit rund 100 Fragen aus neun Kategorien",
+   "deckCount": 10
+  },
+  {
+   "id": "famous-persons",
+   "title": "Famous Persons",
+   "subtitle": "Gesichter erkennen und Namen lernen",
+   "deckCount": 2
   }
  ]
 }

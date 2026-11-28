@@ -14,5 +14,12 @@
   ],
   "folderName": "Famous Persons 2",
   "revision": 1,
-  "thumbnail": "thumbnail.jpg"
+  "thumbnail": "thumbnail.jpg",
+  "categories": [
+    "menschen"
+  ],
+  "series": "famous-persons",
+  "seriesOrder": 2,
+  "added": "2026-11-27",
+  "featured": true
 }

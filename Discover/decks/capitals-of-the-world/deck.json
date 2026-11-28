@@ -12,5 +12,9 @@
   ],
   "folderName": "Capitals of the World",
   "revision": 1,
-  "thumbnail": "thumbnail.jpg"
+  "thumbnail": "thumbnail.jpg",
+  "categories": [
+    "geografie"
+  ],
+  "added": "2026-11-20"
 }

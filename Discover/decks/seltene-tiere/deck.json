@@ -12,5 +12,10 @@
   ],
   "folderName": "Seltene Tiere",
   "revision": 1,
-  "thumbnail": "thumbnail.jpg"
+  "thumbnail": "thumbnail.jpg",
+  "categories": [
+    "natur"
+  ],
+  "added": "2026-11-21",
+  "featured": true
 }

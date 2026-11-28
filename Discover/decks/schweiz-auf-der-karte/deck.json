@@ -13,5 +13,11 @@
   ],
   "folderName": "Schweiz auf der Karte",
   "revision": 1,
-  "thumbnail": "thumbnail.jpg"
+  "thumbnail": "thumbnail.jpg",
+  "categories": [
+    "schweiz",
+    "geografie"
+  ],
+  "added": "2026-11-21",
+  "featured": true
 }

@@ -4,6 +4,12 @@ Every deck folder has a deck.json (title, subtitle, description, language, tags,
 thumbnail, order), a thumbnail and the deck content (Markdown files and images). This script lists the files,
 counts the cards, checks that every image reference resolves and writes the catalog the app downloads.
 
+Optional deck.json fields for the Discover home page (all additive, the first app version ignores them):
+  categories   list of category ids from ../categories.json (first one is the main category)
+  series       series id from ../categories.json, e.g. "pubquiz"; seriesOrder sorts the editions
+  added        ISO date the deck was published, drives the "Neu" shelf
+  featured     true to show the deck in the hero carousel
+
 Usage: python3 -I build_catalog.py
 """
 import datetime
@@ -57,8 +63,32 @@ def count_cards(text):
     return cards
 
 
+def load_taxonomy(errors):
+    path = os.path.join(ROOT, "categories.json")
+    if not os.path.isfile(path):
+        return [], []
+    data = json.load(open(path, encoding="utf-8"))
+    categories, series = data.get("categories", []), data.get("series", [])
+    for kind, items, keys in (("category", categories, ("id", "title", "symbol", "color")),
+                              ("series", series, ("id", "title"))):
+        seen = set()
+        for item in items:
+            for key in keys:
+                if not item.get(key):
+                    errors.append(f"categories.json: {kind} {item.get('id', '?')} lacks {key}")
+            if item.get("id") in seen:
+                errors.append(f"categories.json: duplicate {kind} id {item.get('id')}")
+            seen.add(item.get("id"))
+            if kind == "category" and not re.fullmatch(r"#[0-9A-Fa-f]{6}", item.get("color", "")):
+                errors.append(f"categories.json: category {item.get('id')} has an invalid colour")
+    return categories, series
+
+
 def main():
     decks, errors = [], []
+    categories, series = load_taxonomy(errors)
+    category_ids = {c["id"] for c in categories}
+    series_ids = {s["id"] for s in series}
     for deck_id in sorted(os.listdir(DECKS)):
         base = os.path.join(DECKS, deck_id)
         meta_path = os.path.join(base, "deck.json")
@@ -92,19 +122,42 @@ def main():
         else:
             thumb = None
             errors.append(f"{deck_id}: thumbnail missing")
-        decks.append(
-            dict(
-                order=meta.get("order", 99),
-                entry=dict(
-                    id=deck_id, title=meta["title"], subtitle=meta["subtitle"],
-                    description=meta["description"], language=meta["language"], tags=meta["tags"],
-                    cardCount=cards, thumbnail=thumb, folderName=meta["folderName"],
-                    revision=meta.get("revision", 1), size=size, files=files,
-                ),
-            )
+        entry = dict(
+            id=deck_id, title=meta["title"], subtitle=meta["subtitle"],
+            description=meta["description"], language=meta["language"], tags=meta["tags"],
+            cardCount=cards, thumbnail=thumb, folderName=meta["folderName"],
+            revision=meta.get("revision", 1), size=size, files=files,
         )
+        deck_categories = meta.get("categories", [])
+        for c in deck_categories:
+            if c not in category_ids:
+                errors.append(f"{deck_id}: unknown category {c}")
+        if category_ids and not deck_categories:
+            errors.append(f"{deck_id}: no category")
+        if deck_categories:
+            entry["categories"] = deck_categories
+        if meta.get("series"):
+            if meta["series"] not in series_ids:
+                errors.append(f"{deck_id}: unknown series {meta['series']}")
+            entry["series"] = meta["series"]
+            if "seriesOrder" in meta:
+                entry["seriesOrder"] = meta["seriesOrder"]
+        if meta.get("added"):
+            try:
+                datetime.date.fromisoformat(meta["added"])
+            except ValueError:
+                errors.append(f"{deck_id}: invalid date in added")
+            entry["added"] = meta["added"]
+        if meta.get("featured"):
+            entry["featured"] = True
+        decks.append(dict(order=meta.get("order", 99), entry=entry))
     decks.sort(key=lambda d: (d["order"], d["entry"]["id"]))
     catalog = dict(version=1, updated=datetime.date.today().isoformat(), decks=[d["entry"] for d in decks])
+    if categories:
+        # All categories are listed with their deck count; the app hides the ones with fewer than two decks.
+        count = lambda key, value: sum(1 for d in decks if value in (d["entry"].get(key) or []) or d["entry"].get(key) == value)
+        catalog["categories"] = [dict(c, deckCount=count("categories", c["id"])) for c in categories]
+        catalog["series"] = [dict(s, deckCount=count("series", s["id"])) for s in series]
     with open(os.path.join(ROOT, "catalog.json"), "w", encoding="utf-8") as f:
         json.dump(catalog, f, ensure_ascii=False, indent=1)
         f.write("\n")

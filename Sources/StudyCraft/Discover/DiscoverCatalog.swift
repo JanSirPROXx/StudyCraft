@@ -3,9 +3,53 @@ import Foundation
 // Der Katalog der Decks, die man in „Entdecken“ laden kann. Er liegt als `catalog.json` zusammen mit den
 // Decks selbst an einem festen Ort im Netz (siehe `DiscoverConfig`); jedes Deck ist ein Ordner mit
 // Markdown-Dateien und Bildern, genau wie ein selbst angelegtes Deck.
+//
+// Kategorien und Serien sind später dazugekommen und optional: ein Katalog ohne sie (oder mit kaputten
+// Einträgen dafür) zeigt „Entdecken“ weiter als einfache Liste.
 struct DiscoverCatalog: Codable, Sendable {
   var version: Int
   var decks: [DiscoverDeck]
+  var categories: [DiscoverCategory] = []
+  var series: [DiscoverSeries] = []
+
+  init(
+    version: Int, decks: [DiscoverDeck], categories: [DiscoverCategory] = [],
+    series: [DiscoverSeries] = []
+  ) {
+    self.version = version
+    self.decks = decks
+    self.categories = categories
+    self.series = series
+  }
+
+  init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+    version = try container.decode(Int.self, forKey: .version)
+    decks = try container.decode([DiscoverDeck].self, forKey: .decks)
+    categories = (try? container.decode([DiscoverCategory].self, forKey: .categories)) ?? []
+    series = (try? container.decode([DiscoverSeries].self, forKey: .series)) ?? []
+  }
+}
+
+// Ein Thema auf der Startseite, zum Beispiel „Geografie“.
+struct DiscoverCategory: Codable, Identifiable, Hashable, Sendable {
+  var id: String
+  var title: String
+  var symbol: String  // SF-Symbol
+  var color: String  // „#RRGGBB“
+
+  // nil, wenn die Farbe im Katalog kaputt ist; die Ansicht nimmt dann den Akzent.
+  var colorValue: UInt32? {
+    guard color.hasPrefix("#"), color.count == 7 else { return nil }
+    return UInt32(color.dropFirst(), radix: 16)
+  }
+}
+
+// Mehrere Editionen, die zusammengehören, zum Beispiel alle „Pubquiz“-Ausgaben.
+struct DiscoverSeries: Codable, Identifiable, Hashable, Sendable {
+  var id: String
+  var title: String
+  var subtitle: String?
 }
 
 struct DiscoverDeck: Codable, Identifiable, Hashable, Sendable {
@@ -21,6 +65,11 @@ struct DiscoverDeck: Codable, Identifiable, Hashable, Sendable {
   var revision: Int
   var size: Int  // Bytes aller Dateien
   var files: [String]  // Pfade relativ zum Deck-Ordner; nur Markdown und Bilder
+  var categories: [String]?  // Kategorie-Kennungen, die erste ist die Hauptkategorie
+  var series: String?  // Kennung der Serie, falls das Deck eine Edition ist
+  var seriesOrder: Int?
+  var added: String?  // „JJJJ-MM-TT“, wann das Deck erschienen ist
+  var featured: Bool?  // kommt ins Karussell oben
 
   // Alles, was aus dem Netz kommt, wird geprüft, bevor es auf die Platte darf: keine Pfade, die aus dem
   // Deck-Ordner ausbrechen, und nur Dateitypen, die die App ohnehin liest.
@@ -52,6 +101,9 @@ struct DiscoverDeck: Codable, Identifiable, Hashable, Sendable {
     else { return false }
     return allowedExtensions.contains((path as NSString).pathExtension.lowercased())
   }
+
+  var categoryIDs: [String] { categories ?? [] }
+  var isFeatured: Bool { featured ?? false }
 
   // Sprachname in der Sprache der App, zum Beispiel „Englisch“.
   var languageName: String {

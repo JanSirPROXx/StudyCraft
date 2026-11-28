@@ -7,6 +7,7 @@ deck.json, and prints the next steps. Edit pubquiz_02.py, then:
   python3 -I gen_thumbnails.py pubquiz 2
   python3 -I build_catalog.py
 """
+import datetime
 import json
 import os
 import sys
@@ -28,7 +29,8 @@ meta = dict(
     order=11 + n, title=f"Pubquiz – Edition {n}", subtitle="Knifflige Fragen aus allen Gebieten, jede Woche neu",
     description="Neun Kategorien mit je rund zehn Fragen: Geografie, Geschichte, Wissenschaft, Natur, Essen, Kultur, Sport, Sprache und Schätzfragen. Nicht die ganz leichten, sondern die, bei denen am Tisch diskutiert wird.",
     language="de", tags=["Pubquiz", "Allgemeinwissen", "Quiz"], folderName=f"Pubquiz - Edition {n}", revision=1,
-    thumbnail="thumbnail.jpg",
+    thumbnail="thumbnail.jpg", categories=["quiz"], series="pubquiz", seriesOrder=n,
+    added=datetime.date.today().isoformat(),
 )
 json.dump(meta, open(os.path.join(deck, "deck.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=2)
 print("Created", module, "and", deck)

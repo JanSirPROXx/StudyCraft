@@ -13,5 +13,10 @@
   ],
   "folderName": "Schweiz – Allgemeinwissen",
   "revision": 1,
-  "thumbnail": "thumbnail.jpg"
+  "thumbnail": "thumbnail.jpg",
+  "categories": [
+    "schweiz",
+    "quiz"
+  ],
+  "added": "2026-11-20"
 }

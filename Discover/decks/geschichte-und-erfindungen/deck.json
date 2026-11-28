@@ -12,5 +12,10 @@
   ],
   "folderName": "Geschichte und Erfindungen",
   "revision": 2,
-  "thumbnail": "thumbnail.jpg"
+  "thumbnail": "thumbnail.jpg",
+  "categories": [
+    "geschichte"
+  ],
+  "added": "2026-11-21",
+  "featured": true
 }

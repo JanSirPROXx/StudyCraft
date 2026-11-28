@@ -1,27 +1,49 @@
 import SwiftUI
 
-// „Entdecken“: fertige Decks zum Herunterladen, mit Suche und Sprachfilter. Ein geladenes Deck ist danach
-// ein ganz normaler Ordner im Lernordner und lässt sich frei bearbeiten.
+// Wohin man in „Entdecken“ navigieren kann.
+enum DiscoverRoute: Hashable {
+  case deck(DiscoverDeck)
+  case category(DiscoverCategory)
+  case series(DiscoverSeries)
+  case new
+}
+
+private struct OpenRouteKey: EnvironmentKey {
+  static let defaultValue: (DiscoverRoute) -> Void = { _ in }
+}
+
+extension EnvironmentValues {
+  // Öffnet eine Seite in „Entdecken“; Karten und Regale rufen das auf, statt selbst zu navigieren.
+  var openDiscoverRoute: (DiscoverRoute) -> Void {
+    get { self[OpenRouteKey.self] }
+    set { self[OpenRouteKey.self] = newValue }
+  }
+}
+
+// „Entdecken“: fertige Decks zum Herunterladen, wie ein Katalog mit Kategorien, Regalen und Serien (oder als
+// einfache Liste, wenn der Katalog keine Kategorien hat), mit Suche und Sprachfilter. Ein geladenes Deck ist
+// danach ein ganz normaler Ordner im Lernordner und lässt sich frei bearbeiten.
 struct DiscoverView: View {
   @Environment(AppModel.self) private var app
   @State private var discover: DiscoverModel?
-  @State private var path: [DiscoverDeck] = []
+  @State private var path: [DiscoverRoute] = []
 
   var body: some View {
     NavigationStack(path: $path) {
       Group {
         if let discover {
-          DiscoverContent(discover: discover, path: $path)
+          DiscoverContent(discover: discover)
         } else {
           Color.clear
         }
       }
       .background(Theme.background)
       .navigationTitle("Entdecken")
-      .navigationDestination(for: DiscoverDeck.self) { deck in
-        if let discover { DiscoverDetailView(discover: discover, deck: deck) }
+      .navigationDestination(for: DiscoverRoute.self) { route in
+        if let discover { DiscoverRouteView(discover: discover, route: route) }
       }
     }
+    .environment(\.openDiscoverRoute) { path.append($0) }
     .task {
       if discover == nil { discover = DiscoverModel(app: app) }
       await discover?.load()
@@ -31,13 +53,14 @@ struct DiscoverView: View {
 
 private struct DiscoverContent: View {
   @Bindable var discover: DiscoverModel
-  @Binding var path: [DiscoverDeck]
+
+  @Environment(\.openDiscoverRoute) private var open
 
   private let columns = [GridItem(.adaptive(minimum: 320, maximum: 480), spacing: 14, alignment: .top)]
 
   var body: some View {
     ScrollView {
-      VStack(alignment: .leading, spacing: 14) {
+      VStack(alignment: .leading, spacing: discover.showsHome ? 22 : 14) {
         switch discover.phase {
         case .idle where discover.decks.isEmpty, .loading where discover.decks.isEmpty:
           ProgressView("Decks werden geladen …")
@@ -61,14 +84,16 @@ private struct DiscoverContent: View {
           }
           if discover.languages.count > 1 { LanguageChips(discover: discover) }
           let decks = discover.filtered
-          if decks.isEmpty {
+          if discover.showsHome {
+            DiscoverHomeView(discover: discover)
+          } else if decks.isEmpty {
             ContentUnavailableView.search(text: discover.search)
               .padding(.top, 40)
           } else {
             LazyVGrid(columns: columns, spacing: 14) {
               ForEach(decks) { deck in
                 DeckCard(discover: discover, deck: deck)
-                  .onTapGesture { path.append(deck) }
+                  .onTapGesture { open(.deck(deck)) }
                   .accessibilityElement(children: .contain)
                   .accessibilityAddTraits(.isButton)
                   .accessibilityIdentifier("discover-\(deck.id)")
@@ -89,7 +114,7 @@ private struct DiscoverContent: View {
   }
 }
 
-private struct LanguageChips: View {
+struct LanguageChips: View {
   @Bindable var discover: DiscoverModel
 
   var body: some View {
@@ -126,7 +151,7 @@ private struct LanguageChips: View {
   }
 }
 
-private struct DeckCard: View {
+struct DeckCard: View {
   let discover: DiscoverModel
   let deck: DiscoverDeck
 
@@ -163,7 +188,7 @@ private struct DeckCard: View {
   }
 }
 
-private struct DeckFacts: View {
+struct DeckFacts: View {
   let deck: DiscoverDeck
 
   var body: some View {
@@ -183,7 +208,7 @@ private struct DeckFacts: View {
 }
 
 // Der Knopf zum Laden: „Laden“, dann ein Fortschrittsring, danach „Geladen“.
-private struct GetButton: View {
+struct GetButton: View {
   let discover: DiscoverModel
   let deck: DiscoverDeck
   var large = false
@@ -232,7 +257,7 @@ private struct GetButton: View {
 }
 
 // Das Vorschaubild eines Decks. Solange es lädt oder fehlt, steht ein ruhiger Farbverlauf da.
-private struct Thumbnail: View {
+struct Thumbnail: View {
   let url: URL?
   let title: String
 

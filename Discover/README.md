@@ -8,6 +8,7 @@ die App muss dafür nicht neu veröffentlicht werden.
 ```
 Discover/
   catalog.json            erzeugt von tools/build_catalog.py, das liest die App
+  categories.json         Kategorien (Titel, SF-Symbol, Farbe) und Serien für die Entdecken-Startseite
   decks/<deck-id>/
     deck.json             Titel, Untertitel, Beschreibung, Sprache, Tags, Ordnername, Reihenfolge
     thumbnail.jpg         Vorschaubild 16:9 (800 × 450), wird nicht ins Deck kopiert
@@ -33,9 +34,17 @@ Discover/
      "tags": ["Thema"],
      "folderName": "Mein Deck",
      "revision": 1,
-     "thumbnail": "thumbnail.jpg"
+     "thumbnail": "thumbnail.jpg",
+     "categories": ["geografie"],
+     "added": "2026-11-27"
    }
    ```
+
+   `categories` nennt Kategorie-IDs aus `categories.json` (die erste ist die Hauptkategorie, mindestens eine ist Pflicht).
+   Optional: `series` und `seriesOrder` gruppieren Editionen zu einer Serie (ID aus `categories.json`), `featured: true` bringt
+   das Deck ins Karussell oben auf der Startseite. `added` bestimmt, wie lange es unter „Neu“ steht. Das Skript meldet
+   unbekannte Kategorien oder Serien als Fehler. Die App blendet Kategorien mit weniger als zwei Decks aus; deren Decks erscheinen unter „Weitere Decks“. Ältere
+   App-Versionen ignorieren die neuen Felder und zeigen weiter die einfache Liste.
 4. Ein Vorschaubild `thumbnail.jpg` (16:9) in den Deck-Ordner legen.
 5. Den Katalog neu erzeugen und prüfen:
 

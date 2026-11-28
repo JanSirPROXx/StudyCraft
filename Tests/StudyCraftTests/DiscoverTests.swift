@@ -169,3 +169,139 @@ final class DiscoverFilterTests: XCTestCase {
     XCTAssertTrue(discover.filtered.isEmpty)
   }
 }
+
+final class DiscoverShelvesTests: XCTestCase {
+  private func deck(
+    _ id: String, categories: [String]? = nil, series: String? = nil, order: Int? = nil,
+    added: String? = nil, featured: Bool? = nil, language: String = "de"
+  ) -> DiscoverDeck {
+    DiscoverDeck(
+      id: id, title: id.capitalized, subtitle: "", description: "", language: language, tags: [],
+      cardCount: 1, thumbnail: nil, folderName: id, revision: 1, size: 1, files: ["a.md"],
+      categories: categories, series: series, seriesOrder: order, added: added, featured: featured)
+  }
+
+  private let categories = [
+    DiscoverCategory(id: "geo", title: "Geografie", symbol: "globe", color: "#2E86DE"),
+    DiscoverCategory(id: "quiz", title: "Quiz", symbol: "questionmark", color: "#E4572E"),
+    DiscoverCategory(id: "leer", title: "Leer", symbol: "circle", color: "kaputt"),
+  ]
+  private let series = [DiscoverSeries(id: "pub", title: "Pubquiz", subtitle: nil)]
+
+  private func shelves(_ decks: [DiscoverDeck]) -> DiscoverShelves {
+    DiscoverShelves(decks: decks, categories: categories, series: series)
+  }
+
+  func testOldCatalogWithoutNewFieldsStillDecodesAndHasNoHome() throws {
+    let json = """
+      {"version":1,"decks":[{"id":"demo","title":"D","subtitle":"s","description":"d","language":"en",
+       "tags":[],"cardCount":2,"thumbnail":null,"folderName":"Demo","revision":1,"size":10,"files":["a.md"]}]}
+      """
+    let catalog = try DiscoverConfig.decode(Data(json.utf8))
+    XCTAssertEqual(catalog.decks.count, 1)
+    XCTAssertTrue(catalog.categories.isEmpty)
+    XCTAssertFalse(DiscoverShelves(decks: catalog.decks, categories: [], series: []).hasHome)
+  }
+
+  func testNewCatalogDecodesCategoriesSeriesAndDeckFields() throws {
+    let json = """
+      {"version":1,"decks":[{"id":"demo","title":"D","subtitle":"s","description":"d","language":"en",
+       "tags":[],"cardCount":2,"thumbnail":null,"folderName":"Demo","revision":1,"size":10,"files":["a.md"],
+       "categories":["geo","quiz"],"series":"pub","seriesOrder":3,"added":"2026-11-27","featured":true,"neu":1}],
+       "categories":[{"id":"geo","title":"Geografie","symbol":"globe","color":"#2E86DE","deckCount":5}],
+       "series":[{"id":"pub","title":"Pubquiz","subtitle":"x"}]}
+      """
+    let catalog = try DiscoverConfig.decode(Data(json.utf8))
+    XCTAssertEqual(catalog.categories.map(\.id), ["geo"])
+    XCTAssertEqual(catalog.categories[0].colorValue, 0x2E86DE)
+    XCTAssertEqual(catalog.series.map(\.id), ["pub"])
+    XCTAssertEqual(catalog.decks[0].categoryIDs, ["geo", "quiz"])
+    XCTAssertEqual(catalog.decks[0].seriesOrder, 3)
+    XCTAssertTrue(catalog.decks[0].isFeatured)
+  }
+
+  func testBrokenCategoryEntriesFallBackToTheFlatList() throws {
+    let json = """
+      {"version":1,"decks":[{"id":"demo","title":"D","subtitle":"s","description":"d","language":"en",
+       "tags":[],"cardCount":2,"thumbnail":null,"folderName":"Demo","revision":1,"size":10,"files":["a.md"]}],
+       "categories":[{"id":"geo"}],"series":"kaputt"}
+      """
+    let catalog = try DiscoverConfig.decode(Data(json.utf8))
+    XCTAssertEqual(catalog.decks.count, 1)
+    XCTAssertTrue(catalog.categories.isEmpty)
+    XCTAssertTrue(catalog.series.isEmpty)
+  }
+
+  func testCategoriesNeedTwoDecksAndUnknownIDsAreIgnored() {
+    let home = shelves([
+      deck("a", categories: ["geo"]), deck("b", categories: ["geo", "quiz"]), deck("c", categories: ["unbekannt"]),
+      deck("d"),
+    ])
+    XCTAssertEqual(home.visibleCategories.map(\.id), ["geo"])
+    XCTAssertEqual(home.others.map(\.id), ["c", "d"])
+    XCTAssertEqual(home.decks(in: categories[0]).map(\.id), ["a", "b"])
+    XCTAssertEqual(home.mainCategory(of: deck("x", categories: ["unbekannt", "quiz"]))?.id, "quiz")
+    XCTAssertNil(home.mainCategory(of: deck("y")))
+  }
+
+  func testEditionsCollapseIntoOneSeriesEntry() {
+    let decks = [
+      deck("x", categories: ["quiz"]),
+      deck("p3", categories: ["quiz"], series: "pub", order: 3),
+      deck("p1", categories: ["quiz"], series: "pub", order: 1),
+      deck("y", categories: ["quiz"]),
+    ]
+    let entries = shelves(decks).entries(in: categories[1])
+    XCTAssertEqual(entries.count, 3)
+    guard case .series(let s, let editions) = entries[1] else { return XCTFail("Serie erwartet") }
+    XCTAssertEqual(s.id, "pub")
+    XCTAssertEqual(editions.map(\.id), ["p1", "p3"])
+    // Eine einzelne Edition (zum Beispiel nach dem Sprachfilter) bleibt ein normales Deck.
+    XCTAssertEqual(shelves([decks[1]]).entries(for: [decks[1]]).map(\.id), ["deck-p3"])
+  }
+
+  func testNewShelfShowsLatestDecksAndOnlyTheNewestEditionOfASeries() {
+    let decks = [
+      deck("alt", added: "2026-01-01"),
+      deck("p1", series: "pub", order: 1, added: "2026-11-20"),
+      deck("p2", series: "pub", order: 2, added: "2026-11-27"),
+      deck("neu", added: "2026-11-27"),
+      deck("ohne"),
+    ]
+    XCTAssertEqual(shelves(decks).newEntries.map(\.id), ["deck-p2", "deck-neu"])
+    XCTAssertTrue(shelves([deck("ohne")]).newEntries.isEmpty)
+  }
+
+  func testSortAndFeatured() {
+    let decks = [
+      deck("b", categories: ["geo"], added: "2026-11-01", featured: true),
+      deck("a", categories: ["geo"], added: "2026-11-20"),
+    ]
+    let home = shelves(decks)
+    XCTAssertEqual(home.featured.map(\.id), ["b"])
+    XCTAssertEqual(home.entries(in: categories[0], sort: .popular).map(\.id), ["deck-b", "deck-a"])
+    XCTAssertEqual(home.entries(in: categories[0], sort: .newest).map(\.id), ["deck-a", "deck-b"])
+    XCTAssertEqual(home.entries(in: categories[0], sort: .title).map(\.id), ["deck-a", "deck-b"])
+  }
+
+  // Der Katalog im Repository ist das, was die App wirklich lädt.
+  func testRepositoryCatalogBuildsAHome() throws {
+    let url = URL(fileURLWithPath: #filePath).deletingLastPathComponent().deletingLastPathComponent()
+      .deletingLastPathComponent().appendingPathComponent("Discover/catalog.json")
+    let catalog = try DiscoverConfig.decode(try Data(contentsOf: url))
+    let home = DiscoverShelves(decks: catalog.decks, categories: catalog.categories, series: catalog.series)
+    XCTAssertTrue(home.hasHome)
+    XCTAssertFalse(home.featured.isEmpty)
+    XCTAssertFalse(home.newEntries.isEmpty)
+    let visible = Set(home.visibleCategories.map(\.id))
+    for deck in catalog.decks {
+      XCTAssertNotNil(home.mainCategory(of: deck), "\(deck.id) hat keine bekannte Kategorie")
+      let listed = deck.categoryIDs.contains(where: visible.contains) || home.others.contains(deck)
+      XCTAssertTrue(listed, "\(deck.id) taucht nirgends auf")
+    }
+    for category in home.visibleCategories {
+      XCTAssertNotNil(category.colorValue, category.id)
+      XCTAssertFalse(home.entries(in: category).isEmpty)
+    }
+  }
+}

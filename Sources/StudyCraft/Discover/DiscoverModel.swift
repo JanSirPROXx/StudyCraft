@@ -11,6 +11,8 @@ final class DiscoverModel {
 
   private(set) var phase = Phase.idle
   private(set) var decks: [DiscoverDeck] = []
+  private(set) var categories: [DiscoverCategory] = []
+  private(set) var series: [DiscoverSeries] = []
   private(set) var showsCachedCatalog = false
   private(set) var downloads: [String: Double] = [:]  // Deck-Kennung → Fortschritt 0…1
   private(set) var justInstalled: Set<String> = []
@@ -42,7 +44,7 @@ final class DiscoverModel {
         throw DiscoverError.server(http.statusCode)
       }
       let catalog = try DiscoverConfig.decode(data)
-      decks = catalog.decks
+      apply(catalog)
       showsCachedCatalog = false
       try? data.write(to: Self.cacheURL, options: .atomic)
       phase = .loaded
@@ -51,13 +53,19 @@ final class DiscoverModel {
       if let data = try? Data(contentsOf: Self.cacheURL),
         let catalog = try? DiscoverConfig.decode(data), !catalog.decks.isEmpty
       {
-        decks = catalog.decks
+        apply(catalog)
         showsCachedCatalog = true
         phase = .loaded
       } else {
         phase = .failed("Die Decks konnten nicht geladen werden. Prüfe deine Internetverbindung.")
       }
     }
+  }
+
+  private func apply(_ catalog: DiscoverCatalog) {
+    decks = catalog.decks
+    categories = catalog.categories
+    series = catalog.series
   }
 
   private static var cacheURL: URL {
@@ -70,6 +78,18 @@ final class DiscoverModel {
   var languages: [String] {
     let counts = Dictionary(grouping: decks, by: \.language).mapValues(\.count)
     return counts.keys.sorted { (counts[$0] ?? 0, $1) > (counts[$1] ?? 0, $0) }
+  }
+
+  // Startseite und Kategorien, mit der gewählten Sprache. Ohne Kategorien im Katalog bleibt es bei der Liste.
+  var shelves: DiscoverShelves {
+    DiscoverShelves(
+      decks: decks.filter { language == nil || $0.language == language }, categories: categories,
+      series: series)
+  }
+
+  // Zeigt die Startseite statt der Liste: nur mit Kategorien im Katalog und solange nicht gesucht wird.
+  var showsHome: Bool {
+    search.trimmingCharacters(in: .whitespaces).isEmpty && shelves.hasHome
   }
 
   var filtered: [DiscoverDeck] {

@@ -1,0 +1,15 @@
+{
+ "categories": [
+  {"id": "quiz", "title": "Quiz und Allgemeinwissen", "symbol": "questionmark.bubble.fill", "color": "#E4572E"},
+  {"id": "geografie", "title": "Geografie", "symbol": "globe.europe.africa.fill", "color": "#2E86DE"},
+  {"id": "schweiz", "title": "Schweiz", "symbol": "mountain.2.fill", "color": "#D7263D"},
+  {"id": "geschichte", "title": "Geschichte", "symbol": "building.columns.fill", "color": "#A0702F"},
+  {"id": "menschen", "title": "Menschen", "symbol": "person.2.fill", "color": "#7B4FD8"},
+  {"id": "wissenschaft", "title": "Wissenschaft und Technik", "symbol": "atom", "color": "#10A5A5"},
+  {"id": "natur", "title": "Natur und Tiere", "symbol": "pawprint.fill", "color": "#3C9D4E"}
+ ],
+ "series": [
+  {"id": "pubquiz", "title": "Pubquiz", "subtitle": "Jede Edition mit rund 100 Fragen aus neun Kategorien"},
+  {"id": "famous-persons", "title": "Famous Persons", "subtitle": "Gesichter erkennen und Namen lernen"}
+ ]
+}

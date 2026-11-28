@@ -11,5 +11,11 @@
   ],
   "folderName": "Pubquiz - Edition 10",
   "revision": 1,
-  "thumbnail": "thumbnail.jpg"
+  "thumbnail": "thumbnail.jpg",
+  "categories": [
+    "quiz"
+  ],
+  "series": "pubquiz",
+  "seriesOrder": 10,
+  "added": "2026-11-27"
 }
