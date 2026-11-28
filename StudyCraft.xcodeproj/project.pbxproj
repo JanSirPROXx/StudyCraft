@@ -10,14 +10,18 @@
 		0C12D3987EF7C37219D246DE /* FolderScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = F265428EC049B82A05FE7D77 /* FolderScanner.swift */; };
 		13D59FFD10903E349DEC41A8 /* RewardHaptics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F5538001028218080EB7C69 /* RewardHaptics.swift */; };
 		16DAD0B1106C30B6536565EF /* SampleDeck.swift in Sources */ = {isa = PBXBuildFile; fileRef = E35ED9C3FBFAEAB0731DBBDD /* SampleDeck.swift */; };
+		170CE162933CA0B8540AC93C /* QuizTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99782A9DFE9C4FA304BA7DF9 /* QuizTests.swift */; };
+		243F6A4E6793201242013E9B /* QuizSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3482A36F7BDB18F8C97B2A4 /* QuizSetupView.swift */; };
 		25F79BE395C4F6E67FF974E0 /* Deck.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09E15BC020D506F6590877CE /* Deck.swift */; };
 		28D8FB5C5DF4856C68845BF6 /* DiscoverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDF0B9D29FCC44085C8F0C12 /* DiscoverView.swift */; };
 		295344D1204BCE86CACF6D49 /* FolderWatcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18D3C793E924581D196E35D2 /* FolderWatcher.swift */; };
 		3A69F30DEB3D313E2A6337E4 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13C4EAFEE4DD705520A3BD97 /* RootView.swift */; };
+		409B17EDAD233782E2BB724E /* Quiz.swift in Sources */ = {isa = PBXBuildFile; fileRef = 722A72BA62A8F449975F8744 /* Quiz.swift */; };
 		4273F95CD247969B679D0B00 /* CardParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80AE1771CE6ADE49B90300AA /* CardParser.swift */; };
 		4360204717AE65D659B16DEC /* DeckListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39269FC2626295CB3384D0B7 /* DeckListView.swift */; };
 		4D5D124231FD3078F4617E4F /* DiscoverShelves.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5596AF9D371CBFC00C9BEEEC /* DiscoverShelves.swift */; };
 		53FEFB0D04D51D57A4AE08D6 /* StudySessionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36C108FE2D69688C41C7DE9D /* StudySessionTests.swift */; };
+		5FC6102B456F71DF17568049 /* QuizView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51DCBB5A83B25DBC35B032DF /* QuizView.swift */; };
 		63E3ECAAC54E3AB31A1B37D4 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FFCDC1BD589687D3C90C3B0B /* Assets.xcassets */; };
 		66C65B917B7BB8ED6474F875 /* DiscoverModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82F40056E574900344FC4001 /* DiscoverModel.swift */; };
 		6C10FD47A039F04BDD735C88 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C1E92024C337A893195585F /* Theme.swift */; };
@@ -36,6 +40,7 @@
 		B33D17446F40E3EE445DCEA3 /* Study.swift in Sources */ = {isa = PBXBuildFile; fileRef = C40BD5A0FCCE42E3C2207D99 /* Study.swift */; };
 		B4275D987F2661FFBB3F082F /* MarkdownParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44E871D54826AC9F987D56DB /* MarkdownParser.swift */; };
 		BD22C8F5418A3E1102A87CB8 /* CardStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8113E2F0652968D100C119F /* CardStore.swift */; };
+		BF252577C99086091825B130 /* QuizSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 075B25C17CD9E9B51DB7108E /* QuizSession.swift */; };
 		C2299C6A7CA4F35F16FD8392 /* RewardAudio.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D648698094AC48E3342617C /* RewardAudio.swift */; };
 		CE1D1FC3DD7D22909BE1A6EB /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34208DCBF0484DE33A83162A /* StatsView.swift */; };
 		D9102FB788764C8566C2F4F0 /* Haptics.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2448EF68F10F3D877C42A8E /* Haptics.swift */; };
@@ -58,6 +63,7 @@
 
 /* Begin PBXFileReference section */
 		0701F74A2411C6CBAD059D21 /* DiscoverTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscoverTests.swift; sourceTree = "<group>"; };
+		075B25C17CD9E9B51DB7108E /* QuizSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizSession.swift; sourceTree = "<group>"; };
 		0817FB67A9647F32E5E98593 /* DiscoverCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscoverCatalog.swift; sourceTree = "<group>"; };
 		09E15BC020D506F6590877CE /* Deck.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Deck.swift; sourceTree = "<group>"; };
 		0CDD4B5C1F5D65C1FEABF529 /* StudyCraft.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = StudyCraft.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -76,14 +82,18 @@
 		4366D1F7F4556DEE60A01A57 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		444BE55DEE4ABFF86441716A /* DeckEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeckEditorView.swift; sourceTree = "<group>"; };
 		44E871D54826AC9F987D56DB /* MarkdownParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkdownParser.swift; sourceTree = "<group>"; };
+		51DCBB5A83B25DBC35B032DF /* QuizView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizView.swift; sourceTree = "<group>"; };
 		5596AF9D371CBFC00C9BEEEC /* DiscoverShelves.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscoverShelves.swift; sourceTree = "<group>"; };
 		5DA65CEBC0ECBE52B2C7D0A2 /* DiscoverHome.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscoverHome.swift; sourceTree = "<group>"; };
 		646D22EC8896BD97E9346A4F /* StudyCraftTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = StudyCraftTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		722A72BA62A8F449975F8744 /* Quiz.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Quiz.swift; sourceTree = "<group>"; };
 		75AF28239248F0E680FAF3F9 /* ImageSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageSupport.swift; sourceTree = "<group>"; };
 		7C1E92024C337A893195585F /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
 		80AE1771CE6ADE49B90300AA /* CardParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardParser.swift; sourceTree = "<group>"; };
 		82F40056E574900344FC4001 /* DiscoverModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscoverModel.swift; sourceTree = "<group>"; };
+		99782A9DFE9C4FA304BA7DF9 /* QuizTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizTests.swift; sourceTree = "<group>"; };
 		9F96BE49A8BD0E5583BFE9B2 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		A3482A36F7BDB18F8C97B2A4 /* QuizSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizSetupView.swift; sourceTree = "<group>"; };
 		AE6FE2551217E10D72267254 /* Scheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Scheduler.swift; sourceTree = "<group>"; };
 		B2448EF68F10F3D877C42A8E /* Haptics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Haptics.swift; sourceTree = "<group>"; };
 		B407B571E03C41865644246D /* EditingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditingTests.swift; sourceTree = "<group>"; };
@@ -157,6 +167,7 @@
 				80AE1771CE6ADE49B90300AA /* CardParser.swift */,
 				44E871D54826AC9F987D56DB /* MarkdownParser.swift */,
 				1F578749FB24E4BAFF5DCC93 /* Progress.swift */,
+				722A72BA62A8F449975F8744 /* Quiz.swift */,
 				AE6FE2551217E10D72267254 /* Scheduler.swift */,
 				C40BD5A0FCCE42E3C2207D99 /* Study.swift */,
 				34FE72EE92DF398C2F3C0891 /* StudyClock.swift */,
@@ -170,6 +181,7 @@
 				CB4FAD6BCCC1DFA0BD79F7CC /* CoreTests.swift */,
 				0701F74A2411C6CBAD059D21 /* DiscoverTests.swift */,
 				B407B571E03C41865644246D /* EditingTests.swift */,
+				99782A9DFE9C4FA304BA7DF9 /* QuizTests.swift */,
 				36C108FE2D69688C41C7DE9D /* StudySessionTests.swift */,
 			);
 			name = StudyCraftTests;
@@ -185,6 +197,7 @@
 				F265428EC049B82A05FE7D77 /* FolderScanner.swift */,
 				18D3C793E924581D196E35D2 /* FolderWatcher.swift */,
 				75AF28239248F0E680FAF3F9 /* ImageSupport.swift */,
+				075B25C17CD9E9B51DB7108E /* QuizSession.swift */,
 				335A7F70A2D2B4A093221DF4 /* StudySession.swift */,
 			);
 			path = Model;
@@ -196,6 +209,8 @@
 				444BE55DEE4ABFF86441716A /* DeckEditorView.swift */,
 				39269FC2626295CB3384D0B7 /* DeckListView.swift */,
 				BCDE0A228C800B2F50C0E0FA /* MarkdownView.swift */,
+				A3482A36F7BDB18F8C97B2A4 /* QuizSetupView.swift */,
+				51DCBB5A83B25DBC35B032DF /* QuizView.swift */,
 				17AF29B5E6618E62B13E3F1E /* RewardEffects.swift */,
 				13C4EAFEE4DD705520A3BD97 /* RootView.swift */,
 				C0D8E9EAF54A12AB4EAF9501 /* SettingsView.swift */,
@@ -316,6 +331,7 @@
 				714772F68B5E377F486C7DD7 /* CoreTests.swift in Sources */,
 				EEC42B91E447FCF5FCDD6FD4 /* DiscoverTests.swift in Sources */,
 				E29FE5BA76E29015BACA5A5C /* EditingTests.swift in Sources */,
+				170CE162933CA0B8540AC93C /* QuizTests.swift in Sources */,
 				53FEFB0D04D51D57A4AE08D6 /* StudySessionTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -342,6 +358,10 @@
 				B4275D987F2661FFBB3F082F /* MarkdownParser.swift in Sources */,
 				892D0F92B2EB3617151B32B1 /* MarkdownView.swift in Sources */,
 				A39D5245311EC15B3507AC98 /* Progress.swift in Sources */,
+				409B17EDAD233782E2BB724E /* Quiz.swift in Sources */,
+				BF252577C99086091825B130 /* QuizSession.swift in Sources */,
+				243F6A4E6793201242013E9B /* QuizSetupView.swift in Sources */,
+				5FC6102B456F71DF17568049 /* QuizView.swift in Sources */,
 				C2299C6A7CA4F35F16FD8392 /* RewardAudio.swift in Sources */,
 				A63C3873CC66A06305AA859C /* RewardEffects.swift in Sources */,
 				13D59FFD10903E349DEC41A8 /* RewardHaptics.swift in Sources */,

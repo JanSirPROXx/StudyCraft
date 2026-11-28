@@ -64,7 +64,10 @@ final class AppModel {
   private(set) var progress: ProgressBook
   var errorMessage: String?
   var activeSession: StudySession?
+  var quizSetup: DeckNode?  // nicht nil: das Blatt zum Einstellen einer Quizrunde ist offen
+  var activeQuiz: QuizSession?
   var selectedTab = RootTab.decks
+  @ObservationIgnored let quizHistory: QuizHistoryStore
 
   @ObservationIgnored private(set) var cardsByID: [String: Card] = [:]
   @ObservationIgnored private(set) var imageIndex: [String: URL] = [:]
@@ -87,7 +90,8 @@ final class AppModel {
   // Wie weit im Voraus Lernkarten (z. B. "in 10 Minuten") schon zur Sitzung gehören.
   static let learnAhead: TimeInterval = 20 * 60
 
-  init() {
+  init(quizHistory: QuizHistoryStore? = nil) {
+    self.quizHistory = quizHistory ?? QuizHistoryStore()
     studyMode = defaults.string(forKey: Keys.studyMode).flatMap(StudyMode.init) ?? .shuffle
     appearance = defaults.string(forKey: Keys.appearance).flatMap(AppearanceMode.init) ?? .system
     ultraDopamine = defaults.bool(forKey: Keys.ultraDopamine)
@@ -299,6 +303,19 @@ final class AppModel {
 
   func startSession(_ node: DeckNode) {
     activeSession = StudySession(deck: node, mode: studyMode, model: self)
+  }
+
+  // MARK: Quiz
+
+  // Das Einstellblatt schließt sich zuerst; eine Präsentation während des Schließens ginge verloren.
+  func startQuiz(deck: DeckNode, cards: [Card], length: QuizLength) {
+    quizSetup = nil
+    Task { @MainActor in
+      try? await Task.sleep(for: .milliseconds(450))
+      guard activeQuiz == nil else { return }
+      activeQuiz = QuizSession(
+        deckID: deck.id, deckName: deck.name, cards: cards, length: length, model: self)
+    }
   }
 
   // Was nötig ist, um eine Antwort wieder zurückzunehmen.

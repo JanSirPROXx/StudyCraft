@@ -38,6 +38,14 @@ struct RootView: View {
             .tabItem { Label("Statistik", systemImage: "chart.bar.xaxis") }
             .tag(RootTab.stats)
         }
+        .sheet(item: $model.quizSetup) { node in
+          QuizSetupView(node: node)
+            .environment(model)
+        }
+        .fullScreenCover(item: $model.activeQuiz) { quiz in
+          QuizView(session: quiz) { model.activeQuiz = nil }
+            .environment(model)
+        }
       }
     }
     .task { await model.restore() }

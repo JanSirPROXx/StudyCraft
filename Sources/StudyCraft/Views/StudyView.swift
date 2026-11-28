@@ -506,7 +506,7 @@ private struct SwipeBadge: View {
 }
 
 // Funken, die beim "Einfach" aus der Karte spritzen.
-private struct SparkBurst: View {
+struct SparkBurst: View {
   let trigger: Int
   @State private var phase = 0.0
 

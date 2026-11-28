@@ -62,7 +62,8 @@ struct DeckListView: View {
                 node: row.node, depth: row.depth, counts: model.counts(for: row.node),
                 expanded: expanded.contains(row.node.id),
                 toggle: { toggle(row.node.id) },
-                open: { model.startSession(row.node) }
+                open: { model.startSession(row.node) },
+                quiz: { model.quizSetup = row.node }
               )
               .listRowBackground(Theme.card)
               .listRowSeparatorTint(Theme.separator)
@@ -83,6 +84,11 @@ struct DeckListView: View {
                 .tint(Theme.accent)
               }
               .contextMenu {
+                Button {
+                  model.quizSetup = row.node
+                } label: {
+                  Label("Quiz starten", systemImage: "questionmark.bubble")
+                }
                 Button {
                   cardSheet = CardSheet(deckID: row.node.id)
                 } label: {
@@ -257,6 +263,7 @@ private struct DeckRow: View {
   let expanded: Bool
   let toggle: () -> Void
   let open: () -> Void
+  let quiz: () -> Void
 
   var body: some View {
     HStack(spacing: 0) {
@@ -294,6 +301,19 @@ private struct DeckRow: View {
           count(counts.new, color: Theme.newBlue)
           count(counts.due, color: Theme.success)
         }
+        Button(action: quiz) {
+          Label("Quiz", systemImage: "play.fill")
+            .font(.footnote.weight(.semibold))
+            .labelStyle(.titleAndIcon)
+            .padding(.horizontal, 12)
+            .frame(height: 32)
+            .foregroundStyle(.white)
+            .background(Theme.accent, in: Capsule())
+        }
+        .buttonStyle(.plain)
+        .disabled(node.cardCount == 0)
+        .accessibilityLabel("Quiz mit \(node.name) starten")
+        .accessibilityIdentifier("quiz-\(node.name)")
       }
       .padding(.vertical, 4)
       .contentShape(Rectangle())
