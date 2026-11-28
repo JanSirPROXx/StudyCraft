@@ -17,6 +17,7 @@ struct StudyCraftApp: App {
 struct RootView: View {
   @Environment(AppModel.self) private var model
   @Environment(\.scenePhase) private var scenePhase
+  @State private var showSplash = true
 
   var body: some View {
     @Bindable var model = model
@@ -48,7 +49,26 @@ struct RootView: View {
         }
       }
     }
-    .task { await model.restore() }
+    .overlay {
+      // Der Ladebildschirm deckt den Start ab und blendet aus, sobald der Lernordner offen ist.
+      if showSplash {
+        SplashView()
+          .transition(.opacity.combined(with: .scale(scale: 1.06)))
+          .zIndex(1)
+      }
+    }
+    .task {
+      let started = Date()
+      await model.restore()
+      let remaining = SplashTiming.minimum - Date().timeIntervalSince(started)
+      if remaining > 0 { try? await Task.sleep(for: .seconds(remaining)) }
+      withAnimation(.easeInOut(duration: 0.45)) { showSplash = false }
+      await model.refreshLeaderboards()
+      if !model.scoreOutbox.pending.isEmpty {
+        await model.ranking.authenticate()
+        await model.scoreOutbox.flush()
+      }
+    }
     .onChange(of: scenePhase) { _, phase in model.setActive(phase == .active) }
     .fullScreenCover(item: $model.activeSession) { session in
       StudyView(session: session) { model.activeSession = nil }
@@ -79,18 +99,24 @@ struct WelcomeView: View {
       VStack(spacing: 10) {
         Text("StudyCraft")
           .font(.system(size: 36, weight: .bold))
-        Text("Lerne mit deinen eigenen\nMarkdown-Dateien.")
+        Text("Quizfragen für den Abend,\nKarten zum Lernen.")
           .font(.title3)
           .foregroundStyle(Theme.textSecondary)
           .multilineTextAlignment(.center)
       }
       Spacer()
       VStack(spacing: 14) {
-        Button("Lernordner wählen") { picking = true }
-          .buttonStyle(PrimaryButtonStyle())
+        Button("Direkt loslegen") {
+          model.useAppStorage()
+          model.selectedTab = .discover  // ohne Decks gibt es nichts zu spielen
+        }
+        .buttonStyle(PrimaryButtonStyle())
+        .accessibilityIdentifier("startWithoutFolder")
+        Button("Lernordner wählen …") { picking = true }
+          .buttonStyle(SecondaryButtonStyle())
           .accessibilityIdentifier("chooseFolder")
         Text(
-          "Wähle einen Ordner in iCloud Drive. Jeder Unterordner wird zu einem Deck, jede Markdown-Datei mit @studyCraft in der ersten Zeile zu Karten."
+          "Ohne Ordner liegen deine Decks in der App. Einen Ordner in iCloud Drive kannst du jederzeit in den Einstellungen wählen: Dort wird jeder Unterordner zu einem Deck, jede Markdown-Datei mit @studyCraft in der ersten Zeile zu Karten."
         )
         .font(.footnote)
         .foregroundStyle(Theme.textTertiary)

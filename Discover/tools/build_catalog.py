@@ -9,6 +9,8 @@ Optional deck.json fields for the Discover home page (all additive, the first ap
   series       series id from ../categories.json, e.g. "pubquiz"; seriesOrder sorts the editions
   added        ISO date the deck was published, drives the "Neu" shelf
   featured     true to show the deck in the hero carousel
+  leaderboard  Game Center leaderboard id for the quiz ranking (letters, digits, "." and "_"); create it in
+               App Store Connect first, then set it here. See leaderboards.py.
 
 Usage: python3 -I build_catalog.py
 """
@@ -150,6 +152,10 @@ def main():
             entry["added"] = meta["added"]
         if meta.get("featured"):
             entry["featured"] = True
+        if meta.get("leaderboard"):
+            if not re.fullmatch(r"[A-Za-z0-9._]{1,100}", meta["leaderboard"]):
+                errors.append(f"{deck_id}: invalid leaderboard id (letters, digits, '.' and '_' only)")
+            entry["leaderboard"] = meta["leaderboard"]
         decks.append(dict(order=meta.get("order", 99), entry=entry))
     decks.sort(key=lambda d: (d["order"], d["entry"]["id"]))
     catalog = dict(version=1, updated=datetime.date.today().isoformat(), decks=[d["entry"] for d in decks])

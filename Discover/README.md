@@ -45,6 +45,10 @@ Discover/
    das Deck ins Karussell oben auf der Startseite. `added` bestimmt, wie lange es unter „Neu“ steht. Das Skript meldet
    unbekannte Kategorien oder Serien als Fehler. Die App blendet Kategorien mit weniger als zwei Decks aus; deren Decks erscheinen unter „Weitere Decks“. Ältere
    App-Versionen ignorieren die neuen Felder und zeigen weiter die einfache Liste.
+   **Rangliste:** Das Quiz kann Ergebnisse an eine Game-Center-Rangliste melden, ganz ohne eigenen Server. Apple verlangt, dass
+   jede Rangliste zuerst in App Store Connect angelegt wird. `python3 -I Discover/tools/leaderboards.py` listet die nötigen
+   Kennungen und Namen (eine pro Deck); nach dem Anlegen schreibt `--apply` das Feld `leaderboard` in die `deck.json`. Ohne
+   dieses Feld läuft das Quiz normal, nur ohne Rang. Gewertet werden Runden mit 20 Fragen und allen Themen.
 4. Ein Vorschaubild `thumbnail.jpg` (16:9) in den Deck-Ordner legen.
 5. Den Katalog neu erzeugen und prüfen:
 

@@ -45,8 +45,9 @@ Deck aufgebaut ist und wie man den Katalog neu erzeugt, steht in [`Discover/READ
 
 ## Lernordner
 
-Beim ersten Start wählst du einen Ordner in Dateien (zum Beispiel in iCloud Drive). Die App merkt ihn sich
-über ein Security-Scoped-Bookmark; in den Einstellungen lässt er sich wechseln.
+Beim ersten Start kannst du direkt loslegen: Die Decks liegen dann in der App (`Documents/StudyCraft`). Oder du
+wählst einen Ordner in Dateien (zum Beispiel in iCloud Drive); die App merkt ihn sich über ein
+Security-Scoped-Bookmark. In den Einstellungen lässt sich der Speicherort jederzeit wechseln, auf Wunsch samt Decks.
 
 - Jeder **Unterordner** mit Karten wird ein **Deck**, verschachtelte Ordner werden Unterdecks.
   Ordner ohne Karten (zum Beispiel `bilder/`) erscheinen nicht. Karten direkt im Lernordner landen im Deck „Allgemein".
@@ -178,7 +179,7 @@ Sources/StudyCraft
   Model/     AppModel (Zustand), FolderScanner/-Watcher, StudySession, Deck
   Discover/  Katalog, Download und Oberfläche von „Entdecken"
   Views/     Decks, Lernansicht, Statistik, Einstellungen, Markdown-Darstellung, Jackpot-Effekte
-  Support/   Theme, Beispiel-Deck, Haptik und Klänge
+  Support/   Theme, Kartenformat-Beispiel, Haptik und Klänge
 Tests/StudyCraftTests   Parser, Scheduler, Sitzungen, Fortschritts-Zusammenführung, Scanner, Katalog
 Discover/                Decks und Katalog für „Entdecken" samt Werkzeugen
 docs/                    Datenschutzerklärung und Support-Seite (GitHub Pages)

@@ -18,6 +18,10 @@ targets:
     platform: iOS
     sources:
       - Sources/StudyCraft
+    entitlements:
+      path: Config/StudyCraft.entitlements
+      properties:
+        com.apple.developer.game-center: true
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: ch.skyware.studycraft

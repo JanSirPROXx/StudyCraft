@@ -206,7 +206,9 @@ struct DeckListView: View {
       }
     } message: {
       Text(
-        "Der Ordner und alle \(deleting?.cardCount ?? 0) Karten darin werden von deinem Gerät und aus iCloud Drive gelöscht (dort einige Zeit in „Zuletzt gelöscht“)."
+        model.usesAppStorage
+          ? "Der Ordner und alle \(deleting?.cardCount ?? 0) Karten darin werden aus der App gelöscht."
+          : "Der Ordner und alle \(deleting?.cardCount ?? 0) Karten darin werden von deinem Gerät und aus iCloud Drive gelöscht (dort einige Zeit in „Zuletzt gelöscht“)."
       )
     }
   }
@@ -223,35 +225,17 @@ struct DeckListView: View {
       .frame(maxWidth: .infinity, maxHeight: .infinity)
     } else {
       ScrollView {
-        ContentUnavailableView {
-          Label("Noch keine Karten", systemImage: "rectangle.stack")
-        } description: {
-          Text(
-            "In „\(model.rootName)“ liegen keine Markdown-Dateien mit Karten. Eine Datei ist eine Karte, wenn ihre erste Zeile @studyCraft oder @studyCraft_List lautet."
-          )
-        } actions: {
-          Button("Neues Deck anlegen") {
+        EmptyDecksView(
+          location: model.usesAppStorage ? nil : model.rootName,
+          discover: { model.selectedTab = .discover },
+          newDeck: {
             newDeckName = ""
             newDeckParent = ""
-          }
-          .buttonStyle(.borderedProminent)
-          Button("Decks entdecken") { model.selectedTab = .discover }
-          Button("Beispiel-Deck anlegen") { createSample() }
-          Button("Kartenformat ansehen") { settings = true }
-        }
-        .padding(.top, 60)
+          },
+          format: { settings = true }
+        )
       }
       .refreshable { await model.refresh() }
-    }
-  }
-
-  private func createSample() {
-    guard let root = model.rootURL else { return }
-    do {
-      try SampleDeck.write(into: root)
-      Task { await model.refresh() }
-    } catch {
-      model.errorMessage = "Das Beispiel-Deck konnte nicht angelegt werden: \(error.localizedDescription)"
     }
   }
 }

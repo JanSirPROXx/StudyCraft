@@ -64,6 +64,7 @@ final class DiscoverModel {
 
   private func apply(_ catalog: DiscoverCatalog) {
     decks = catalog.decks
+    app.learnLeaderboards(from: catalog)
     categories = catalog.categories
     series = catalog.series
   }

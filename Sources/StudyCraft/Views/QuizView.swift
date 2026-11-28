@@ -173,8 +173,8 @@ private struct QuizProgressBar: View {
 
 // MARK: Karte mit Wischgesten
 
-// Die Frage samt ihrem Zustand: umgedreht, gerade gezogen, am Hinausfliegen. Gewischt wird erst, wenn die
-// Antwort zu sehen war; vorher sperrt sich die Karte, damit niemand blind „richtig“ wischt.
+// Die Frage samt ihrem Zustand: umgedreht, gerade gezogen, am Hinausfliegen. Gewischt werden darf jederzeit,
+// auch ohne die Antwort aufzudecken: wer eine Frage sofort weiß, wischt sie gleich weg.
 private struct QuizCardStage: View {
   let session: QuizSession
   let resolver: ImageResolver
@@ -272,7 +272,7 @@ private struct QuizCardStage: View {
   private var drag: some Gesture {
     DragGesture(minimumDistance: 14, coordinateSpace: .global)
       .onChanged { value in
-        guard session.revealed, leaving == nil else { return }
+        guard leaving == nil else { return }
         if !tracking {
           tracking = true
           horizontal = abs(value.translation.width) > abs(value.translation.height) * 1.1
@@ -351,6 +351,79 @@ private struct QuizBadge: View {
   }
 }
 
+// MARK: Rang
+
+// Der Rang aus Game Center unter dem Ergebnis: lädt, zeigt „Platz 42 von 380“ oder sagt, warum es keinen gibt.
+private struct RankCard: View {
+  let session: QuizSession
+  @Environment(AppModel.self) private var app
+
+  var body: some View {
+    switch session.rankState {
+    case .none:
+      if session.leaderboardID == nil, app.leaderboardID(forDeckID: session.deckID) != nil {
+        note(
+          "trophy",
+          "Für die Rangliste zählen nur Runden mit \(QuizRanking.length) Fragen und allen Themen.")
+      }
+    case .loading:
+      HStack(spacing: 10) {
+        ProgressView()
+        Text("Dein Rang wird geladen …").foregroundStyle(Theme.textSecondary)
+      }
+      .font(.subheadline)
+      .frame(maxWidth: 560, minHeight: 64)
+      .surface()
+    case .ready(let standing):
+      ready(standing)
+    case .signedOut:
+      note(
+        "person.crop.circle.badge.exclamationmark",
+        "Melde dich in Game Center an (Einstellungen), um deinen Rang zu sehen. Dein Ergebnis wird dann gesendet.")
+    case .failed:
+      note("wifi.slash", "Der Rang ist gerade nicht erreichbar. Dein Ergebnis wird später gesendet.")
+    }
+  }
+
+  private func ready(_ standing: LeaderboardStanding) -> some View {
+    VStack(spacing: 6) {
+      Label(standing.isRecurring ? "Rang diese Woche" : "Dein Rang", systemImage: "trophy.fill")
+        .font(.footnote.weight(.semibold))
+        .foregroundStyle(Theme.warning)
+      Text(standing.rank == 1 ? "Platz 1!" : "Platz \(standing.rank) von \(standing.total)")
+        .font(.title.bold().monospacedDigit())
+      if let beat = standing.beatPercent {
+        Text("Besser als \(beat) % der Spieler")
+          .font(.subheadline)
+          .foregroundStyle(Theme.textSecondary)
+      }
+      if let id = session.leaderboardID {
+        Button("Rangliste ansehen") { app.ranking.showLeaderboard(id) }
+          .font(.subheadline.weight(.semibold))
+          .padding(.top, 4)
+      }
+    }
+    .frame(maxWidth: .infinity)
+    .padding(16)
+    .background(Theme.card, in: RoundedRectangle(cornerRadius: 20, style: .continuous))
+    .frame(maxWidth: 560)
+    .accessibilityElement(children: .combine)
+    .accessibilityIdentifier("rankCard")
+  }
+
+  private func note(_ symbol: String, _ text: String) -> some View {
+    Label {
+      Text(text).font(.footnote)
+    } icon: {
+      Image(systemName: symbol)
+    }
+    .foregroundStyle(Theme.textSecondary)
+    .padding(14)
+    .frame(maxWidth: 560, alignment: .leading)
+    .background(Theme.card, in: RoundedRectangle(cornerRadius: 16, style: .continuous))
+  }
+}
+
 // MARK: Ergebnis
 
 private struct QuizResultView: View {
@@ -400,6 +473,7 @@ private struct QuizResultView: View {
               .multilineTextAlignment(.center)
           }
           .padding(.top, 28)
+          RankCard(session: session)
           if !session.wrongCards.isEmpty { missed }
         }
         .padding(.horizontal, 20)

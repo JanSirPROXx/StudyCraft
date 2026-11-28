@@ -70,6 +70,7 @@ struct DiscoverDeck: Codable, Identifiable, Hashable, Sendable {
   var seriesOrder: Int?
   var added: String?  // „JJJJ-MM-TT“, wann das Deck erschienen ist
   var featured: Bool?  // kommt ins Karussell oben
+  var leaderboard: String?  // Game-Center-Rangliste für das Quiz, falls es eine gibt
 
   // Alles, was aus dem Netz kommt, wird geprüft, bevor es auf die Platte darf: keine Pfade, die aus dem
   // Deck-Ordner ausbrechen, und nur Dateitypen, die die App ohnehin liest.

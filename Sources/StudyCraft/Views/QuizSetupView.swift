@@ -39,11 +39,20 @@ struct QuizSetupView: View {
 
   private var questionCount: Int { length.resolved(available: cards.count) }
 
+  private var leaderboardID: String? { app.leaderboardID(for: node) }
+
+  // Eine Runde zählt nur, wenn sie für alle gleich ist: 20 Fragen, kein Thema abgewählt.
+  private var counts: Bool {
+    QuizRanking.counts(
+      questions: questionCount, allTopics: excluded.isEmpty, hasLeaderboard: leaderboardID != nil)
+  }
+
   var body: some View {
     ScrollView {
       VStack(alignment: .leading, spacing: 22) {
         header
         lengthPicker
+        if leaderboardID != nil { rankingNote }
         if topics.count > 1 { topicList }
       }
       .padding(22)
@@ -52,7 +61,8 @@ struct QuizSetupView: View {
     }
     .safeAreaInset(edge: .bottom) {
       Button {
-        app.startQuiz(deck: node, cards: cards, length: length)
+        app.startQuiz(
+          deck: node, cards: cards, length: length, leaderboardID: counts ? leaderboardID : nil)
       } label: {
         Label(
           questionCount == 1 ? "Quiz starten · 1 Frage" : "Quiz starten · \(questionCount) Fragen",
@@ -69,6 +79,10 @@ struct QuizSetupView: View {
       .background(Theme.background)
     }
     .background(Theme.background)
+    .task {
+      // Die Anmeldung bei Game Center beginnt erst, wenn jemand eine Rangliste vor sich hat.
+      if leaderboardID != nil { await app.ranking.authenticate() }
+    }
     .presentationDetents([.medium, .large])
     .presentationDragIndicator(.visible)
   }
@@ -119,6 +133,23 @@ struct QuizSetupView: View {
         }
       }
     }
+  }
+
+  private var rankingNote: some View {
+    Group {
+      if counts {
+        Label("Zählt für die Rangliste", systemImage: "trophy.fill")
+          .foregroundStyle(Theme.warning)
+      } else {
+        Label(
+          "Für die Rangliste: \(QuizRanking.length) Fragen, alle Themen",
+          systemImage: "trophy"
+        )
+        .foregroundStyle(Theme.textSecondary)
+      }
+    }
+    .font(.subheadline.weight(.medium))
+    .accessibilityIdentifier("rankingNote")
   }
 
   private var topicList: some View {

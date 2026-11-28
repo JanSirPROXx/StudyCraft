@@ -81,6 +81,8 @@ final class QuizSession: Identifiable {
   private(set) var entryOffset: CGFloat = 0  // woher eine zurückgeholte Karte hereinfliegt
   private(set) var canUndo = false
   private(set) var result: QuizResult?
+  private(set) var rankState = RankState.none
+  let leaderboardID: String?  // nur gesetzt, wenn diese Runde für die Rangliste zählt
 
   private struct Entry {
     var card: Card
@@ -105,7 +107,11 @@ final class QuizSession: Identifiable {
   var fraction: Double { total == 0 ? 1 : Double(answered) / Double(total) }
   var wrongCards: [Card] { entries.filter { !$0.correct }.map(\.card) }
 
-  init(deckID: String, deckName: String, cards: [Card], length: QuizLength, model: AppModel) {
+  init(
+    deckID: String, deckName: String, cards: [Card], length: QuizLength, model: AppModel,
+    leaderboardID: String? = nil
+  ) {
+    self.leaderboardID = leaderboardID
     self.deckID = deckID
     self.deckName = deckName
     self.model = model
@@ -129,6 +135,7 @@ final class QuizSession: Identifiable {
     canUndo = false
     entryOffset = 0
     result = nil
+    rankState = .none
     if queue.isEmpty { finish() } else { show(queue.removeFirst()) }
   }
 
@@ -190,9 +197,20 @@ final class QuizSession: Identifiable {
     let finished = QuizResult(
       deckID: deckID, deckName: deckName, date: Date(), total: total, correct: correct,
       seconds: entries.reduce(0) { $0 + $1.spent }, wrongCardIDs: wrongCards.map(\.id),
-      topics: topics)
+      topics: topics, ranked: leaderboardID != nil)
     if total > 0 { model.quizHistory.add(finished) }
     result = finished
+    report(finished)
+  }
+
+  // Sendet das Ergebnis an die Rangliste und zeigt danach den Rang. Eine neue Runde macht eine späte Antwort ungültig.
+  private func report(_ finished: QuizResult) {
+    guard let leaderboardID, finished.total == QuizRanking.length else { return }
+    rankState = .loading
+    Task { @MainActor in
+      let state = await model.scoreOutbox.report(score: finished.correct, leaderboardID: leaderboardID)
+      if result?.id == finished.id { rankState = state }
+    }
   }
 
   private func show(_ card: Card?) {

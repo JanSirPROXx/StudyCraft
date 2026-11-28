@@ -36,6 +36,8 @@ final class AppModel {
     static let deviceID = "deviceID"
     static let ultraDopamine = "ultraDopamine"
     static let ultraSound = "ultraSound"
+    static let leaderboards = "leaderboards.v1"
+    static let appStorage = "useAppStorage"
   }
 
   // Einstellungen
@@ -55,6 +57,8 @@ final class AppModel {
 
   // Zustand
   private(set) var rootURL: URL?
+  // Die Decks liegen in der App statt in einem Ordner, den man gewählt hat (zum Beispiel in iCloud Drive).
+  private(set) var usesAppStorage = false
   private(set) var isRestoring = true
   private(set) var hasScanned = false
   private(set) var isScanning = false
@@ -68,6 +72,10 @@ final class AppModel {
   var activeQuiz: QuizSession?
   var selectedTab = RootTab.decks
   @ObservationIgnored let quizHistory: QuizHistoryStore
+  @ObservationIgnored let ranking: RankingService
+  @ObservationIgnored let scoreOutbox: ScoreOutbox
+  // Ordnername eines Decks → Kennung seiner Game-Center-Rangliste, aus dem Katalog gelernt.
+  @ObservationIgnored private(set) var leaderboards: [String: String]
 
   @ObservationIgnored private(set) var cardsByID: [String: Card] = [:]
   @ObservationIgnored private(set) var imageIndex: [String: URL] = [:]
@@ -90,8 +98,17 @@ final class AppModel {
   // Wie weit im Voraus Lernkarten (z. B. "in 10 Minuten") schon zur Sitzung gehören.
   static let learnAhead: TimeInterval = 20 * 60
 
-  init(quizHistory: QuizHistoryStore? = nil) {
+  init(quizHistory: QuizHistoryStore? = nil, ranking: RankingService? = nil) {
     self.quizHistory = quizHistory ?? QuizHistoryStore()
+    var service: RankingService = GameCenterService()
+    #if DEBUG
+      if let fake = FakeRankingService() { service = fake }
+    #endif
+    self.ranking = ranking ?? service
+    scoreOutbox = ScoreOutbox(service: self.ranking)
+    leaderboards =
+      UserDefaults.standard.dictionary(forKey: Keys.leaderboards) as? [String: String] ?? [:]
+    usesAppStorage = UserDefaults.standard.bool(forKey: Keys.appStorage)
     studyMode = defaults.string(forKey: Keys.studyMode).flatMap(StudyMode.init) ?? .shuffle
     appearance = defaults.string(forKey: Keys.appearance).flatMap(AppearanceMode.init) ?? .system
     ultraDopamine = defaults.bool(forKey: Keys.ultraDopamine)
@@ -102,7 +119,14 @@ final class AppModel {
     progress = ProgressBook(deviceID: id, deviceName: UIDevice.current.model)
   }
 
-  var rootName: String { rootURL?.lastPathComponent ?? "" }
+  var rootName: String {
+    usesAppStorage ? "In der App" : (rootURL?.lastPathComponent ?? "")
+  }
+
+  // Der Speicherort in der App: bleibt auf dem Gerät und wird ohne die App gelöscht.
+  nonisolated static var appStorageURL: URL {
+    URL.documentsDirectory.appendingPathComponent("StudyCraft", isDirectory: true)
+  }
 
   // MARK: Ordner wählen
 
@@ -115,7 +139,10 @@ final class AppModel {
         return
       }
     #endif
-    guard let data = defaults.data(forKey: Keys.bookmark) else { return }
+    guard let data = defaults.data(forKey: Keys.bookmark) else {
+      if usesAppStorage { await openAppStorage() }
+      return
+    }
     var stale = false
     do {
       let url = try URL(
@@ -130,7 +157,8 @@ final class AppModel {
   }
 
   // Der Ordner kommt aus dem Dateien-Dialog; der Zugriff gilt nur, solange er "geöffnet" ist.
-  func choose(_ url: URL) {
+  // `copyFromApp`: die Decks aus dem App-Speicher in den neuen Ordner mitnehmen.
+  func choose(_ url: URL, copyFromApp: Bool = false) {
     let scoped = url.startAccessingSecurityScopedResource()
     do {
       let data = try url.bookmarkData(
@@ -141,7 +169,52 @@ final class AppModel {
       errorMessage = "Der Ordner konnte nicht gemerkt werden: \(error.localizedDescription)"
       return
     }
-    Task { await open(url, scoped: scoped) }
+    let copy = copyFromApp && usesAppStorage
+    setAppStorage(false)
+    Task {
+      if copy { await copyDecks(from: Self.appStorageURL, to: url) }
+      await open(url, scoped: scoped)
+    }
+  }
+
+  // Ab jetzt liegen die Decks in der App. `copyFromFolder`: die Decks aus dem bisherigen Ordner mitnehmen.
+  func useAppStorage(copyFromFolder: Bool = false) {
+    let source = copyFromFolder && !usesAppStorage ? rootURL : nil
+    defaults.removeObject(forKey: Keys.bookmark)
+    setAppStorage(true)
+    Task {
+      if let source {
+        await flush()
+        await copyDecks(from: source, to: Self.appStorageURL)
+      }
+      await openAppStorage()
+    }
+  }
+
+  private func setAppStorage(_ on: Bool) {
+    usesAppStorage = on
+    defaults.set(on, forKey: Keys.appStorage)
+  }
+
+  private func openAppStorage() async {
+    try? FileManager.default.createDirectory(at: Self.appStorageURL, withIntermediateDirectories: true)
+    await open(Self.appStorageURL, scoped: false)
+  }
+
+  // Kopiert abseits des Hauptthreads und meldet nur, wenn etwas schiefging oder übersprungen wurde.
+  private func copyDecks(from source: URL, to destination: URL) async {
+    let result = await Task.detached {
+      Result { try StorageCopy.copyContents(from: source, to: destination) }
+    }.value
+    switch result {
+    case .success(let summary):
+      if summary.skipped > 0 {
+        errorMessage =
+          "\(summary.skipped) Einträge gab es am neuen Ort schon. Sie blieben unverändert, nichts wurde überschrieben."
+      }
+    case .failure(let error):
+      errorMessage = "Die Decks konnten nicht kopiert werden: \(error.localizedDescription)"
+    }
   }
 
   private func open(_ url: URL, scoped: Bool) async {
@@ -308,14 +381,53 @@ final class AppModel {
   // MARK: Quiz
 
   // Das Einstellblatt schließt sich zuerst; eine Präsentation während des Schließens ginge verloren.
-  func startQuiz(deck: DeckNode, cards: [Card], length: QuizLength) {
+  // `leaderboardID`: nur gesetzt, wenn die Runde für die Rangliste zählt.
+  func startQuiz(deck: DeckNode, cards: [Card], length: QuizLength, leaderboardID: String? = nil) {
     quizSetup = nil
     Task { @MainActor in
       try? await Task.sleep(for: .milliseconds(450))
       guard activeQuiz == nil else { return }
       activeQuiz = QuizSession(
-        deckID: deck.id, deckName: deck.name, cards: cards, length: length, model: self)
+        deckID: deck.id, deckName: deck.name, cards: cards, length: length, model: self,
+        leaderboardID: leaderboardID)
     }
+  }
+
+  // Die Rangliste eines Decks. Nur Decks aus „Entdecken“ haben eine, und nur auf oberster Ebene, denn der
+  // Ordnername muss dem im Katalog entsprechen.
+  func leaderboardID(for node: DeckNode) -> String? { leaderboardID(forDeckID: node.id) }
+
+  func leaderboardID(forDeckID id: String) -> String? {
+    #if DEBUG
+      if ranking is FakeRankingService { return "debug.board" }
+    #endif
+    return leaderboards[id]
+  }
+
+  // Der Katalog sagt, welche Decks eine Rangliste haben. Ein leerer Katalog ändert nichts.
+  func learnLeaderboards(from catalog: DiscoverCatalog) {
+    guard !catalog.decks.isEmpty else { return }
+    var map: [String: String] = [:]
+    for deck in catalog.decks {
+      if let id = deck.leaderboard, QuizRanking.isValidLeaderboardID(id) { map[deck.folderName] = id }
+    }
+    guard map != leaderboards else { return }
+    leaderboards = map
+    defaults.set(map, forKey: Keys.leaderboards)
+  }
+
+  // Beim Start leise nachsehen, damit auch Decks, die über iCloud von einem anderen Gerät kommen, ihre
+  // Rangliste kennen. Fehler sind egal: dann gilt der zuletzt gelernte Stand.
+  func refreshLeaderboards() async {
+    var request = URLRequest(
+      url: DiscoverConfig.catalogURL(base: DiscoverConfig.baseURL),
+      cachePolicy: .reloadIgnoringLocalCacheData, timeoutInterval: 10)
+    request.setValue("application/json", forHTTPHeaderField: "Accept")
+    guard let (data, response) = try? await URLSession.shared.data(for: request),
+      (response as? HTTPURLResponse)?.statusCode == 200,
+      let catalog = try? DiscoverConfig.decode(data)
+    else { return }
+    learnLeaderboards(from: catalog)
   }
 
   // Was nötig ist, um eine Antwort wieder zurückzunehmen.

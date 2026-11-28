@@ -60,6 +60,20 @@ struct PrimaryButtonStyle: ButtonStyle {
   }
 }
 
+// Die zweite Wahl neben einem PrimaryButtonStyle: gleiche Größe, aber ohne Füllung in der Akzentfarbe.
+struct SecondaryButtonStyle: ButtonStyle {
+  func makeBody(configuration: Configuration) -> some View {
+    configuration.label
+      .font(.headline)
+      .foregroundStyle(Theme.accent)
+      .frame(maxWidth: .infinity, minHeight: 54)
+      .background(Theme.accent.opacity(0.12), in: RoundedRectangle(cornerRadius: 16, style: .continuous))
+      .opacity(configuration.isPressed ? 0.8 : 1)
+      .scaleEffect(configuration.isPressed ? 0.98 : 1)
+      .animation(.easeOut(duration: 0.12), value: configuration.isPressed)
+  }
+}
+
 // Eine Karte im Stil der Statistik: Fläche, abgerundet, ohne Schatten im Dunkelmodus.
 struct Surface: ViewModifier {
   func body(content: Content) -> some View {

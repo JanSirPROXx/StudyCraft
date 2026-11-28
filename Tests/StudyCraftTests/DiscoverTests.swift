@@ -137,6 +137,7 @@ private final class ProgressLog: @unchecked Sendable {
 
 @MainActor
 final class DiscoverFilterTests: XCTestCase {
+  private var apps: [AppModel] = []
   private func model() throws -> DiscoverModel {
     let json = """
       {"version":1,"decks":[
@@ -146,7 +147,9 @@ final class DiscoverFilterTests: XCTestCase {
     let temp = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString)
     try FileManager.default.createDirectory(at: temp, withIntermediateDirectories: true)
     try Data(json.utf8).write(to: temp.appendingPathComponent("catalog.json"))
-    return DiscoverModel(app: AppModel(), base: temp)
+    let app = AppModel()
+    apps.append(app)  // DiscoverModel hält sein AppModel nur lose
+    return DiscoverModel(app: app, base: temp)
   }
 
   func testFiltersByLanguageAndSearch() async throws {

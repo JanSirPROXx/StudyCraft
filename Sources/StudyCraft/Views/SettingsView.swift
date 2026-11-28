@@ -4,19 +4,31 @@ struct SettingsView: View {
   @Environment(AppModel.self) private var model
   @Environment(\.dismiss) private var dismiss
   @State private var picking = false
+  @State private var change: StorageChange?
+
+  // Ein Wechsel des Speicherorts wartet auf die Antwort, ob die Decks mitkommen.
+  private enum StorageChange {
+    case folder(URL)
+    case app
+  }
 
   var body: some View {
     @Bindable var model = model
     NavigationStack {
       Form {
         Section {
-          LabeledContent("Aktueller Ordner", value: model.rootName)
-          Button("Ordner wechseln …") { picking = true }
+          LabeledContent("Aktueller Speicherort", value: model.rootName)
+          Button(model.usesAppStorage ? "Ordner wählen …" : "Ordner wechseln …") { picking = true }
+          if !model.usesAppStorage {
+            Button("In der App speichern") { change = .app }
+          }
         } header: {
-          Text("Lernordner")
+          Text("Speicherort")
         } footer: {
           Text(
-            "Jeder Unterordner wird ein Deck, jede .md-Datei mit @studyCraft in der ersten Zeile liefert Karten. Der Lernfortschritt liegt im Unterordner „_StudyCraft“ und wird mit iCloud synchronisiert."
+            model.usesAppStorage
+              ? "Deine Decks liegen in der App auf diesem Gerät, ohne Synchronisierung. Wird die App gelöscht, gehen sie verloren. Wähle einen Ordner in iCloud Drive, um sie zu sichern, zu synchronisieren und mit anderen Programmen zu bearbeiten."
+              : "Jeder Unterordner wird ein Deck, jede .md-Datei mit @studyCraft in der ersten Zeile liefert Karten. Der Lernfortschritt liegt im Unterordner „_StudyCraft“ und wird mit iCloud synchronisiert."
           )
         }
 
@@ -44,7 +56,6 @@ struct SettingsView: View {
 
         Section("Hilfe") {
           NavigationLink("Kartenformat") { FormatHelpView() }
-          Button("Beispiel-Deck anlegen") { createSample() }
         }
 
         Section("Info") {
@@ -64,29 +75,44 @@ struct SettingsView: View {
       .fileImporter(isPresented: $picking, allowedContentTypes: [.folder]) { result in
         switch result {
         case .success(let url):
-          model.choose(url)
-          dismiss()
+          // Aus der App heraus fragt Einstellungen erst, ob die Decks mit umziehen.
+          if model.usesAppStorage {
+            change = .folder(url)
+          } else {
+            model.choose(url)
+            dismiss()
+          }
         case .failure(let error):
           model.errorMessage = error.localizedDescription
         }
       }
+      .confirmationDialog(
+        change.map { if case .app = $0 { "In der App speichern?" } else { "In den neuen Ordner wechseln?" } } ?? "",
+        isPresented: Binding(get: { change != nil }, set: { if !$0 { change = nil } }),
+        titleVisibility: .visible
+      ) {
+        Button("Decks mitnehmen") { apply(copy: true) }
+        Button("Ohne Decks wechseln") { apply(copy: false) }
+        Button("Abbrechen", role: .cancel) {}
+      } message: {
+        Text("Die Decks werden kopiert, nichts wird überschrieben. Am alten Ort bleiben sie liegen.")
+      }
     }
   }
 
-  private func createSample() {
-    guard let root = model.rootURL else { return }
-    do {
-      try SampleDeck.write(into: root)
-      Task { await model.refresh() }
-      dismiss()
-    } catch {
-      model.errorMessage = "Das Beispiel-Deck konnte nicht angelegt werden: \(error.localizedDescription)"
+  private func apply(copy: Bool) {
+    switch change {
+    case .folder(let url): model.choose(url, copyFromApp: copy)
+    case .app: model.useAppStorage(copyFromFolder: copy)
+    case nil: return
     }
+    change = nil
+    dismiss()
   }
 }
 
 struct FormatHelpView: View {
-  private let example = SampleDeck.formatExample
+  private let example = FormatExample.text
 
   var body: some View {
     ScrollView {

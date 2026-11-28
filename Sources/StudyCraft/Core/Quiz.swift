@@ -55,6 +55,7 @@ struct QuizResult: Codable, Identifiable, Equatable, Sendable {
   var seconds: TimeInterval
   var wrongCardIDs: [String]
   var topics: [String: TopicScore]
+  var ranked: Bool? = nil  // die Runde zählte für eine Game-Center-Rangliste
 
   var fraction: Double { total == 0 ? 0 : Double(correct) / Double(total) }
   var percent: Int { Int((fraction * 100).rounded()) }
