@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-27",
+ "updated": "2026-11-29",
  "decks": [
   {
    "id": "capitals-of-the-world",
@@ -30,7 +30,8 @@
    "categories": [
     "geografie"
    ],
-   "added": "2026-11-20"
+   "added": "2026-11-20",
+   "leaderboard": "quiz.capitals_of_the_world"
   },
   {
    "id": "countries-on-the-map",
@@ -254,7 +255,8 @@
    "categories": [
     "geografie"
    ],
-   "added": "2026-11-20"
+   "added": "2026-11-20",
+   "leaderboard": "quiz.countries_on_the_map"
   },
   {
    "id": "schweiz-allgemeinwissen",
@@ -345,7 +347,8 @@
     "schweiz",
     "quiz"
    ],
-   "added": "2026-11-20"
+   "added": "2026-11-20",
+   "leaderboard": "quiz.schweiz_allgemeinwissen"
   },
   {
    "id": "famous-persons",
@@ -457,7 +460,8 @@
    ],
    "series": "famous-persons",
    "seriesOrder": 1,
-   "added": "2026-11-20"
+   "added": "2026-11-20",
+   "leaderboard": "quiz.famous_persons"
   },
   {
    "id": "famous-persons-02",
@@ -663,7 +667,8 @@
    "series": "famous-persons",
    "seriesOrder": 2,
    "added": "2026-11-27",
-   "featured": true
+   "featured": true,
+   "leaderboard": "quiz.famous_persons_02"
   },
   {
    "id": "computer-science-100",
@@ -691,7 +696,8 @@
    "categories": [
     "wissenschaft"
    ],
-   "added": "2026-11-20"
+   "added": "2026-11-20",
+   "leaderboard": "quiz.computer_science_100"
   },
   {
    "id": "flaggen-der-welt",
@@ -917,7 +923,8 @@
     "geografie"
    ],
    "added": "2026-11-21",
-   "featured": true
+   "featured": true,
+   "leaderboard": "quiz.flaggen_der_welt"
   },
   {
    "id": "sehenswuerdigkeiten-der-welt",
@@ -1019,7 +1026,8 @@
    "categories": [
     "geografie"
    ],
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "leaderboard": "quiz.sehenswuerdigkeiten_der_welt"
   },
   {
    "id": "seltene-tiere",
@@ -1090,7 +1098,8 @@
     "natur"
    ],
    "added": "2026-11-21",
-   "featured": true
+   "featured": true,
+   "leaderboard": "quiz.seltene_tiere"
   },
   {
    "id": "schweiz-auf-der-karte",
@@ -1244,7 +1253,8 @@
     "geografie"
    ],
    "added": "2026-11-21",
-   "featured": true
+   "featured": true,
+   "leaderboard": "quiz.schweiz_auf_der_karte"
   },
   {
    "id": "geschichte-und-erfindungen",
@@ -1276,7 +1286,8 @@
     "geschichte"
    ],
    "added": "2026-11-21",
-   "featured": true
+   "featured": true,
+   "leaderboard": "quiz.geschichte_und_erfindungen"
   },
   {
    "id": "pubquiz-edition-01",
@@ -1311,7 +1322,8 @@
    ],
    "series": "pubquiz",
    "seriesOrder": 1,
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "leaderboard": "quiz.pubquiz_edition_01"
   },
   {
    "id": "pubquiz-edition-02",
@@ -1345,7 +1357,8 @@
    ],
    "series": "pubquiz",
    "seriesOrder": 2,
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "leaderboard": "quiz.pubquiz_edition_02"
   },
   {
    "id": "pubquiz-edition-03",
@@ -1379,7 +1392,8 @@
    ],
    "series": "pubquiz",
    "seriesOrder": 3,
-   "added": "2026-11-27"
+   "added": "2026-11-27",
+   "leaderboard": "quiz.pubquiz_edition_03"
   },
   {
    "id": "pubquiz-edition-04",
@@ -1413,7 +1427,8 @@
    ],
    "series": "pubquiz",
    "seriesOrder": 4,
-   "added": "2026-11-27"
+   "added": "2026-11-27",
+   "leaderboard": "quiz.pubquiz_edition_04"
   },
   {
    "id": "pubquiz-edition-05",
@@ -1447,7 +1462,8 @@
    ],
    "series": "pubquiz",
    "seriesOrder": 5,
-   "added": "2026-11-27"
+   "added": "2026-11-27",
+   "leaderboard": "quiz.pubquiz_edition_05"
   },
   {
    "id": "pubquiz-edition-06",
@@ -1481,7 +1497,8 @@
    ],
    "series": "pubquiz",
    "seriesOrder": 6,
-   "added": "2026-11-27"
+   "added": "2026-11-27",
+   "leaderboard": "quiz.pubquiz_edition_06"
   },
   {
    "id": "pubquiz-edition-07",
@@ -1515,7 +1532,8 @@
    ],
    "series": "pubquiz",
    "seriesOrder": 7,
-   "added": "2026-11-27"
+   "added": "2026-11-27",
+   "leaderboard": "quiz.pubquiz_edition_07"
   },
   {
    "id": "pubquiz-edition-08",
@@ -1549,7 +1567,8 @@
    ],
    "series": "pubquiz",
    "seriesOrder": 8,
-   "added": "2026-11-27"
+   "added": "2026-11-27",
+   "leaderboard": "quiz.pubquiz_edition_08"
   },
   {
    "id": "pubquiz-edition-09",
@@ -1583,7 +1602,8 @@
    ],
    "series": "pubquiz",
    "seriesOrder": 9,
-   "added": "2026-11-27"
+   "added": "2026-11-27",
+   "leaderboard": "quiz.pubquiz_edition_09"
   },
   {
    "id": "pubquiz-edition-10",
@@ -1617,7 +1637,8 @@
    ],
    "series": "pubquiz",
    "seriesOrder": 10,
-   "added": "2026-11-27"
+   "added": "2026-11-27",
+   "leaderboard": "quiz.pubquiz_edition_10"
   }
  ],
  "categories": [

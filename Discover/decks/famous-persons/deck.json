@@ -20,5 +20,6 @@
   ],
   "series": "famous-persons",
   "seriesOrder": 1,
-  "added": "2026-11-20"
+  "added": "2026-11-20",
+  "leaderboard": "quiz.famous_persons"
 }

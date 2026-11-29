@@ -21,5 +21,6 @@
   "series": "famous-persons",
   "seriesOrder": 2,
   "added": "2026-11-27",
-  "featured": true
+  "featured": true,
+  "leaderboard": "quiz.famous_persons_02"
 }
