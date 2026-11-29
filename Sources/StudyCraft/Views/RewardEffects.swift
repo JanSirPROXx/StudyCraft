@@ -12,6 +12,8 @@ final class RewardController {
   private(set) var charging = false
   private(set) var burstSerial = 0
   private(set) var smallSerial = 0
+  private(set) var failSerial = 0
+  private(set) var failWord = "DANEBEN!"
   private(set) var word = "AHA!"
   private(set) var combo = 0  // richtige Antworten in Folge in dieser Sitzung
 
@@ -72,6 +74,18 @@ final class RewardController {
     smallSerial += 1
   }
 
+  private static let failWords = ["DANEBEN!", "AUTSCH!", "SO KNAPP!", "NÄCHSTES MAL!", "UPS!"]
+
+  // Im Quiz „nicht gewusst“: ein rotes Kreuz mit Wackeln, dumpfer Haptik und einem traurigen Ton. Die Serie reißt ab.
+  func fail() {
+    cancelCharge()
+    combo = 0
+    failWord = Self.failWords.randomElement() ?? "DANEBEN!"
+    if haptics.supported { haptics.playFail() } else { Haptics.failure() }
+    if soundEnabled { audio.playFail() }
+    failSerial += 1
+  }
+
   // „Schwer“ oder „Nochmal“: die Serie reißt ab, ohne dass etwas passiert.
   func breakCombo() {
     cancelCharge()
@@ -86,6 +100,7 @@ struct RewardLayer: View {
 
   @State private var burstStart: Date?
   @State private var smallStart: Date?
+  @State private var failStart: Date?
   @State private var pieces: [Piece] = []
   @State private var active = false
   @State private var sleepTask: Task<Void, Never>?
@@ -97,6 +112,7 @@ struct RewardLayer: View {
         let origin = CGPoint(x: geometry.size.width / 2, y: geometry.size.height * 0.42)
         let burstTime = burstStart.map { now.timeIntervalSince($0) }
         let smallTime = smallStart.map { now.timeIntervalSince($0) }
+        let failTime = failStart.map { now.timeIntervalSince($0) }
         let clock = now.timeIntervalSinceReferenceDate
 
         ZStack {
@@ -130,6 +146,13 @@ struct RewardLayer: View {
             SmallCheck(time: t)
               .position(origin)
           }
+          if let t = failTime, t < 1.6 {
+            FailFlash(time: t)
+            FailMark(time: t)
+              .position(origin)
+            FailWord(text: controller.failWord, time: t)
+              .position(x: origin.x, y: max(90, origin.y - 120))
+          }
         }
         .frame(width: geometry.size.width, height: geometry.size.height)
       }
@@ -139,6 +162,10 @@ struct RewardLayer: View {
       pieces = Piece.confetti(count: 100) + Piece.stars(count: 26) + Piece.checks(count: 7)
       burstStart = Date()
       wake(for: 2.7)
+    }
+    .onChange(of: controller.failSerial) {
+      failStart = Date()
+      wake(for: 1.7)
     }
     .onChange(of: controller.smallSerial) {
       pieces = Piece.stars(count: 12, spread: 0.7) + Piece.checks(count: 3, spread: 0.7)
@@ -385,6 +412,84 @@ private struct SmallCheck: View {
 
   private static func spring(_ t: Double) -> Double {
     t <= 0 ? 0.01 : 1 - exp(-t * 10) * cos(t * 17)
+  }
+}
+
+// MARK: Nicht gewusst
+
+private let failRed = Color(red: 0.95, green: 0.25, blue: 0.22)
+
+// Ein roter Schimmer am Bildrand, der schnell verblasst.
+private struct FailFlash: View {
+  let time: Double
+
+  var body: some View {
+    Rectangle()
+      .fill(
+        RadialGradient(
+          colors: [.clear, failRed.opacity(0.55)], center: .center, startRadius: 120, endRadius: 520)
+      )
+      .opacity(max(0, exp(-time * 3.2)))
+      .ignoresSafeArea()
+  }
+}
+
+// Ein rotes Kreuz, das einschlägt, kurz wackelt und verschwindet.
+private struct FailMark: View {
+  let time: Double
+
+  var body: some View {
+    let appear = time <= 0 ? 0.01 : 1 - exp(-time * 11) * cos(time * 18)
+    let shake = sin(time * 44) * 14 * exp(-time * 4.5)
+    let fade = max(0, min(1, (1.3 - time) / 0.3))
+    ZStack {
+      Circle()
+        .strokeBorder(failRed.opacity(max(0, 1 - time * 2.2)), lineWidth: 4)
+        .frame(width: 70 + 200 * min(1, time / 0.45), height: 70 + 200 * min(1, time / 0.45))
+      Canvas { context, size in
+        let r: CGFloat = 34
+        var layer = context
+        layer.translateBy(x: size.width / 2, y: size.height / 2)
+        layer.fill(Path(ellipseIn: CGRect(x: -r, y: -r, width: 2 * r, height: 2 * r)), with: .color(failRed))
+        var cross = Path()
+        cross.move(to: CGPoint(x: -r * 0.38, y: -r * 0.38))
+        cross.addLine(to: CGPoint(x: r * 0.38, y: r * 0.38))
+        cross.move(to: CGPoint(x: r * 0.38, y: -r * 0.38))
+        cross.addLine(to: CGPoint(x: -r * 0.38, y: r * 0.38))
+        layer.stroke(
+          cross, with: .color(.white),
+          style: StrokeStyle(lineWidth: r * 0.26, lineCap: .round))
+      }
+      .frame(width: 100, height: 100)
+      .scaleEffect(appear)
+      .shadow(color: failRed.opacity(0.7), radius: 16)
+    }
+    .offset(x: shake)
+    .opacity(fade)
+  }
+}
+
+private struct FailWord: View {
+  let text: String
+  let time: Double
+
+  var body: some View {
+    let appear = max(0, time - 0.08)
+    let scale = appear <= 0 ? 0.01 : 1 - exp(-appear * 9) * cos(appear * 15)
+    let opacity = min(1, appear * 12) * max(0, min(1, (1.4 - time) / 0.3))
+    Text(text)
+      .font(.system(size: 40, weight: .black, design: .rounded))
+      .minimumScaleFactor(0.5)
+      .lineLimit(1)
+      .foregroundStyle(
+        LinearGradient(
+          colors: [.white, Color(red: 1, green: 0.78, blue: 0.72), failRed], startPoint: .top, endPoint: .bottom)
+      )
+      .shadow(color: Color(red: 0.45, green: 0.05, blue: 0.05).opacity(0.9), radius: 0, x: 0, y: 4)
+      .rotationEffect(.degrees(3 * sin(time * 30) * exp(-time * 3)))
+      .scaleEffect(scale)
+      .opacity(opacity)
+      .padding(.horizontal, 20)
   }
 }
 

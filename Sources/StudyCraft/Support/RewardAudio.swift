@@ -8,6 +8,7 @@ final class RewardAudio {
   private var charge: AVAudioPlayer?
   private var small: AVAudioPlayer?
   private var burst: AVAudioPlayer?
+  private var fail: AVAudioPlayer?
   private var started = false
 
   func prepare() {
@@ -16,19 +17,21 @@ final class RewardAudio {
     try? AVAudioSession.sharedInstance().setCategory(.ambient, mode: .default, options: [.mixWithOthers])
     try? AVAudioSession.sharedInstance().setActive(true)
     Task.detached(priority: .userInitiated) {
-      let sounds = (Synth.charge(), Synth.small(), Synth.burst())
+      let sounds = (Synth.charge(), Synth.small(), Synth.burst(), Synth.fail())
       await MainActor.run { [weak self] in self?.install(sounds) }
     }
   }
 
-  private func install(_ sounds: (Data, Data, Data)) {
+  private func install(_ sounds: (Data, Data, Data, Data)) {
     charge = try? AVAudioPlayer(data: sounds.0)
     small = try? AVAudioPlayer(data: sounds.1)
     burst = try? AVAudioPlayer(data: sounds.2)
-    for player in [charge, small, burst] { player?.prepareToPlay() }
+    fail = try? AVAudioPlayer(data: sounds.3)
+    for player in [charge, small, burst, fail] { player?.prepareToPlay() }
     charge?.volume = 0.8
     small?.volume = 0.9
     burst?.volume = 1
+    fail?.volume = 0.85
   }
 
   func startCharge() {
@@ -51,6 +54,13 @@ final class RewardAudio {
     stopCharge()
     small?.currentTime = 0
     small?.play()
+  }
+
+  // Nicht gewusst: ein trauriges „Wom-womp“.
+  func playFail() {
+    stopCharge()
+    fail?.currentTime = 0
+    fail?.play()
   }
 
   func playBurst() {
@@ -146,6 +156,33 @@ private enum Synth {
       var value = bell(1318.5, t, decay: 5) * 0.55 + bell(1760, t - 0.09, decay: 5) * 0.5
       value += sparkle(3951, t - 0.1) * 0.12
       samples[index] = value
+    }
+    return wav(samples)
+  }
+
+  // Ein trauriges „Wom-womp“: zwei absinkende, weiche Töne (0,95 s).
+  static func fail() -> Data {
+    let duration = 0.95
+    let count = Int(duration * rate)
+    var samples = [Double](repeating: 0, count: count)
+    let notes: [(start: Double, length: Double, from: Double, to: Double)] = [
+      (0, 0.38, 392, 340), (0.36, 0.55, 330, 190),
+    ]
+    var phases = [0.0, 0.0]
+    for index in 0..<count {
+      let t = Double(index) / rate
+      var value = 0.0
+      for (number, note) in notes.enumerated() {
+        let local = t - note.start
+        guard local >= 0, local < note.length else { continue }
+        let progress = local / note.length
+        let frequency = note.from * pow(note.to / note.from, progress)
+        let vibrato = 1 + 0.018 * sin(2 * .pi * 6 * local) * progress
+        phases[number] += 2 * .pi * frequency * vibrato / rate
+        let envelope = min(1, local * 120) * pow(1 - progress, 0.7)
+        value += (sin(phases[number]) * 0.7 + sin(phases[number] * 2) * 0.22 + sin(phases[number] * 3) * 0.08) * envelope
+      }
+      samples[index] = value * min(1, (duration - t) * 20)
     }
     return wav(samples)
   }

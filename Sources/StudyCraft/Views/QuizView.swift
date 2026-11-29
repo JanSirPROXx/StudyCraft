@@ -190,6 +190,7 @@ private struct QuizCardStage: View {
   let celebrate: () -> Void
 
   @State private var dwellTask: Task<Void, Never>?
+  @State private var strong = false  // der Finger blieb lang genug: die große Belohnung ist ausgelöst
   @State private var flipped = false
   @State private var offset: CGSize
   @State private var armed = false
@@ -237,7 +238,7 @@ private struct QuizCardStage: View {
     }
     .overlay {
       if armed {
-        if reward != nil, direction == true {
+        if reward != nil, strong {
           GlowBorder()
             .allowsHitTesting(false)
             .transition(.opacity)
@@ -335,8 +336,8 @@ private struct QuizCardStage: View {
     return dx < 0 ? -shown : shown
   }
 
-  // Im Ultra-Dopamin-Modus lädt sich die Glühbirne auf, solange die Karte nach rechts gezogen bleibt: dieselbe
-  // Belohnung wie bei „Einfach“ im Lernen.
+  // Im Ultra-Dopamin-Modus lädt sich die Glühbirne auf, solange die Karte nach rechts gezogen bleibt, genau wie
+  // bei „Einfach“ im Lernen: ein schneller Wisch gibt nur das kleine Häkchen, wer hält, bekommt die große Belohnung.
   private func startCharge() {
     guard let reward else { return }
     reward.beginCharge(duration: SwipeRule.dwell)
@@ -348,7 +349,11 @@ private struct QuizCardStage: View {
         if Task.isCancelled { return }
         let progress = min(1, Date().timeIntervalSince(start) / SwipeRule.dwell)
         reward.update(progress)
-        if progress >= 1 { return }
+        if progress >= 1 {
+          strong = true
+          reward.burst()  // die Glühbirne blitzt auf, noch während der Finger hält
+          return
+        }
       }
     }
   }
@@ -356,6 +361,7 @@ private struct QuizCardStage: View {
   private func stopCharge() {
     dwellTask?.cancel()
     reward?.cancelCharge()
+    strong = false
   }
 
   private func reset() {
@@ -370,8 +376,13 @@ private struct QuizCardStage: View {
     leaving = correct
     dwellTask?.cancel()
     if let reward {
-      // Ultra-Dopamin: richtig = die Glühbirne blitzt auf, mit Vibration und Ton; falsch bringt die Serie zum Reißen.
-      if correct { reward.burst() } else { reward.breakCombo() }
+      // Ultra-Dopamin: richtig = kleines Häkchen mit Sternchen, außer die große Belohnung kam schon beim Halten;
+      // falsch gibt das rote Kreuz mit dumpfer Haptik und traurigem Ton.
+      if correct {
+        if !strong { reward.smallWin() }
+      } else {
+        reward.fail()
+      }
     } else if correct {
       Haptics.release(strong: false)
       celebrate()

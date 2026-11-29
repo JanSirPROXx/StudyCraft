@@ -105,6 +105,23 @@ final class RewardHaptics {
     play(events: events, curves: [decay], on: engine)
   }
 
+  // Nicht gewusst: zwei schwere, stumpfe Schläge, die abklingen, wie ein enttäuschtes „Oh nein“.
+  func playFail() {
+    guard let engine else { return }
+    stopRumble()
+    let events = [
+      event(.hapticTransient, intensity: 1, sharpness: 0.1, at: 0),
+      event(.hapticContinuous, intensity: 0.7, sharpness: 0.05, at: 0.02, duration: 0.2),
+      event(.hapticTransient, intensity: 0.8, sharpness: 0.05, at: 0.22),
+      event(.hapticContinuous, intensity: 0.5, sharpness: 0.05, at: 0.24, duration: 0.26),
+    ]
+    let decay = CHHapticParameterCurve(
+      parameterID: .hapticIntensityControl,
+      controlPoints: [.init(relativeTime: 0.24, value: 1), .init(relativeTime: 0.5, value: 0)],
+      relativeTime: 0)
+    play(events: events, curves: [decay], on: engine)
+  }
+
   // Ein kleiner Gewinn: zwei knackige Schläge.
   func playSmallWin() {
     guard let engine else { return }

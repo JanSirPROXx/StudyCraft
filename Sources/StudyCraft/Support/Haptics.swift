@@ -22,6 +22,9 @@ enum Haptics {
   // Ein Deck wurde geladen.
   static func success() { notify.notificationOccurred(.success) }
 
+  // Nicht gewusst, mit dem Ultra-Dopamin-Modus: der dumpfe „Fehler“-Impuls des Systems, wo es kein CoreHaptics gibt.
+  static func failure() { notify.notificationOccurred(.error) }
+
   // Beim Umdrehen.
   static func flip() { light.impactOccurred(intensity: 0.7) }
 
