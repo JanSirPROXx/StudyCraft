@@ -5,8 +5,10 @@ import SwiftUI
 struct QuizView: View {
   let session: QuizSession
   let close: () -> Void
+  @Environment(AppModel.self) private var app
   @State private var burst = 0
   @State private var confirmQuit = false
+  @State private var reward: RewardController?  // nur im Ultra-Dopamin-Modus
 
   var body: some View {
     ZStack {
@@ -21,6 +23,9 @@ struct QuizView: View {
         }
       }
       .frame(maxWidth: 820)
+    }
+    .onAppear {
+      if app.ultraDopamine, reward == nil { reward = RewardController(sound: app.ultraSound) }
     }
     .confirmationDialog("Quiz abbrechen?", isPresented: $confirmQuit, titleVisibility: .visible) {
       Button("Quiz abbrechen", role: .destructive, action: close)
@@ -101,7 +106,7 @@ struct QuizView: View {
     QuizCardStage(
       session: session, resolver: session.imageResolver(for: card),
       front: session.currentBlocks.front, back: session.currentBlocks.back,
-      celebrate: { burst += 1 }
+      reward: reward, celebrate: { burst += 1 }
     )
     .id(session.cardSerial)
     .transition(.scale(scale: 0.93).combined(with: .opacity))
@@ -109,6 +114,7 @@ struct QuizView: View {
     .padding(.bottom, 12)
     .frame(maxHeight: .infinity)
     .overlay { SparkBurst(trigger: burst).allowsHitTesting(false) }
+    .overlay { if let reward { RewardLayer(controller: reward) } }
   }
 
   // MARK: Bedienung
@@ -180,8 +186,10 @@ private struct QuizCardStage: View {
   let resolver: ImageResolver
   let front: [MDBlock]
   let back: [MDBlock]
+  let reward: RewardController?
   let celebrate: () -> Void
 
+  @State private var dwellTask: Task<Void, Never>?
   @State private var flipped = false
   @State private var offset: CGSize
   @State private var armed = false
@@ -191,8 +199,9 @@ private struct QuizCardStage: View {
 
   init(
     session: QuizSession, resolver: ImageResolver, front: [MDBlock], back: [MDBlock],
-    celebrate: @escaping () -> Void
+    reward: RewardController?, celebrate: @escaping () -> Void
   ) {
+    self.reward = reward
     self.session = session
     self.resolver = resolver
     self.front = front
@@ -228,10 +237,16 @@ private struct QuizCardStage: View {
     }
     .overlay {
       if armed {
-        RoundedRectangle(cornerRadius: 28, style: .continuous)
-          .strokeBorder(color, lineWidth: 3)
-          .allowsHitTesting(false)
-          .transition(.opacity)
+        if reward != nil, direction == true {
+          GlowBorder()
+            .allowsHitTesting(false)
+            .transition(.opacity)
+        } else {
+          RoundedRectangle(cornerRadius: 28, style: .continuous)
+            .strokeBorder(color, lineWidth: 3)
+            .allowsHitTesting(false)
+            .transition(.opacity)
+        }
       }
     }
     .animation(.easeOut(duration: 0.15), value: armed)
@@ -265,6 +280,10 @@ private struct QuizCardStage: View {
       guard offset != .zero else { return }
       withAnimation(.spring(response: 0.5, dampingFraction: 0.82)) { offset = .zero }
     }
+    .onDisappear {
+      dwellTask?.cancel()
+      reward?.cancelCharge()
+    }
   }
 
   // MARK: Geste
@@ -285,7 +304,12 @@ private struct QuizCardStage: View {
         let reached = abs(value.translation.width) >= (armed ? SwipeRule.release : SwipeRule.trigger)
         if reached != armed {
           armed = reached
-          if reached { Haptics.engage() }
+          if reached {
+            Haptics.engage()
+            if value.translation.width > 0 { startCharge() }
+          } else {
+            stopCharge()
+          }
         }
       }
       .onEnded { value in
@@ -311,7 +335,31 @@ private struct QuizCardStage: View {
     return dx < 0 ? -shown : shown
   }
 
+  // Im Ultra-Dopamin-Modus lädt sich die Glühbirne auf, solange die Karte nach rechts gezogen bleibt: dieselbe
+  // Belohnung wie bei „Einfach“ im Lernen.
+  private func startCharge() {
+    guard let reward else { return }
+    reward.beginCharge(duration: SwipeRule.dwell)
+    dwellTask?.cancel()
+    dwellTask = Task { @MainActor in
+      let start = Date()
+      while !Task.isCancelled {
+        try? await Task.sleep(for: .milliseconds(16))
+        if Task.isCancelled { return }
+        let progress = min(1, Date().timeIntervalSince(start) / SwipeRule.dwell)
+        reward.update(progress)
+        if progress >= 1 { return }
+      }
+    }
+  }
+
+  private func stopCharge() {
+    dwellTask?.cancel()
+    reward?.cancelCharge()
+  }
+
   private func reset() {
+    stopCharge()
     armed = false
     withAnimation(.spring(response: 0.38, dampingFraction: 0.7)) { offset = .zero }
   }
@@ -320,7 +368,11 @@ private struct QuizCardStage: View {
   private func commit(_ correct: Bool) {
     guard leaving == nil else { return }
     leaving = correct
-    if correct {
+    dwellTask?.cancel()
+    if let reward {
+      // Ultra-Dopamin: richtig = die Glühbirne blitzt auf, mit Vibration und Ton; falsch bringt die Serie zum Reißen.
+      if correct { reward.burst() } else { reward.breakCombo() }
+    } else if correct {
       Haptics.release(strong: false)
       celebrate()
     } else {
