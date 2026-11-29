@@ -93,9 +93,8 @@ struct WelcomeView: View {
   var body: some View {
     VStack(spacing: 22) {
       Spacer()
-      Image(systemName: "rectangle.stack.fill")
-        .font(.system(size: 64, weight: .light))
-        .foregroundStyle(Theme.newBlue)
+      AppLogoMark(stage: 3)
+        .frame(width: 112, height: 112)
       VStack(spacing: 10) {
         Text("StudyCraft")
           .font(.system(size: 36, weight: .bold))

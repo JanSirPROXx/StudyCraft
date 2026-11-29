@@ -182,7 +182,7 @@ struct DeckListView: View {
         }
       }
     } message: {
-      Text("Als Nächstes schreibst du die erste Karte. Das Deck ist ein Ordner im Lernordner.")
+      Text("Als Nächstes schreibst du die erste Karte. Das Deck ist ein Ordner mit Markdown-Dateien.")
     }
     .alert("Deck umbenennen", isPresented: Binding(get: { renaming != nil }, set: { if !$0 { renaming = nil } })) {
       TextField("Name", text: $renameText)
@@ -218,7 +218,7 @@ struct DeckListView: View {
     if !model.hasScanned {
       VStack(spacing: 14) {
         ProgressView()
-        Text("Lernordner wird gelesen …")
+        Text("Decks werden gelesen …")
           .font(.subheadline)
           .foregroundStyle(Theme.textSecondary)
       }

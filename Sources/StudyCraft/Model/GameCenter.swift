@@ -21,8 +21,15 @@ protocol RankingService: AnyObject {
 final class GameCenterService: RankingService {
   private(set) var isSignedIn = false
   @ObservationIgnored private var started = false
+  @ObservationIgnored private var presenting = false  // der Anmeldebildschirm von Apple ist offen
   @ObservationIgnored private var waiters: [CheckedContinuation<Void, Never>] = []
+  @ObservationIgnored private var giveUp: Task<Void, Never>?
   @ObservationIgnored private let dismisser = Dismisser()
+
+  // Wie lange Game Center Zeit hat, sich zu melden, bevor der Spieler als nicht angemeldet gilt. Zeigt Apple den
+  // Anmeldebildschirm, bekommt der Spieler deutlich länger.
+  static let answerTimeout: Duration = .seconds(8)
+  static let signInTimeout: Duration = .seconds(120)
 
   func authenticate() async {
     if GKLocalPlayer.local.isAuthenticated {
@@ -31,6 +38,7 @@ final class GameCenterService: RankingService {
     }
     await withCheckedContinuation { (continuation: CheckedContinuation<Void, Never>) in
       waiters.append(continuation)
+      scheduleGiveUp(presenting ? Self.signInTimeout : Self.answerTimeout)
       guard !started else { return }
       started = true
       GKLocalPlayer.local.authenticateHandler = { [weak self] controller, _ in
@@ -38,22 +46,31 @@ final class GameCenterService: RankingService {
           guard let self else { return }
           if let controller {
             // Der Anmeldebildschirm; die Antwort kommt erst, wenn er wieder zu ist.
+            self.presenting = true
+            self.scheduleGiveUp(Self.signInTimeout)
             UIApplication.shared.topViewController?.present(controller, animated: true)
             return
           }
+          self.presenting = false
           self.isSignedIn = GKLocalPlayer.local.isAuthenticated
           self.resumeWaiters()
         }
       }
-      // Wer den Anmeldebildschirm ignoriert, soll die App nicht ewig warten lassen.
-      Task { @MainActor [weak self] in
-        try? await Task.sleep(for: .seconds(90))
-        self?.resumeWaiters()
-      }
+    }
+  }
+
+  // Wer nicht antwortet, soll die App nicht ewig warten lassen.
+  private func scheduleGiveUp(_ timeout: Duration) {
+    giveUp?.cancel()
+    giveUp = Task { @MainActor [weak self] in
+      try? await Task.sleep(for: timeout)
+      guard !Task.isCancelled else { return }
+      self?.resumeWaiters()
     }
   }
 
   private func resumeWaiters() {
+    giveUp?.cancel()
     let pending = waiters
     waiters = []
     for waiter in pending { waiter.resume() }

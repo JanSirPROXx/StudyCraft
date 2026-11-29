@@ -152,7 +152,7 @@ enum DiscoverError: LocalizedError {
   var errorDescription: String? {
     switch self {
     case .server: "Der Server hat nicht geantwortet. Bitte versuche es später noch einmal."
-    case .exists(let name): "In deinem Lernordner gibt es schon einen Ordner „\(name)“."
+    case .exists(let name): "Unter deinen Decks gibt es schon ein Deck „\(name)“."
     }
   }
 }

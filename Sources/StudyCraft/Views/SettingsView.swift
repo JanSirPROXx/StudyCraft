@@ -176,7 +176,7 @@ struct CreditsView: View {
       VStack(alignment: .leading, spacing: 18) {
         block(
           "Entdecken-Decks",
-          "Die Decks in „Entdecken“ wurden für StudyCraft zusammengestellt. Sie werden beim Laden als normale Markdown-Dateien in deinen Lernordner kopiert, du kannst sie frei bearbeiten."
+          "Die Decks in „Entdecken“ wurden für StudyCraft zusammengestellt. Sie werden beim Laden als normale Markdown-Dateien in deine Decks kopiert, du kannst sie frei bearbeiten."
         )
         block(
           "Landkarten",

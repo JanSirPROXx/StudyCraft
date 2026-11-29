@@ -98,14 +98,17 @@ final class AppModel {
   // Wie weit im Voraus Lernkarten (z. B. "in 10 Minuten") schon zur Sitzung gehören.
   static let learnAhead: TimeInterval = 20 * 60
 
-  init(quizHistory: QuizHistoryStore? = nil, ranking: RankingService? = nil) {
+  init(
+    quizHistory: QuizHistoryStore? = nil, ranking: RankingService? = nil,
+    outboxDefaults: UserDefaults? = nil
+  ) {
     self.quizHistory = quizHistory ?? QuizHistoryStore()
     var service: RankingService = GameCenterService()
     #if DEBUG
       if let fake = FakeRankingService() { service = fake }
     #endif
     self.ranking = ranking ?? service
-    scoreOutbox = ScoreOutbox(service: self.ranking)
+    scoreOutbox = ScoreOutbox(service: self.ranking, defaults: outboxDefaults ?? .standard)
     leaderboards =
       UserDefaults.standard.dictionary(forKey: Keys.leaderboards) as? [String: String] ?? [:]
     usesAppStorage = UserDefaults.standard.bool(forKey: Keys.appStorage)

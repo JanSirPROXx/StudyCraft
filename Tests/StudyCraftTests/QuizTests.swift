@@ -319,6 +319,7 @@ final class ScoreOutboxTests: XCTestCase {
 final class RankedQuizTests: XCTestCase {
   private var models: [AppModel] = []
 
+  private var suites: [String] = []
   private var savedLeaderboards: Any?  // wie in AppStorageModeTests: Einstellungen der App zurücklegen
 
   override func setUp() {
@@ -328,6 +329,8 @@ final class RankedQuizTests: XCTestCase {
   }
 
   override func tearDown() {
+    for suite in suites { UserDefaults().removePersistentDomain(forName: suite) }
+    suites = []
     if let savedLeaderboards {
       UserDefaults.standard.set(savedLeaderboards, forKey: "leaderboards.v1")
     } else {
@@ -337,7 +340,11 @@ final class RankedQuizTests: XCTestCase {
   }
 
   private func model(_ stub: StubRanking) -> AppModel {
-    let model = AppModel(quizHistory: QuizHistoryStore(url: nil), ranking: stub)
+    // Eigener Speicher für offene Ergebnisse: die Tests dürfen die der App nicht lesen oder löschen.
+    let suite = "RankedQuizTests-\(UUID().uuidString)"
+    suites.append(suite)
+    let model = AppModel(
+      quizHistory: QuizHistoryStore(url: nil), ranking: stub, outboxDefaults: UserDefaults(suiteName: suite))
     models.append(model)
     return model
   }

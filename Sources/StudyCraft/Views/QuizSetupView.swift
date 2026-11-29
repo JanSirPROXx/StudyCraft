@@ -4,6 +4,7 @@ import SwiftUI
 struct QuizSetupView: View {
   let node: DeckNode
   @Environment(AppModel.self) private var app
+  @Environment(\.horizontalSizeClass) private var sizeClass
   @AppStorage("quizLength") private var storedCount = 20  // 0 = alle Fragen
   @State private var excluded: Set<String> = []
 
@@ -83,7 +84,9 @@ struct QuizSetupView: View {
       // Die Anmeldung bei Game Center beginnt erst, wenn jemand eine Rangliste vor sich hat.
       if leaderboardID != nil { await app.ranking.authenticate() }
     }
-    .presentationDetents([.medium, .large])
+    // Auf dem iPad ist das Blatt ohnehin ein schmales Fenster: dort in voller Höhe, damit die Themen Platz haben.
+    .presentationDetents(sizeClass == .regular ? [.large] : [.medium, .large])
+    .pageSizedSheet()
     .presentationDragIndicator(.visible)
   }
 
@@ -188,6 +191,17 @@ struct QuizSetupView: View {
         }
       }
       .background(Theme.card, in: RoundedRectangle(cornerRadius: 16, style: .continuous))
+    }
+  }
+}
+
+extension View {
+  // Ab iOS 18 gibt es für Blätter die Seitengröße; das iPad zeigt sonst nur ein kleines, festes Fenster.
+  @ViewBuilder fileprivate func pageSizedSheet() -> some View {
+    if #available(iOS 18.0, *) {
+      presentationSizing(.page)
+    } else {
+      self
     }
   }
 }

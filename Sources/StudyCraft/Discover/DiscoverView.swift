@@ -329,7 +329,7 @@ struct DiscoverDetailView: View {
           .buttonStyle(.bordered)
         } else {
           Text(
-            "Die Karten werden in deinen Lernordner kopiert und gehören dir: Du kannst sie danach wie jedes andere Deck bearbeiten, ergänzen oder löschen."
+            "Die Karten werden in deine Decks kopiert und gehören dir: Du kannst sie danach wie jedes andere Deck bearbeiten, ergänzen oder löschen."
           )
           .font(.footnote)
           .foregroundStyle(Theme.textTertiary)
