@@ -34,7 +34,7 @@
 ===
 **Wie viele Einwohner hat China ungefähr?**
 ---
-**Rund 1,41 Milliarden.** Indien hat China 2023 überholt. Die grösste Stadt ist Shanghai.
+**Rund 1,41 Milliarden.** Indien hat China 2023 überholt. Die grösste Stadt nach Stadtbevölkerung ist Shanghai.
 ===
 **Was war Shenzhen vor 1980?**
 ---

@@ -28,7 +28,7 @@
 ---
 **Ein System aus Qi, Yin und Yang und den fünf Wandlungsphasen.** Zu ihr zählen Akupunktur, Kräuter und Massage. Das Gelbe-Kaiser-Handbuch ist ihr Klassiker.
 ===
-**Welche Erfindung erhielt Tu Youyou 2015 den Nobelpreis?**
+**Wofür erhielt Tu Youyou 2015 den Nobelpreis für Medizin?**
 ---
 **Für Artemisinin gegen Malaria, gewonnen aus dem Einjährigen Beifuss.** Sie fand Hinweise in einem alten Text aus dem 4. Jahrhundert. Sie war die erste Chinesin mit einem naturwissenschaftlichen Nobelpreis.
 ===

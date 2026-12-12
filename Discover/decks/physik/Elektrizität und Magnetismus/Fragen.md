@@ -34,7 +34,7 @@
 ===
 **Warum leuchten Polarlichter oft grün?**
 ---
-**Geladene Teilchen des Sonnenwinds regen Sauerstoffatome in etwa 100–300 km Höhe an.** Sie senden dann grünes Licht bei 557,7 nm aus. Rot kommt von Sauerstoff in grösserer Höhe, Blau und Violett von Stickstoff.
+**Geladene Teilchen des Sonnenwinds regen Sauerstoffatome in etwa 100 bis 150 km Höhe an.** Sie senden dann grünes Licht bei 557,7 nm aus. Rot kommt von Sauerstoff in über 200 km Höhe, Blau und Violett von Stickstoff.
 ===
 **Wie gross ist die Elementarladung?**
 ---

@@ -73,7 +73,7 @@ CATEGORIES = {
         ("Worum ging es im „Stromkrieg“ Ende des 19. Jahrhunderts?",
          "**Um Gleichstrom (Edison) gegen Wechselstrom (Tesla und Westinghouse).** Wechselstrom lässt sich leichter in hohe Spannungen umformen und über weite Strecken übertragen. Er setzte sich durch."),
         ("Warum leuchten Polarlichter oft grün?",
-         "**Geladene Teilchen des Sonnenwinds regen Sauerstoffatome in etwa 100–300 km Höhe an.** Sie senden dann grünes Licht bei 557,7 nm aus. Rot kommt von Sauerstoff in grösserer Höhe, Blau und Violett von Stickstoff."),
+         "**Geladene Teilchen des Sonnenwinds regen Sauerstoffatome in etwa 100 bis 150 km Höhe an.** Sie senden dann grünes Licht bei 557,7 nm aus. Rot kommt von Sauerstoff in über 200 km Höhe, Blau und Violett von Stickstoff."),
         ("Wie gross ist die Elementarladung?",
          "**Rund 1,602 · 10⁻¹⁹ Coulomb.** Robert Millikan bestimmte sie 1909 mit seinem Öltröpfchenversuch. Seit 2019 hat sie im SI-System einen festgelegten Wert."),
     ],
@@ -206,7 +206,7 @@ CATEGORIES = {
 EXTRA = {
     "Mechanik": [
         ("Wie schnell bewegt sich ein Punkt am Äquator wegen der Erdrotation?",
-         "**Rund 1670 km/h (465 m/s).** In Zürich sind es wegen des kleineren Kreises etwa 1150 km/h. Wir merken nichts davon, weil sich alles gleichmässig mitbewegt."),
+         "**Rund 1670 km/h (465 m/s).** In Zürich sind es wegen des kleineren Kreises etwa 1130 km/h. Wir merken nichts davon, weil sich alles gleichmässig mitbewegt."),
         ("Warum stimmt die gängige Erklärung für den Auftrieb eines Flugzeugflügels nicht?",
          "**Die „gleiche Laufzeit“-Erklärung ist falsch.** Der Flügel lenkt Luft nach unten ab, dadurch entsteht nach Newton eine Gegenkraft nach oben. Die Druckunterschiede nach Bernoulli sind die Folge, nicht die Ursache."),
         ("Wie lange dauert es, bis ein Tropfen im berühmten Pechtropfen-Experiment fällt?",

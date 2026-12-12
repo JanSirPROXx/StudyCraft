@@ -5,7 +5,7 @@ ORDER = 32
 META = dict(
     title="Geschichte Europas",
     subtitle="Von Rom bis zum Kalten Krieg, mit Hintergrund zu jeder Antwort",
-    description="Rund 80 Fragen zu Römischem Reich, Hannibal, Mittelalter, Reformation, Revolutionen, Weltkriegen und Kaltem Krieg. Zu jeder Antwort gibt es einen kurzen Infotext, damit man nicht nur die Zahl, sondern auch die Geschichte dahinter kennt.",
+    description="Rund 100 Fragen zu Römischem Reich, Hannibal, Mittelalter, Reformation, Revolutionen, Weltkriegen und Kaltem Krieg. Zu jeder Antwort gibt es einen kurzen Infotext, damit man nicht nur die Zahl, sondern auch die Geschichte dahinter kennt.",
     tags=["Geschichte", "Europa", "Römisches Reich", "Kriege", "Quiz"],
     categories=["geschichte"],
     featured=False,
@@ -97,7 +97,7 @@ CATEGORIES = {
 EXTRA = {
     "Rom und die Antike": [
         ("Wie entkamen die Athener 490 v. Chr. der persischen Eroberung?",
-         "**Sie siegten bei Marathon unter Miltiades.** Ein Läufer soll die Siegesbotschaft nach Athen getragen haben, die Legende hinter dem Marathonlauf. Die Distanz von 42,195 km wurde erst bei den Spielen 1908 in London festgelegt."),
+         "**Sie siegten bei Marathon unter Miltiades.** Ein Läufer soll die Siegesbotschaft nach Athen getragen haben, die Legende hinter dem Marathonlauf. Die Distanz von 42,195 km ist erst seit den Spielen 1908 in London üblich."),
         ("Wer besiegte 480 v. Chr. die persische Flotte bei Salamis?",
          "**Die Griechen unter dem Athener Themistokles.** Er lockte die grossen persischen Schiffe in die enge Meerenge, wo sie sich gegenseitig behinderten. Der Sieg rettete die griechische Freiheit."),
         ("Wer führte Athen im 5. Jahrhundert v. Chr. in seine Blütezeit?",

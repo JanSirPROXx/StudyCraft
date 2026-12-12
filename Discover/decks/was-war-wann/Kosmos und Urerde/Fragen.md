@@ -26,8 +26,8 @@
 ===
 **Wann soll die Andromeda-Galaxie mit der Milchstrasse zusammenstossen?**
 ---
-**In etwa 4 bis 5 Milliarden Jahren.** Neuere Messungen schliessen eine Kollision nicht aus. Dabei werden Sterne kaum direkt zusammenprallen.
+**Lange galt: in etwa 4 bis 5 Milliarden Jahren.** Eine Studie von 2025 sieht aber nur eine Wahrscheinlichkeit von rund 50 % für eine Verschmelzung in den nächsten 10 Milliarden Jahren. Sterne würden dabei kaum direkt zusammenprallen.
 ===
 **Wann entstanden die ersten Galaxien?**
 ---
-**Rund 300 bis 400 Millionen Jahre nach dem Urknall.** Das James-Webb-Teleskop fand sogar früher Kandidaten. Sie sind kleiner und heller als erwartet.
+**Vermutlich schon 100 bis 200 Millionen Jahre nach dem Urknall; die frühesten bestätigten sind rund 280 Millionen Jahre alt.** Das James-Webb-Teleskop fand sie. Sie sind heller als erwartet.

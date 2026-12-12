@@ -36,6 +36,6 @@
 ---
 **Robert Noyce und Gordon Moore.** Sie verliessen Fairchild. Der Name steht für „Integrated Electronics“.
 ===
-**Was ist der Unterschied zwischen Konrad Zuses Firma und seinem Hobby?**
+**Was gründete Konrad Zuse 1949, und was tat er später?**
 ---
 **Zuse gründete 1949 die Zuse KG, einen der ersten Computerhersteller Europas, und malte später als Künstler.** Die Firma baute über 250 Rechner und ging in Siemens auf.

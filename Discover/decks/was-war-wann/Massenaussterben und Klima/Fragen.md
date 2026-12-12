@@ -34,7 +34,7 @@
 ===
 **Wann gab es im Sahara-Raum Seen und Savannen?**
 ---
-**Vor etwa 11 000 bis 5 000 Jahren, in der „Grünen Sahara“.** Felsbilder zeigen Giraffen und Rinder. Dann trocknete die Region aus.
+**Vor etwa 14 500 bis 5 500 Jahren, in der „Grünen Sahara“.** Felsbilder zeigen Giraffen und Rinder. Dann trocknete die Region aus.
 ===
 **Wann explodierte der Supervulkan Toba?**
 ---

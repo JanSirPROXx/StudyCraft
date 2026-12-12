@@ -26,7 +26,7 @@
 ===
 **Worum ging es beim Therac-25-Unglück Mitte der 1980er?**
 ---
-**Fehler in der Steuersoftware eines Bestrahlungsgeräts führten zu tödlichen Überdosen.** Mindestens sechs Patienten wurden schwer verletzt. Es ist ein Standardbeispiel für Softwaresicherheit.
+**Fehler in der Steuersoftware eines Bestrahlungsgeräts führten zu tödlichen Überdosen.** Bei sechs Unfällen starben drei Patienten. Es ist ein Standardbeispiel für Softwaresicherheit.
 ===
 **Wofür ist John Draper alias Captain Crunch bekannt?**
 ---

@@ -6,15 +6,15 @@
 ===
 **Wann war „die Welt von Pilzen besetzt“?**
 ---
-**Im Devon vor etwa 420 bis 370 Millionen Jahren, mit Prototaxites.** Er wurde bis zu 8 m hoch und überragte alle Pflanzen. Er war wohl ein Pilz oder eine Flechte.
+**Im Devon vor etwa 420 bis 370 Millionen Jahren, mit Prototaxites.** Er wurde bis zu 8 m hoch und überragte alle Pflanzen. Lange hielt man ihn für einen Pilz, eine Studie von 2026 deutet auf eine eigene, ausgestorbene Gruppe hin.
 ===
 **Wann gab es die ersten Wälder?**
 ---
-**Vor etwa 385 Millionen Jahren, im Devon, zum Beispiel bei Gilboa im Bundesstaat New York.** Die Bäume hiessen Wattieza und Archaeopteris. Sie veränderten das Klima, weil sie CO₂ banden.
+**Vor etwa 385 Millionen Jahren, im Devon, zum Beispiel bei Gilboa im Bundesstaat New York.** Der Baum hiess Wattieza, ein Verwandter der Farne. Archaeopteris folgte als erster moderner Baum und veränderte das Klima, weil die Wälder CO₂ banden.
 ===
 **Wann lebten die grossen Karbonwälder, aus denen Steinkohle entstand?**
 ---
-**Vor etwa 359 bis 299 Millionen Jahren.** Totes Holz verrottete damals kaum. Der Sauerstoffgehalt der Luft stieg auf rund 35 %.
+**Vor etwa 359 bis 299 Millionen Jahren.** Nach einer verbreiteten Erklärung verrottete totes Holz damals kaum. Der Sauerstoffgehalt der Luft stieg auf rund 35 %.
 ===
 **Wie viel Sauerstoff hatte die Luft im Karbon?**
 ---
@@ -30,12 +30,12 @@
 ===
 **Wann entstanden Gräser?**
 ---
-**Vor mindestens 70 Millionen Jahren.** Man fand Gras-Phytolithen im Kot von Dinosauriern in Indien. Weite Graslandschaften entstanden erst viel später.
+**Vor mindestens 66 Millionen Jahren, vielleicht früher.** Man fand Gras-Phytolithen im Kot von Dinosauriern in Indien. Weite Graslandschaften entstanden erst viel später.
 ===
 **Seit wann gibt es Verwandte des Ginkgos?**
 ---
 **Vor rund 270 Millionen Jahren.** Der heutige Ginkgo biloba ist die einzige Art einer uralten Gruppe. Man nennt ihn „lebendes Fossil“.
 ===
-**Wie alt ist der älteste einzelne lebende Baum?**
+**Wie alt ist der älteste sicher datierte einzelne Baum?**
 ---
-**Rund 4800 Jahre, eine Grannen-Kiefer in Kalifornien.** Sie keimte etwa zur Zeit des Baus der Pyramiden. Der genaue Standort wird geheim gehalten.
+**Rund 4800 Jahre, eine Grannen-Kiefer in Kalifornien.** Sie keimte etwa zur Zeit der ersten Pyramiden. Der genaue Standort wird geheim gehalten.

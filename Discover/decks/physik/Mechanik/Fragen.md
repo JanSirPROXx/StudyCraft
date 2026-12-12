@@ -42,7 +42,7 @@
 ===
 **Wie schnell bewegt sich ein Punkt am Äquator wegen der Erdrotation?**
 ---
-**Rund 1670 km/h (465 m/s).** In Zürich sind es wegen des kleineren Kreises etwa 1150 km/h. Wir merken nichts davon, weil sich alles gleichmässig mitbewegt.
+**Rund 1670 km/h (465 m/s).** In Zürich sind es wegen des kleineren Kreises etwa 1130 km/h. Wir merken nichts davon, weil sich alles gleichmässig mitbewegt.
 ===
 **Warum stimmt die gängige Erklärung für den Auftrieb eines Flugzeugflügels nicht?**
 ---

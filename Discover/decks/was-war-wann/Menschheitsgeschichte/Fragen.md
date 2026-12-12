@@ -38,7 +38,7 @@
 ===
 **Wann wurde Göbekli Tepe gebaut?**
 ---
-**Vor rund 11 600 Jahren in der heutigen Türkei.** Es ist älter als Ackerbau und Töpferei. Es ist das älteste bekannte Monumentalbauwerk.
+**Vor rund 11 600 Jahren in der heutigen Türkei.** Es ist älter als Ackerbau und Töpferei. Es gilt als eines der ältesten bekannten Monumentalbauwerke.
 ===
 **Wann begann die Landwirtschaft?**
 ---
@@ -60,13 +60,13 @@
 ---
 **Vor mindestens 50 000, wahrscheinlich vor bis zu 65 000 Jahren.** Dazu brauchten sie Boote, denn Wasser blieb auch bei tiefem Meeresspiegel dazwischen. Die Aborigines gehören zu den ältesten fortlaufenden Kulturen.
 ===
-**Wie alt ist das älteste bekannte Musikinstrument?**
+**Wie alt sind die ältesten sicher belegten Flöten?**
 ---
 **Vor etwa 40 000 Jahren, Flöten aus Vogelknochen und Mammutelfenbein auf der Schwäbischen Alb.** Der Fund stammt aus dem Hohle Fels. Er beweist frühe Kunst und Musik.
 ===
 **Wann buken Menschen das erste Brot?**
 ---
-**Schon vor etwa 14 400 Jahren in Jordanien, vor dem Ackerbau.** Natufier mahlten wilde Getreide- und Knollenpflanzen. Das ist über 4000 Jahre älter als der Anbau.
+**Schon vor etwa 14 400 Jahren in Jordanien, vor dem Ackerbau.** Natufier mahlten wilde Getreide- und Knollenpflanzen. Das ist mehrere tausend Jahre älter als der Anbau.
 ===
 **Wann starb Ötzi, und wo fand man ihn?**
 ---
@@ -84,9 +84,9 @@
 ---
 **Um 1250 bis 1300 n. Chr., als die Maori in Booten ankamen.** Es war eines der letzten grossen Länder, die der Mensch erreichte. Der Moa starb danach aus.
 ===
-**Wann schmückten sich Menschen erstmals mit Perlen?**
+**Wann schmückten sich Menschen schon mit Perlen?**
 ---
-**Vor etwa 75 000 Jahren, durchbohrte Muscheln aus der Blombos-Höhle in Südafrika.** Dort fand man auch Ocker mit Gravuren, rund 100 000 Jahre alt. Es sind frühe Symbole.
+**Vor mindestens 75 000 Jahren, durchbohrte Muscheln aus der Blombos-Höhle in Südafrika.** Noch ältere Muschelperlen aus Marokko sind rund 140 000 Jahre alt. Es sind frühe Symbole.
 ===
 **Wann lebte der letzte gemeinsame Vorfahre aller heutigen Lebewesen (LUCA)?**
 ---

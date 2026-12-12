@@ -14,7 +14,7 @@
 ===
 **Wie entkamen die Athener 490 v. Chr. der persischen Eroberung?**
 ---
-**Sie siegten bei Marathon unter Miltiades.** Ein Läufer soll die Siegesbotschaft nach Athen getragen haben, die Legende hinter dem Marathonlauf. Die Distanz von 42,195 km wurde erst bei den Spielen 1908 in London festgelegt.
+**Sie siegten bei Marathon unter Miltiades.** Ein Läufer soll die Siegesbotschaft nach Athen getragen haben, die Legende hinter dem Marathonlauf. Die Distanz von 42,195 km ist erst seit den Spielen 1908 in London üblich.
 ===
 **Wer besiegte 480 v. Chr. die persische Flotte bei Salamis?**
 ---

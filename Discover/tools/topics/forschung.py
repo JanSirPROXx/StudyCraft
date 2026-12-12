@@ -135,7 +135,7 @@ CATEGORIES = {
         ("Was gelang 2025 mit Zahnschmelz-Proteinen aus Südafrika?",
          "**Man analysierte Proteine aus 2 Millionen Jahre alten Zähnen von Paranthropus.** So konnte man Geschlecht und Verwandtschaft bestimmen. Das gelang bislang kaum mit DNA."),
         ("Welcher Ort in der Türkei gilt als ältestes Heiligtum und wird neu erforscht?",
-         "**Göbekli Tepe, rund 11 600 Jahre alt.** Seit 1994 laufen Grabungen. Es stellt die Annahme infrage, dass Landwirtschaft vor Tempeln kam."),
+         "**Göbekli Tepe, rund 11 600 Jahre alt.** Seit 1995 laufen Grabungen. Es stellt die Annahme infrage, dass Landwirtschaft vor Tempeln kam."),
     ],
     "Biologie, Genetik und Tiere": [
         ("Was ist Environmental DNA (eDNA)?",
@@ -160,8 +160,8 @@ CATEGORIES = {
          "**Der grösste Teil der Mikroben ist nicht kultivierbar und nur durch Sequenzierung bekannt.** Viele Gruppen sind neu. Metagenomik fand Tausende unbekannte Arten."),
     ],
     "Raumfahrt und Planeten": [
-        ("Welche Mission bringt Marsproben zur Erde?",
-         "**Die Mars Sample Return, deren Ablauf wegen Kosten überprüft wurde.** Perseverance sammelt dafür seit 2021 Proben im Jezero-Krater. Der Rückflug wurde mehrfach verschoben."),
+        ("Welche geplante Mission sollte Marsproben zur Erde bringen, wurde aber Anfang 2026 faktisch gestrichen?",
+         "**Die Mars Sample Return der NASA.** Perseverance sammelt seit 2021 Proben im Jezero-Krater. Der US-Kongress strich fast alle Mittel, wegen der hohen Kosten. China plant eine eigene Mission."),
         ("Welchen Mond untersucht die Sonde Europa Clipper?",
          "**Europa, einen Jupitermond mit Ozean unter dem Eis.** Sie startete im Oktober 2024. Sie soll ab 2030 den Mond vielfach überfliegen."),
         ("Wofür steht JUICE?",
@@ -196,7 +196,7 @@ EXTRA = {
         ("Welche Impfstoffe gegen Malaria empfahl die WHO 2021 und 2023?",
          "**RTS,S (Mosquirix) und R21/Matrix-M.** Die Wirksamkeit liegt bei etwa 30 bis 75 %. Es sind die ersten Malaria-Impfstoffe überhaupt."),
         ("Wann implantierte Neuralink erstmals einen Chip in einen Menschen?",
-         "**Im Januar 2024.** Der Gelähmte Noland Arbaugh steuerte danach einen Cursor mit Gedanken. Die Firma gehört zu mehreren Gehirn-Computer-Schnittstellen."),
+         "**Im Januar 2024.** Der Gelähmte Noland Arbaugh steuerte danach einen Cursor mit Gedanken. Es ist eine von mehreren Firmen, die Gehirn-Computer-Schnittstellen entwickeln."),
     ],
     "KI und Computer": [
         ("Was gelang KI-Systemen 2025 bei der Internationalen Mathematik-Olympiade?",
@@ -205,8 +205,8 @@ EXTRA = {
          "**Ein Verfahren, 4×4-Matrizen komplexer Zahlen mit 48 statt 49 Multiplikationen zu multiplizieren.** Es verbesserte Strassens Verfahren von 1969. Das System kombiniert Sprachmodell und Evolution."),
     ],
     "Kosmos und Teleskope": [
-        ("Welche Galaxie gilt seit 2024 als die am weitesten entfernte bestätigte?",
-         "**JADES-GS-z14-0, nur etwa 290 Millionen Jahre nach dem Urknall.** Webb entdeckte sie, die Rotverschiebung beträgt 14,3. Sie ist überraschend hell."),
+        ("Welche Galaxie gilt seit 2025 als die am weitesten entfernte bestätigte?",
+         "**MoM-z14, nur etwa 280 Millionen Jahre nach dem Urknall.** Webb bestätigte die Rotverschiebung von 14,44. Den Rekord hielt zuvor JADES-GS-z14-0 mit rund 14,3. Beide sind überraschend hell."),
         ("Was wurde 2025 mit dem Gravitationswellen-Signal GW250114 geprüft?",
          "**Hawkings Flächensatz: die Fläche des Ereignishorizonts wächst bei Verschmelzungen.** Es war das lauteste Signal bisher. Es bestätigte auch die Vorhersagen von Einstein."),
         ("Welches Objekt wurde im Juli 2025 als dritter interstellarer Besucher entdeckt?",
@@ -243,8 +243,8 @@ EXTRA = {
          "**In der Baishiya-Karsthöhle in Tibet auf rund 3300 m, der Kiefer ist rund 160 000 Jahre alt.** Proteine bestätigten die Zuordnung. Das erklärt die Anpassung der Tibeter ans Höhenklima."),
     ],
     "Raumfahrt und Planeten": [
-        ("Was ist Artemis II?",
-         "**Der erste bemannte Flug des Artemis-Programms, bei dem vier Astronauten den Mond umrunden, ohne zu landen.** Es folgt auf den unbemannten Test von 2022. Ein späterer Flug soll Menschen landen."),
+        ("Was war Artemis II im April 2026?",
+         "**Der erste bemannte Flug des Artemis-Programms: Vier Astronauten flogen um den Mond, ohne zu landen.** Der Start war am 1. April, die Landung im Pazifik am 10. April. Sie entfernten sich weiter von der Erde als je Menschen zuvor, auch weiter als bei Apollo 13."),
     ],
 }
 for _cat, _qs in EXTRA.items():

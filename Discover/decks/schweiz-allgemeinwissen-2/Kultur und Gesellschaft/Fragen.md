@@ -34,7 +34,7 @@
 ===
 **Welcher Basler Mathematiker lieferte Beiträge zur Analysis, Zahlentheorie und Graphentheorie?**
 ---
-**Leonhard Euler, geboren 1707 in Basel.** Er arbeitete in Sankt Petersburg und Berlin. Er veröffentlichte rund 800 Arbeiten.
+**Leonhard Euler, geboren 1707 in Basel.** Er arbeitete in Sankt Petersburg und Berlin. Er veröffentlichte über 800 Arbeiten.
 ===
 **Welcher Genfer Philosoph schrieb „Der Gesellschaftsvertrag“ (1762)?**
 ---

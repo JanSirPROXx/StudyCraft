@@ -76,6 +76,6 @@
 ---
 **50,3 %.** Auch die Mehrheit der Stände stimmte zu. Die Umsetzung wurde nur abgeschwächt mit dem Inländervorrang ausgeführt.
 ===
-**Wie viele Ja-Stimmen erhielt die Initiative „Ehe für alle“ im September 2021?**
+**Wie viel Prozent stimmten im September 2021 der „Ehe für alle“ zu?**
 ---
-**64,1 %.** Die Vorlage war ein Gesetz mit fakultativem Referendum.
+**64,1 %.** Es war eine Gesetzesänderung, über die per Referendum abgestimmt wurde.

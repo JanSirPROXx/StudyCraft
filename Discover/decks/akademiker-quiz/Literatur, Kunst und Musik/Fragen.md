@@ -38,7 +38,7 @@
 ===
 **Wer gründete 1919 in Weimar das Bauhaus?**
 ---
-**Walter Gropius.** Die Schule verband Kunst, Handwerk und Industrie. 1933 wurde sie von den Nationalsozialisten geschlossen.
+**Walter Gropius.** Die Schule verband Kunst, Handwerk und Industrie. 1933 löste sie sich unter dem Druck der Nationalsozialisten auf.
 ===
 **Wann erschien die Gutenberg-Bibel?**
 ---

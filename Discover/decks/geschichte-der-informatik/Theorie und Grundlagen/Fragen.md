@@ -10,7 +10,7 @@
 ===
 **Was veröffentlichte Claude Shannon 1948?**
 ---
-**„A Mathematical Theory of Communication“, die Grundlage der Informationstheorie.** Er führte das Bit als Mass für Information ein und zeigte, wie man Daten fehlerfrei übertragen kann. Der Name der KI „Claude“ von Anthropic wird allgemein auf ihn zurückgeführt.
+**„A Mathematical Theory of Communication“, die Grundlage der Informationstheorie.** Er führte das Bit als Mass für Information ein und zeigte, wie man Daten fehlerfrei übertragen kann. Der Name der KI „Claude“ von Anthropic wird weithin auf ihn bezogen, ausdrücklich bestätigt hat Anthropic das nicht.
 ===
 **Was zeigte Shannon in seiner Masterarbeit 1937?**
 ---

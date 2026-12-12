@@ -34,7 +34,7 @@
 ===
 **Welcher Ort in der Türkei gilt als ältestes Heiligtum und wird neu erforscht?**
 ---
-**Göbekli Tepe, rund 11 600 Jahre alt.** Seit 1994 laufen Grabungen. Es stellt die Annahme infrage, dass Landwirtschaft vor Tempeln kam.
+**Göbekli Tepe, rund 11 600 Jahre alt.** Seit 1995 laufen Grabungen. Es stellt die Annahme infrage, dass Landwirtschaft vor Tempeln kam.
 ===
 **Wie alt ist die älteste entschlüsselte DNA eines Urmenschen?**
 ---

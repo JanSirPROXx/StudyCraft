@@ -40,9 +40,9 @@
 ---
 **Im Juli 2023, um Dunkle Materie und Dunkle Energie zu kartieren.** Sie vermisst Milliarden Galaxien. Das Teleskop liegt wie Webb beim Lagrange-Punkt L2.
 ===
-**Welche Galaxie gilt seit 2024 als die am weitesten entfernte bestätigte?**
+**Welche Galaxie gilt seit 2025 als die am weitesten entfernte bestätigte?**
 ---
-**JADES-GS-z14-0, nur etwa 290 Millionen Jahre nach dem Urknall.** Webb entdeckte sie, die Rotverschiebung beträgt 14,3. Sie ist überraschend hell.
+**MoM-z14, nur etwa 280 Millionen Jahre nach dem Urknall.** Webb bestätigte die Rotverschiebung von 14,44. Den Rekord hielt zuvor JADES-GS-z14-0 mit rund 14,3. Beide sind überraschend hell.
 ===
 **Was wurde 2025 mit dem Gravitationswellen-Signal GW250114 geprüft?**
 ---

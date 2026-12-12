@@ -12,7 +12,7 @@
 ---
 **Albert Hofmann bei Sandoz in Basel.** Die Wirkung bemerkte er erst 1943. Die Velofahrt vom 19. April 1943 ist als „Bicycle Day“ bekannt.
 ===
-**Welcher Basler erhielt 1948 den Nobelpreis für Medizin?**
+**Welcher bei Geigy in Basel arbeitende Chemiker erhielt 1948 den Nobelpreis für Medizin?**
 ---
 **Paul Hermann Müller für die Entdeckung der insektiziden Wirkung von DDT.** Er arbeitete bei Geigy. DDT wurde später wegen Umweltschäden weitgehend verboten.
 ===
@@ -60,9 +60,9 @@
 ---
 **Jacques Piccard und der Amerikaner Don Walsh in knapp 11 000 m Tiefe.** Der Vater Auguste hatte das Gerät konstruiert. Dafür fuhr er 1931 mit einem Ballon bis in die Stratosphäre.
 ===
-**Welcher Genfer Forscher postulierte die Eiszeittheorie?**
+**Welcher aus Môtier im Kanton Freiburg stammende Forscher begründete die Eiszeittheorie?**
 ---
-**Louis Agassiz aus Môtier, später Neuenburg und Harvard.** Er veröffentlichte 1840 „Études sur les glaciers“. Gletscher hatten einst die Alpen weit überdeckt.
+**Louis Agassiz, der später in Neuenburg und an der Harvard-Universität lehrte.** Er veröffentlichte 1840 „Études sur les glaciers“. Gletscher hatten einst die Alpen weit überdeckt.
 ===
 **Wer erfand das Cellophan?**
 ---

@@ -108,7 +108,7 @@ CATEGORIES = {
          "**Das erste Papiergeld der Welt, Jiaozi in Sichuan.** Es ersetzte schwere Eisenmünzen. Marco Polo staunte später darüber."),
         ("Was ist die traditionelle chinesische Medizin im Kern?",
          "**Ein System aus Qi, Yin und Yang und den fünf Wandlungsphasen.** Zu ihr zählen Akupunktur, Kräuter und Massage. Das Gelbe-Kaiser-Handbuch ist ihr Klassiker."),
-        ("Welche Erfindung erhielt Tu Youyou 2015 den Nobelpreis?",
+        ("Wofür erhielt Tu Youyou 2015 den Nobelpreis für Medizin?",
          "**Für Artemisinin gegen Malaria, gewonnen aus dem Einjährigen Beifuss.** Sie fand Hinweise in einem alten Text aus dem 4. Jahrhundert. Sie war die erste Chinesin mit einem naturwissenschaftlichen Nobelpreis."),
         ("Wie nennt man die chinesische Sternwarte aus der Ming-Zeit in Peking?",
          "**Das Alte Observatorium von Peking (1442).** Jesuiten wie Ferdinand Verbiest bauten dort im 17. Jahrhundert Instrumente. Sie sind bis heute erhalten."),
@@ -147,7 +147,7 @@ CATEGORIES = {
         ("Welches Ereignis in Wuhan veränderte Ende 2019 die Welt?",
          "**Der Ausbruch von COVID-19.** China riegelte die Stadt im Januar 2020 ab. Die Pandemie wurde weltweit zur Krise."),
         ("Wie viele Einwohner hat China ungefähr?",
-         "**Rund 1,41 Milliarden.** Indien hat China 2023 überholt. Die grösste Stadt ist Shanghai."),
+         "**Rund 1,41 Milliarden.** Indien hat China 2023 überholt. Die grösste Stadt nach Stadtbevölkerung ist Shanghai."),
     ],
 }
 

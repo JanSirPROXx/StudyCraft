@@ -1,8 +1,8 @@
 @studyCraft_List
 
-**Welche Mission bringt Marsproben zur Erde?**
+**Welche geplante Mission sollte Marsproben zur Erde bringen, wurde aber Anfang 2026 faktisch gestrichen?**
 ---
-**Die Mars Sample Return, deren Ablauf wegen Kosten überprüft wurde.** Perseverance sammelt dafür seit 2021 Proben im Jezero-Krater. Der Rückflug wurde mehrfach verschoben.
+**Die Mars Sample Return der NASA.** Perseverance sammelt seit 2021 Proben im Jezero-Krater. Der US-Kongress strich fast alle Mittel, wegen der hohen Kosten. China plant eine eigene Mission.
 ===
 **Welchen Mond untersucht die Sonde Europa Clipper?**
 ---
@@ -36,6 +36,6 @@
 ---
 **Rund 6000 bestätigte (Stand 2025).** Der erste um einen sonnenähnlichen Stern wurde 1995 entdeckt. Die meisten fand das Weltraumteleskop Kepler.
 ===
-**Was ist Artemis II?**
+**Was war Artemis II im April 2026?**
 ---
-**Der erste bemannte Flug des Artemis-Programms, bei dem vier Astronauten den Mond umrunden, ohne zu landen.** Es folgt auf den unbemannten Test von 2022. Ein späterer Flug soll Menschen landen.
+**Der erste bemannte Flug des Artemis-Programms: Vier Astronauten flogen um den Mond, ohne zu landen.** Der Start war am 1. April, die Landung im Pazifik am 10. April. Sie entfernten sich weiter von der Erde als je Menschen zuvor, auch weiter als bei Apollo 13.

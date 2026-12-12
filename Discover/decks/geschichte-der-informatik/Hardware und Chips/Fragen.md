@@ -36,7 +36,7 @@
 ---
 **Sie hatte 80 Spalten für je ein Zeichen.** Der Standard hielt sich so lange, dass viele Bildschirme und Terminals 80 Zeichen pro Zeile zeigten. Auch Programmiervorgaben nutzen manchmal noch diese Grenze.
 ===
-**Was sind Tom-Kilburns „Williams-Röhren“?**
+**Was sind die „Williams-Kilburn-Röhren“?**
 ---
 **Frühe Speicher aus Kathodenstrahlröhren, in denen Ladungspunkte Bits speicherten.** Der Manchester-Rechner von 1948 nutzte sie. Sie waren Vorläufer des Arbeitsspeichers.
 ===

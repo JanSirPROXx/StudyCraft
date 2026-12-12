@@ -62,4 +62,4 @@
 ===
 **Wann implantierte Neuralink erstmals einen Chip in einen Menschen?**
 ---
-**Im Januar 2024.** Der Gelähmte Noland Arbaugh steuerte danach einen Cursor mit Gedanken. Die Firma gehört zu mehreren Gehirn-Computer-Schnittstellen.
+**Im Januar 2024.** Der Gelähmte Noland Arbaugh steuerte danach einen Cursor mit Gedanken. Es ist eine von mehreren Firmen, die Gehirn-Computer-Schnittstellen entwickeln.

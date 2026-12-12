@@ -12,7 +12,7 @@
 ---
 **Osmium, mit rund 22,6 g/cm³.** Iridium liegt knapp dahinter. Ein Würfel von 10 cm Kantenlänge wöge über 22 kg.
 ===
-**Wer sagte mit seinem Periodensystem 1869 die Existenz von Germanium voraus?**
+**Wer sagte 1871 aufgrund seines Periodensystems die Existenz von Germanium voraus?**
 ---
 **Dmitri Mendelejew, der es „Eka-Silicium“ nannte.** Clemens Winkler entdeckte es 1886 in Freiberg. Die Eigenschaften stimmten erstaunlich genau.
 ===
@@ -20,7 +20,7 @@
 ---
 **Das Haber-Bosch-Verfahren (1909/1913).** Es liefert den Dünger, der etwa die Hälfte der Menschheit ernährt. Es verbraucht rund 1 bis 2 % der weltweiten Energie.
 ===
-**Welches Medikament löste in den 1960er-Jahren wegen seiner Spiegelbild-Moleküle Fehlbildungen aus?**
+**Welches Medikament löste um 1960 Fehlbildungen bei Neugeborenen aus, und was hat das mit Spiegelbild-Molekülen zu tun?**
 ---
 **Contergan (Thalidomid).** Ein Enantiomer wirkt beruhigend, das andere schädigt das ungeborene Kind. Im Körper wandeln sich die beiden ineinander um.
 ===
