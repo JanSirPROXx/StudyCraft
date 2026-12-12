@@ -247,3 +247,5 @@ EXTRA = {
 }
 for _cat, _qs in EXTRA.items():
     CATEGORIES.setdefault(_cat, []).extend(_qs)
+
+from was_war_wann_zeit import illustrate  # noqa: E402,F401  timeline picture under every answer

@@ -1,0 +1,66 @@
+Bilder von Wikimedia Commons, verkleinert, teils zugeschnitten:
+
+- HL Tau protoplanetary disk.jpg: ALMA (ESO/NAOJ/NRAO), CC BY 4.0, https://commons.wikimedia.org/wiki/File:HL_Tau_protoplanetary_disk.jpg
+- Jack Hills detrital zircons BSE micrographs.jpg: Aaron Cavosie, John Valley, gemeinfrei, https://commons.wikimedia.org/wiki/File:Jack_Hills_detrital_zircons_BSE_micrographs.jpg
+- Andromeda Galaxy (with h-alpha).jpg: Adam Evans, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Andromeda_Galaxy_(with_h-alpha).jpg
+- Webb's First Deep Field.jpg: NASA, ESA, CSA, and STScI, gemeinfrei, https://commons.wikimedia.org/wiki/File:Webb%27s_First_Deep_Field.jpg
+- Stromatolites in Shark Bay.jpg: Happy Little Nomad, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Stromatolites_in_Shark_Bay.jpg
+- Dickinsonia fossil and restoration.jpg: Ghedoghedo, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Dickinsonia_fossil_and_restoration.jpg
+- Anomalocaris canadensis - reconstruction - MUSE.jpg: Matteo De Stefano/MUSE, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Anomalocaris_canadensis_-_reconstruction_-_MUSE.jpg
+- Haikouichthys-ercaicunensis-restoration.jpg: Makergreen, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Haikouichthys-ercaicunensis-restoration.jpg
+- Cladoselache.png: EvolutionIncarnate, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cladoselache.png
+- Tiktaalik restoration by ObsidianSoul 01.png: Obsidian Soul, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Tiktaalik_restoration_by_ObsidianSoul_01.png
+- Otodus megalodon in sea restoration.jpg: Hugo Saláis, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Otodus_megalodon_in_sea_restoration.jpg
+- Trilobite Fossil.jpg: Anonymsiy, CC0, https://commons.wikimedia.org/wiki/File:Trilobite_Fossil.jpg
+- Triadobatrachus BW.jpg: Nobu Tamura, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Triadobatrachus_BW.jpg
+- Dominican-Amber-stingless-bee-2.jpg: Amber Bugs, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Dominican-Amber-stingless-bee-2.jpg
+- Aurelia aurita (Cnidaria) Luc Viatour.jpg: Luc Viatour, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Aurelia_aurita_(Cnidaria)_Luc_Viatour.jpg
+- Meganeura monyi - MUSE.jpg: Matteo De Stefano/MUSE, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Meganeura_monyi_-_MUSE.jpg
+- Marchantia polymorpha kz01.jpg: Krzysztof Ziarnek, Kenraiz, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Marchantia_polymorpha_kz01.jpg
+- Prototaxites sp..jpg: Bloopityboop, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Prototaxites_sp..jpg
+- Wattieza reconstruccion.jpg: Falconaumanni, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Wattieza_reconstruccion.jpg
+- Swamp Forest of the Carboniferous Age, H. G. Wells' Outline of History, page 9.jpg: J. F. Horrabin, gemeinfrei, https://commons.wikimedia.org/wiki/File:Swamp_Forest_of_the_Carboniferous_Age,_H._G._Wells%27_Outline_of_History,_page_9.jpg
+- Archaefructus liaoningensis.jpg: Shizhao, CC BY-SA 2.5, https://commons.wikimedia.org/wiki/File:Archaefructus_liaoningensis.jpg
+- Ginkgo biloba leaves in fall color.jpg: Erdbaer, CC0, https://commons.wikimedia.org/wiki/File:Ginkgo_biloba_leaves_in_fall_color.jpg
+- Big bristlecone pine Pinus longaeva.jpg: Dcrjsr, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Big_bristlecone_pine_Pinus_longaeva.jpg
+- Eoraptor resto. 01.png: Conty, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Eoraptor_resto._01.png
+- Archaeopteryx lithographica by durbed.jpg: Durbed, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Archaeopteryx_lithographica_by_durbed.jpg
+- Brachiosaurus DB.jpg: Dmitry Bogdanov, gemeinfrei, https://commons.wikimedia.org/wiki/File:Brachiosaurus_DB.jpg
+- Patagotitan restoration 2019.jpg: Mariol Lanzas, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Patagotitan_restoration_2019.jpg
+- Life restoration of a group of giant azhdarchids, Quetzalcoatlus northropi, foraging on a Cretaceous fern prairie.png: Mark Witton and Darren Naish, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Life_restoration_of_a_group_of_giant_azhdarchids,_Quetzalcoatlus_northropi,_foraging_on_a_Cretaceous_fern_prairie.png
+- Ichthyosaurus BW.jpg: Nobu Tamura, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Ichthyosaurus_BW.jpg
+- Proganochelys model.jpg: Ghedoghedo, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Proganochelys_model.jpg
+- Triceratops horridus.png: Connor Ashbridge, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Triceratops_horridus.png
+- Velociraptor-by-Salvatore-Rabito-Alcón.jpg: Salvatore Rabito Alcón, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Velociraptor-by-Salvatore-Rabito-Alc%C3%B3n.jpg
+- Spinosaurus life restoration with Onchopristis.jpg: Nobu Tamura, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Spinosaurus_life_restoration_with_Onchopristis.jpg
+- Protosuchus BW.jpg: Nobu Tamura, CC BY 2.5, https://commons.wikimedia.org/wiki/File:Protosuchus_BW.jpg
+- Tyrannosaurus-rex-Profile-steveoc86.png: Steveoc 86, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tyrannosaurus-rex-Profile-steveoc86.png
+- Antarctica 6400px from Blue Marble.jpg: Dave Pape, gemeinfrei, https://commons.wikimedia.org/wiki/File:Antarctica_6400px_from_Blue_Marble.jpg
+- Everest North Face toward Base Camp Tibet Luca Galuzzi 2006.jpg: Luca Galuzzi (Lucag), CC BY-SA 2.5, https://commons.wikimedia.org/wiki/File:Everest_North_Face_toward_Base_Camp_Tibet_Luca_Galuzzi_2006.jpg
+- Matterhorn Riffelsee 2005-06-11.jpg: Dirk Beyer, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Matterhorn_Riffelsee_2005-06-11.jpg
+- Cave painting from the Tassili n'Ajjer mountains.jpg: gemeinfrei, https://commons.wikimedia.org/wiki/File:Cave_painting_from_the_Tassili_n%27Ajjer_mountains.jpg
+- Lake Toba from Simalem, North Sumatra.jpg: Chapsorini, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lake_Toba_from_Simalem,_North_Sumatra.jpg
+- Morganucodon watsoni life restoration.jpg: Nobu Tamura, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Morganucodon_watsoni_life_restoration.jpg
+- Pakicetus BW.jpg: Nobu Tamura, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Pakicetus_BW.jpg
+- Onychonycteris finneyi Fossil Butte National Monument.jpg: Matthew Dillon, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Onychonycteris_finneyi_Fossil_Butte_National_Monument.jpg
+- Purgatorius BW.jpg: Nobu Tamura, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Purgatorius_BW.jpg
+- Woolly mammoth (Mammuthus primigenius) - Mauricio Antón.jpg: Mauricio Antón, CC BY 2.5, https://commons.wikimedia.org/wiki/File:Woolly_mammoth_(Mammuthus_primigenius)_-_Mauricio_Ant%C3%B3n.jpg
+- Smilodon Knight.jpg: Charles Robert Knight, gemeinfrei, https://commons.wikimedia.org/wiki/File:Smilodon_Knight.jpg
+- Cave bears by Knight.jpg: Charles R. Knight, gemeinfrei, https://commons.wikimedia.org/wiki/File:Cave_bears_by_Knight.jpg
+- Woolly rhinoceros (Coelodonta antiquitatis) - Mauricio Antón.jpg: Mauricio Antón, CC BY 2.5, https://commons.wikimedia.org/wiki/File:Woolly_rhinoceros_(Coelodonta_antiquitatis)_-_Mauricio_Ant%C3%B3n.jpg
+- Copy of Roelant Savery - Dodo.jpg: Roelant Savery, gemeinfrei, https://commons.wikimedia.org/wiki/File:Copy_of_Roelant_Savery_-_Dodo.jpg
+- Sahelanthropus tchadensis skull - Naturmuseum Senckenberg - DSC02104.JPG: Daderot, CC0, https://commons.wikimedia.org/wiki/File:Sahelanthropus_tchadensis_skull_-_Naturmuseum_Senckenberg_-_DSC02104.JPG
+- Lucy Skeleton.jpg: Andrew from Cleveland, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Lucy_Skeleton.jpg
+- Homo erectus reconstruction, Natural History Museum, London.jpg: Werner Ustorf, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Homo_erectus_reconstruction,_Natural_History_Museum,_London.jpg
+- Jebel Irhoud-1 NMNH.jpg: Jonathan Chen, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Jebel_Irhoud-1_NMNH.jpg
+- Neanderthal man reconstruction, Natural History Museum, London.jpg: Werner Ustorf, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Neanderthal_man_reconstruction,_Natural_History_Museum,_London.jpg
+- Lascaux, Megaloceros.jpg: HTO, gemeinfrei, https://commons.wikimedia.org/wiki/File:Lascaux,_Megaloceros.jpg
+- Göbekli Tepe, Urfa.jpg: Teomancimit, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe,_Urfa.jpg
+- Early writing tablet recording the allocation of beer.jpg: BabelStone, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Early_writing_tablet_recording_the_allocation_of_beer.jpg
+- Laetoli footprints replica.jpg: Momotarou2012, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Laetoli_footprints_replica.jpg
+- Flöte aus Gänsegeierknochen vom Hohle Fels im urmu.jpg: Tomatenpflanze, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Fl%C3%B6te_aus_G%C3%A4nsegeierknochen_vom_Hohle_Fels_im_urmu.jpg
+- Ricostruzione di Ötzi - Particolare del volto.jpg: Mannivu, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ricostruzione_di_%C3%96tzi_-_Particolare_del_volto.jpg
+- Ljubljana Marshes Wheel with axle (oldest wooden wheel yet discovered).jpg: Petar Milošević, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ljubljana_Marshes_Wheel_with_axle_(oldest_wooden_wheel_yet_discovered).jpg
+- 20150429 Schoeningen PrzewalskiPferd DSC05760 PtrQs.jpg: PtrQs, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:20150429_Schoeningen_PrzewalskiPferd_DSC05760_PtrQs.jpg
+- BBC-shell-beads.jpg: Chenshilwood at English Wikipedia, CC BY 2.5, https://commons.wikimedia.org/wiki/File:BBC-shell-beads.jpg
+- Dinornis robustus NT.jpg: Nobu Tamura, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Dinornis_robustus_NT.jpg

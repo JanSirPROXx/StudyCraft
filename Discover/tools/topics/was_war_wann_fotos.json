@@ -1,0 +1,514 @@
+[
+ {
+  "slug": "sonnensystem",
+  "card": "Sonnensystem",
+  "artist": "ALMA (ESO/NAOJ/NRAO)",
+  "license": "CC BY 4.0",
+  "title": "HL Tau protoplanetary disk.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:HL_Tau_protoplanetary_disk.jpg"
+ },
+ {
+  "slug": "zirkon",
+  "card": "ältesten Mineralkörner",
+  "artist": "Aaron Cavosie, John Valley",
+  "license": "gemeinfrei",
+  "title": "Jack Hills detrital zircons BSE micrographs.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Jack_Hills_detrital_zircons_BSE_micrographs.jpg"
+ },
+ {
+  "slug": "andromeda",
+  "card": "Andromeda",
+  "artist": "Adam Evans",
+  "license": "CC BY 2.0",
+  "title": "Andromeda Galaxy (with h-alpha).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Andromeda_Galaxy_(with_h-alpha).jpg"
+ },
+ {
+  "slug": "galaxien",
+  "card": "ersten Galaxien",
+  "artist": "NASA, ESA, CSA, and STScI",
+  "license": "gemeinfrei",
+  "title": "Webb's First Deep Field.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Webb%27s_First_Deep_Field.jpg"
+ },
+ {
+  "slug": "stromatolith",
+  "card": "Spuren von Leben",
+  "artist": "Happy Little Nomad",
+  "license": "CC BY-SA 2.0",
+  "title": "Stromatolites in Shark Bay.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Stromatolites_in_Shark_Bay.jpg"
+ },
+ {
+  "slug": "ediacara",
+  "card": "Vielzeller",
+  "artist": "Ghedoghedo",
+  "license": "CC BY-SA 4.0",
+  "title": "Dickinsonia fossil and restoration.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Dickinsonia_fossil_and_restoration.jpg"
+ },
+ {
+  "slug": "kambrium",
+  "card": "Kambrische Explosion",
+  "artist": "Matteo De Stefano/MUSE",
+  "license": "CC BY-SA 3.0",
+  "title": "Anomalocaris canadensis - reconstruction - MUSE.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Anomalocaris_canadensis_-_reconstruction_-_MUSE.jpg"
+ },
+ {
+  "slug": "haikouichthys",
+  "card": "ersten Wirbeltiere",
+  "artist": "Makergreen",
+  "license": "CC BY-SA 4.0",
+  "title": "Haikouichthys-ercaicunensis-restoration.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Haikouichthys-ercaicunensis-restoration.jpg"
+ },
+ {
+  "slug": "hai",
+  "card": "ersten Haie",
+  "artist": "EvolutionIncarnate",
+  "license": "CC BY-SA 4.0",
+  "title": "Cladoselache.png",
+  "source": "https://commons.wikimedia.org/wiki/File:Cladoselache.png"
+ },
+ {
+  "slug": "tiktaalik",
+  "card": "Tiktaalik",
+  "artist": "Obsidian Soul",
+  "license": "CC BY 4.0",
+  "title": "Tiktaalik restoration by ObsidianSoul 01.png",
+  "source": "https://commons.wikimedia.org/wiki/File:Tiktaalik_restoration_by_ObsidianSoul_01.png"
+ },
+ {
+  "slug": "megalodon",
+  "card": "Megalodon",
+  "artist": "Hugo Saláis",
+  "license": "CC BY 4.0",
+  "title": "Otodus megalodon in sea restoration.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Otodus_megalodon_in_sea_restoration.jpg"
+ },
+ {
+  "slug": "trilobit",
+  "card": "Trilobiten aus",
+  "artist": "Anonymsiy",
+  "license": "CC0",
+  "title": "Trilobite Fossil.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Trilobite_Fossil.jpg"
+ },
+ {
+  "slug": "frosch",
+  "card": "Frösche",
+  "artist": "Nobu Tamura",
+  "license": "CC BY 3.0",
+  "title": "Triadobatrachus BW.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Triadobatrachus_BW.jpg"
+ },
+ {
+  "slug": "biene",
+  "card": "Bienen",
+  "artist": "Amber Bugs",
+  "license": "CC BY-SA 4.0",
+  "title": "Dominican-Amber-stingless-bee-2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Dominican-Amber-stingless-bee-2.jpg"
+ },
+ {
+  "slug": "qualle",
+  "card": "Quallen",
+  "artist": "Luc Viatour",
+  "license": "CC BY-SA 3.0",
+  "title": "Aurelia aurita (Cnidaria) Luc Viatour.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Aurelia_aurita_(Cnidaria)_Luc_Viatour.jpg"
+ },
+ {
+  "slug": "libelle",
+  "card": "ersten Insekten",
+  "artist": "Matteo De Stefano/MUSE",
+  "license": "CC BY-SA 3.0",
+  "title": "Meganeura monyi - MUSE.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Meganeura_monyi_-_MUSE.jpg"
+ },
+ {
+  "slug": "moos",
+  "card": "Pflanzen an Land",
+  "artist": "Krzysztof Ziarnek, Kenraiz",
+  "license": "CC BY-SA 4.0",
+  "title": "Marchantia polymorpha kz01.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Marchantia_polymorpha_kz01.jpg"
+ },
+ {
+  "slug": "prototaxites",
+  "card": "von Pilzen besetzt",
+  "artist": "Bloopityboop",
+  "license": "CC BY-SA 4.0",
+  "title": "Prototaxites sp..jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Prototaxites_sp..jpg"
+ },
+ {
+  "slug": "wald",
+  "card": "ersten Wälder",
+  "artist": "Falconaumanni",
+  "license": "CC BY-SA 3.0",
+  "title": "Wattieza reconstruccion.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wattieza_reconstruccion.jpg"
+ },
+ {
+  "slug": "karbon",
+  "card": "Karbonwälder",
+  "artist": "J. F. Horrabin",
+  "license": "gemeinfrei",
+  "title": "Swamp Forest of the Carboniferous Age, H. G. Wells' Outline of History, page 9.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Swamp_Forest_of_the_Carboniferous_Age,_H._G._Wells%27_Outline_of_History,_page_9.jpg"
+ },
+ {
+  "slug": "bluete",
+  "card": "Blütenpflanzen?",
+  "artist": "Shizhao",
+  "license": "CC BY-SA 2.5",
+  "title": "Archaefructus liaoningensis.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Archaefructus_liaoningensis.jpg"
+ },
+ {
+  "slug": "ginkgo",
+  "card": "Ginkgos",
+  "artist": "Erdbaer",
+  "license": "CC0",
+  "title": "Ginkgo biloba leaves in fall color.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ginkgo_biloba_leaves_in_fall_color.jpg"
+ },
+ {
+  "slug": "kiefer",
+  "card": "einzelne Baum",
+  "artist": "Dcrjsr",
+  "license": "CC BY-SA 3.0",
+  "title": "Big bristlecone pine Pinus longaeva.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Big_bristlecone_pine_Pinus_longaeva.jpg"
+ },
+ {
+  "slug": "eoraptor",
+  "card": "ersten Dinosaurier",
+  "artist": "Conty",
+  "license": "CC BY 3.0",
+  "title": "Eoraptor resto. 01.png",
+  "source": "https://commons.wikimedia.org/wiki/File:Eoraptor_resto._01.png"
+ },
+ {
+  "slug": "archaeopteryx",
+  "card": "Archaeopteryx",
+  "artist": "Durbed",
+  "license": "CC BY-SA 3.0",
+  "title": "Archaeopteryx lithographica by durbed.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Archaeopteryx_lithographica_by_durbed.jpg"
+ },
+ {
+  "slug": "brachiosaurus",
+  "card": "Brachiosaurus",
+  "artist": "Dmitry Bogdanov",
+  "license": "gemeinfrei",
+  "title": "Brachiosaurus DB.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Brachiosaurus_DB.jpg"
+ },
+ {
+  "slug": "patagotitan",
+  "card": "Titanosaurier",
+  "artist": "Mariol Lanzas",
+  "license": "CC BY-SA 4.0",
+  "title": "Patagotitan restoration 2019.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Patagotitan_restoration_2019.jpg"
+ },
+ {
+  "slug": "flugsaurier",
+  "card": "Flugsaurier",
+  "artist": "Mark Witton and Darren Naish",
+  "license": "CC BY 3.0",
+  "title": "Life restoration of a group of giant azhdarchids, Quetzalcoatlus northropi, foraging on a Cretaceous fern prairie.png",
+  "source": "https://commons.wikimedia.org/wiki/File:Life_restoration_of_a_group_of_giant_azhdarchids,_Quetzalcoatlus_northropi,_foraging_on_a_Cretaceous_fern_prairie.png"
+ },
+ {
+  "slug": "ichthyosaurus",
+  "card": "Ichthyosaurier",
+  "artist": "Nobu Tamura",
+  "license": "CC BY 3.0",
+  "title": "Ichthyosaurus BW.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ichthyosaurus_BW.jpg"
+ },
+ {
+  "slug": "schildkroete",
+  "card": "Schildkröten",
+  "artist": "Ghedoghedo",
+  "license": "CC BY-SA 4.0",
+  "title": "Proganochelys model.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Proganochelys_model.jpg"
+ },
+ {
+  "slug": "triceratops",
+  "card": "Triceratops",
+  "artist": "Connor Ashbridge",
+  "license": "CC BY-SA 4.0",
+  "title": "Triceratops horridus.png",
+  "source": "https://commons.wikimedia.org/wiki/File:Triceratops_horridus.png"
+ },
+ {
+  "slug": "velociraptor",
+  "card": "Velociraptor",
+  "artist": "Salvatore Rabito Alcón",
+  "license": "CC BY 3.0",
+  "title": "Velociraptor-by-Salvatore-Rabito-Alcón.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Velociraptor-by-Salvatore-Rabito-Alc%C3%B3n.jpg"
+ },
+ {
+  "slug": "spinosaurus",
+  "card": "Spinosaurus",
+  "artist": "Nobu Tamura",
+  "license": "CC BY-SA 4.0",
+  "title": "Spinosaurus life restoration with Onchopristis.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Spinosaurus_life_restoration_with_Onchopristis.jpg"
+ },
+ {
+  "slug": "krokodil",
+  "card": "Krokodil-Verwandten",
+  "artist": "Nobu Tamura",
+  "license": "CC BY 2.5",
+  "title": "Protosuchus BW.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Protosuchus_BW.jpg"
+ },
+ {
+  "slug": "tyrannosaurus",
+  "card": "Tyrannosaurus aus",
+  "artist": "Steveoc 86",
+  "license": "CC BY-SA 4.0",
+  "title": "Tyrannosaurus-rex-Profile-steveoc86.png",
+  "source": "https://commons.wikimedia.org/wiki/File:Tyrannosaurus-rex-Profile-steveoc86.png"
+ },
+ {
+  "slug": "antarktis",
+  "card": "Antarktis dauerhaft",
+  "artist": "Dave Pape",
+  "license": "gemeinfrei",
+  "title": "Antarctica 6400px from Blue Marble.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Antarctica_6400px_from_Blue_Marble.jpg"
+ },
+ {
+  "slug": "himalaya",
+  "card": "Himalaya",
+  "artist": "Luca Galuzzi (Lucag)",
+  "license": "CC BY-SA 2.5",
+  "title": "Everest North Face toward Base Camp Tibet Luca Galuzzi 2006.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Everest_North_Face_toward_Base_Camp_Tibet_Luca_Galuzzi_2006.jpg"
+ },
+ {
+  "slug": "matterhorn",
+  "card": "Alpen",
+  "artist": "Dirk Beyer",
+  "license": "CC BY-SA 3.0",
+  "title": "Matterhorn Riffelsee 2005-06-11.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Matterhorn_Riffelsee_2005-06-11.jpg"
+ },
+ {
+  "slug": "sahara",
+  "card": "Sahara-Raum",
+  "artist": "",
+  "license": "gemeinfrei",
+  "title": "Cave painting from the Tassili n'Ajjer mountains.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Cave_painting_from_the_Tassili_n%27Ajjer_mountains.jpg"
+ },
+ {
+  "slug": "toba",
+  "card": "Toba",
+  "artist": "Chapsorini",
+  "license": "CC BY-SA 4.0",
+  "title": "Lake Toba from Simalem, North Sumatra.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Lake_Toba_from_Simalem,_North_Sumatra.jpg"
+ },
+ {
+  "slug": "saeuger",
+  "card": "ersten Säugetiere",
+  "artist": "Nobu Tamura",
+  "license": "CC BY-SA 4.0",
+  "title": "Morganucodon watsoni life restoration.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Morganucodon_watsoni_life_restoration.jpg"
+ },
+ {
+  "slug": "pakicetus",
+  "card": "noch an Land gingen",
+  "artist": "Nobu Tamura",
+  "license": "CC BY 3.0",
+  "title": "Pakicetus BW.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Pakicetus_BW.jpg"
+ },
+ {
+  "slug": "fledermaus",
+  "card": "Fledermäuse",
+  "artist": "Matthew Dillon",
+  "license": "CC BY 2.0",
+  "title": "Onychonycteris finneyi Fossil Butte National Monument.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Onychonycteris_finneyi_Fossil_Butte_National_Monument.jpg"
+ },
+ {
+  "slug": "primat",
+  "card": "ersten Primaten",
+  "artist": "Nobu Tamura",
+  "license": "CC BY 3.0",
+  "title": "Purgatorius BW.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Purgatorius_BW.jpg"
+ },
+ {
+  "slug": "mammut",
+  "card": "lebten Mammuts",
+  "artist": "Mauricio Antón",
+  "license": "CC BY 2.5",
+  "title": "Woolly mammoth (Mammuthus primigenius) - Mauricio Antón.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Woolly_mammoth_(Mammuthus_primigenius)_-_Mauricio_Ant%C3%B3n.jpg"
+ },
+ {
+  "slug": "smilodon",
+  "card": "Smilodon",
+  "artist": "Charles Robert Knight",
+  "license": "gemeinfrei",
+  "title": "Smilodon Knight.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Smilodon_Knight.jpg"
+ },
+ {
+  "slug": "hoehlenbaer",
+  "card": "Höhlenbär",
+  "artist": "Charles R. Knight",
+  "license": "gemeinfrei",
+  "title": "Cave bears by Knight.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Cave_bears_by_Knight.jpg"
+ },
+ {
+  "slug": "nashorn",
+  "card": "Wollhaarnashorn",
+  "artist": "Mauricio Antón",
+  "license": "CC BY 2.5",
+  "title": "Woolly rhinoceros (Coelodonta antiquitatis) - Mauricio Antón.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Woolly_rhinoceros_(Coelodonta_antiquitatis)_-_Mauricio_Ant%C3%B3n.jpg"
+ },
+ {
+  "slug": "dodo",
+  "card": "Dodo",
+  "artist": "Roelant Savery",
+  "license": "gemeinfrei",
+  "title": "Copy of Roelant Savery - Dodo.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Copy_of_Roelant_Savery_-_Dodo.jpg"
+ },
+ {
+  "slug": "sahelanthropus",
+  "card": "Schimpanse und Mensch",
+  "artist": "Daderot",
+  "license": "CC0",
+  "title": "Sahelanthropus tchadensis skull - Naturmuseum Senckenberg - DSC02104.JPG",
+  "source": "https://commons.wikimedia.org/wiki/File:Sahelanthropus_tchadensis_skull_-_Naturmuseum_Senckenberg_-_DSC02104.JPG"
+ },
+ {
+  "slug": "lucy",
+  "card": "Lucy",
+  "artist": "Andrew from Cleveland",
+  "license": "CC BY-SA 2.0",
+  "title": "Lucy Skeleton.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Lucy_Skeleton.jpg"
+ },
+ {
+  "slug": "erectus",
+  "card": "Homo erectus",
+  "artist": "Werner Ustorf",
+  "license": "CC BY-SA 2.0",
+  "title": "Homo erectus reconstruction, Natural History Museum, London.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Homo_erectus_reconstruction,_Natural_History_Museum,_London.jpg"
+ },
+ {
+  "slug": "sapiens",
+  "card": "Homo sapiens auf",
+  "artist": "Jonathan Chen",
+  "license": "CC BY-SA 4.0",
+  "title": "Jebel Irhoud-1 NMNH.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Jebel_Irhoud-1_NMNH.jpg"
+ },
+ {
+  "slug": "neandertaler",
+  "card": "Neandertaler aus",
+  "artist": "Werner Ustorf",
+  "license": "CC BY-SA 2.0",
+  "title": "Neanderthal man reconstruction, Natural History Museum, London.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Neanderthal_man_reconstruction,_Natural_History_Museum,_London.jpg"
+ },
+ {
+  "slug": "lascaux",
+  "card": "Lascaux",
+  "artist": "HTO",
+  "license": "gemeinfrei",
+  "title": "Lascaux, Megaloceros.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Lascaux,_Megaloceros.jpg"
+ },
+ {
+  "slug": "goebekli",
+  "card": "Göbekli",
+  "artist": "Teomancimit",
+  "license": "CC BY-SA 3.0",
+  "title": "Göbekli Tepe, Urfa.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe,_Urfa.jpg"
+ },
+ {
+  "slug": "keilschrift",
+  "card": "Schrift erfunden",
+  "artist": "BabelStone",
+  "license": "CC BY-SA 3.0",
+  "title": "Early writing tablet recording the allocation of beer.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Early_writing_tablet_recording_the_allocation_of_beer.jpg"
+ },
+ {
+  "slug": "laetoli",
+  "card": "Laetoli",
+  "artist": "Momotarou2012",
+  "license": "CC BY-SA 3.0",
+  "title": "Laetoli footprints replica.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Laetoli_footprints_replica.jpg"
+ },
+ {
+  "slug": "floete",
+  "card": "Flöten",
+  "artist": "Tomatenpflanze",
+  "license": "CC BY-SA 4.0",
+  "title": "Flöte aus Gänsegeierknochen vom Hohle Fels im urmu.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Fl%C3%B6te_aus_G%C3%A4nsegeierknochen_vom_Hohle_Fels_im_urmu.jpg"
+ },
+ {
+  "slug": "oetzi",
+  "card": "Ötzi",
+  "artist": "Mannivu",
+  "license": "CC BY-SA 4.0",
+  "title": "Ricostruzione di Ötzi - Particolare del volto.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ricostruzione_di_%C3%96tzi_-_Particolare_del_volto.jpg"
+ },
+ {
+  "slug": "rad",
+  "card": "hölzerne Rad",
+  "artist": "Petar Milošević",
+  "license": "CC BY-SA 4.0",
+  "title": "Ljubljana Marshes Wheel with axle (oldest wooden wheel yet discovered).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ljubljana_Marshes_Wheel_with_axle_(oldest_wooden_wheel_yet_discovered).jpg"
+ },
+ {
+  "slug": "pferd",
+  "card": "Pferd domestiziert",
+  "artist": "PtrQs",
+  "license": "CC BY-SA 4.0",
+  "title": "20150429 Schoeningen PrzewalskiPferd DSC05760 PtrQs.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:20150429_Schoeningen_PrzewalskiPferd_DSC05760_PtrQs.jpg"
+ },
+ {
+  "slug": "perlen",
+  "card": "mit Perlen",
+  "artist": "Chenshilwood at English Wikipedia",
+  "license": "CC BY 2.5",
+  "title": "BBC-shell-beads.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:BBC-shell-beads.jpg"
+ },
+ {
+  "slug": "moa",
+  "card": "Neuseeland",
+  "artist": "Nobu Tamura",
+  "license": "CC BY-SA 4.0",
+  "title": "Dinornis robustus NT.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Dinornis_robustus_NT.jpg"
+ }
+]

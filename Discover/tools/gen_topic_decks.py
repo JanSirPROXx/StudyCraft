@@ -54,7 +54,10 @@ def run(name):
     if "leaderboard" in old:
         meta["leaderboard"] = old["leaderboard"]
     json.dump(meta, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
-    gen_text_decks.build(deck_id, mod.CATEGORIES)
+    categories = mod.CATEGORIES
+    if hasattr(mod, "illustrate"):
+        categories = mod.illustrate(categories, os.path.join(folder, "Bilder"))
+    gen_text_decks.build(deck_id, categories)
     thumbnail(deck_id, meta, mod.THEME)
 
 
