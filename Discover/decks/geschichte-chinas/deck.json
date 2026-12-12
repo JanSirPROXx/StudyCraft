@@ -1,0 +1,21 @@
+{
+  "title": "Geschichte Chinas",
+  "subtitle": "Von den Shang bis zur Volksrepublik, mit Hintergrund zu jeder Antwort",
+  "description": "Rund 100 Fragen zu 3500 Jahren chinesischer Geschichte: Dynastien, Philosophie, Seidenstrasse, Erfindungen, Opiumkriege, Revolution und die Volksrepublik. Zu jeder Antwort gibt es einen kurzen Infotext.",
+  "tags": [
+    "China",
+    "Geschichte",
+    "Dynastien",
+    "Asien",
+    "Quiz"
+  ],
+  "categories": [
+    "geschichte"
+  ],
+  "language": "de",
+  "folderName": "Geschichte Chinas",
+  "thumbnail": "thumbnail.jpg",
+  "revision": 3,
+  "added": "2026-12-12",
+  "order": 36
+}

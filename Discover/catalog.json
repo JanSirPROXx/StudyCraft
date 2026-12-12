@@ -1979,6 +1979,271 @@
    "series": "pubquiz",
    "seriesOrder": 20,
    "added": "2026-12-12"
+  },
+  {
+   "id": "geschichte-europas",
+   "title": "Geschichte Europas",
+   "subtitle": "Von Rom bis zum Kalten Krieg, mit Hintergrund zu jeder Antwort",
+   "description": "Rund 80 Fragen zu Römischem Reich, Hannibal, Mittelalter, Reformation, Revolutionen, Weltkriegen und Kaltem Krieg. Zu jeder Antwort gibt es einen kurzen Infotext, damit man nicht nur die Zahl, sondern auch die Geschichte dahinter kennt.",
+   "language": "de",
+   "tags": [
+    "Geschichte",
+    "Europa",
+    "Römisches Reich",
+    "Kriege",
+    "Quiz"
+   ],
+   "cardCount": 101,
+   "thumbnail": "thumbnail.jpg",
+   "folderName": "Geschichte Europas",
+   "revision": 3,
+   "size": 23906,
+   "files": [
+    "Absolutismus und Revolutionen/Fragen.md",
+    "Das lange 19. Jahrhundert/Fragen.md",
+    "Erster Weltkrieg und Zwischenkriegszeit/Fragen.md",
+    "Kalter Krieg und Einigung Europas/Fragen.md",
+    "Mittelalter/Fragen.md",
+    "Renaissance, Entdeckungen und Reformation/Fragen.md",
+    "Rom und die Antike/Fragen.md",
+    "Völkerwanderung und Frühmittelalter/Fragen.md",
+    "Zweiter Weltkrieg/Fragen.md"
+   ],
+   "categories": [
+    "geschichte"
+   ],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "physik",
+   "title": "Physik",
+   "subtitle": "Von Newton bis zum Higgs-Teilchen, mit Erklärung zu jeder Antwort",
+   "description": "Rund 100 Fragen aus Mechanik, Wärme, Elektrizität, Optik, Atom- und Quantenphysik, Relativität, Teilchenphysik und von den grossen Köpfen. Nichts für den Einstieg, eher Stoff, den man als Akademikerin oder Akademiker schon einmal gehört haben könnte. Zu jeder Antwort steht, warum sie stimmt.",
+   "language": "de",
+   "tags": [
+    "Physik",
+    "Wissenschaft",
+    "Quantenphysik",
+    "Relativität",
+    "Quiz"
+   ],
+   "cardCount": 100,
+   "thumbnail": "thumbnail.jpg",
+   "folderName": "Physik",
+   "revision": 4,
+   "size": 25500,
+   "files": [
+    "Atom- und Kernphysik/Fragen.md",
+    "Einheiten und Konstanten/Fragen.md",
+    "Elektrizität und Magnetismus/Fragen.md",
+    "Köpfe der Physik/Fragen.md",
+    "Mechanik/Fragen.md",
+    "Optik und Wellen/Fragen.md",
+    "Quantenphysik/Fragen.md",
+    "Relativität und Kosmos/Fragen.md",
+    "Teilchenphysik/Fragen.md",
+    "Wärme und Thermodynamik/Fragen.md"
+   ],
+   "categories": [
+    "wissenschaft"
+   ],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "geschichte-der-informatik",
+   "title": "Geschichte der Informatik",
+   "subtitle": "Von Babbage und Zuse bis zur KI, mit Hintergrund zu jeder Antwort",
+   "description": "Rund 100 Fragen zu Rechenmaschinen, Theorie, ersten Computern, Chips, Programmiersprachen, Betriebssystemen, Internet, Pionierinnen und Pionieren, KI und berühmten Pannen. Zu jeder Antwort gibt es einen kurzen Infotext.",
+   "language": "de",
+   "tags": [
+    "Informatik",
+    "Computer",
+    "Geschichte",
+    "KI",
+    "Quiz"
+   ],
+   "cardCount": 103,
+   "thumbnail": "thumbnail.jpg",
+   "folderName": "Geschichte der Informatik",
+   "revision": 2,
+   "size": 23707,
+   "files": [
+    "Betriebssysteme und Software/Fragen.md",
+    "Die ersten Computer/Fragen.md",
+    "Hardware und Chips/Fragen.md",
+    "Internet und Web/Fragen.md",
+    "Künstliche Intelligenz/Fragen.md",
+    "Pionierinnen, Pioniere und Firmen/Fragen.md",
+    "Programmiersprachen/Fragen.md",
+    "Rechenmaschinen vor dem Computer/Fragen.md",
+    "Sicherheit, Pannen und Kuriositäten/Fragen.md",
+    "Theorie und Grundlagen/Fragen.md"
+   ],
+   "categories": [
+    "wissenschaft"
+   ],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "schweiz-allgemeinwissen-2",
+   "title": "Schweizer Allgemeinwissen 2",
+   "subtitle": "Schwer, auch für Schweizerinnen und Schweizer",
+   "description": "Rund 100 knifflige Fragen zu Geschichte, Politik, Recht, Geografie, Wirtschaft, Kultur und Wissenschaft der Schweiz. Wer den ersten Teil mühelos geschafft hat, kann sich hier die Zähne ausbeissen. Zu jeder Antwort gibt es einen Infotext.",
+   "language": "de",
+   "tags": [
+    "Schweiz",
+    "Allgemeinwissen",
+    "Politik",
+    "Geschichte",
+    "Quiz"
+   ],
+   "cardCount": 97,
+   "thumbnail": "thumbnail.jpg",
+   "folderName": "Schweizer Allgemeinwissen 2",
+   "revision": 4,
+   "size": 21338,
+   "files": [
+    "Geografie und Natur/Fragen.md",
+    "Geschichte/Fragen.md",
+    "Kultur und Gesellschaft/Fragen.md",
+    "Politik und Recht/Fragen.md",
+    "Wirtschaft und Wissenschaft/Fragen.md"
+   ],
+   "categories": [
+    "schweiz"
+   ],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "geschichte-chinas",
+   "title": "Geschichte Chinas",
+   "subtitle": "Von den Shang bis zur Volksrepublik, mit Hintergrund zu jeder Antwort",
+   "description": "Rund 100 Fragen zu 3500 Jahren chinesischer Geschichte: Dynastien, Philosophie, Seidenstrasse, Erfindungen, Opiumkriege, Revolution und die Volksrepublik. Zu jeder Antwort gibt es einen kurzen Infotext.",
+   "language": "de",
+   "tags": [
+    "China",
+    "Geschichte",
+    "Dynastien",
+    "Asien",
+    "Quiz"
+   ],
+   "cardCount": 97,
+   "thumbnail": "thumbnail.jpg",
+   "folderName": "Geschichte Chinas",
+   "revision": 3,
+   "size": 21335,
+   "files": [
+    "Frühzeit und Kaiserreichsgründung/Fragen.md",
+    "Kaiserzeit/Fragen.md",
+    "Kultur und Gesellschaft/Fragen.md",
+    "Mauern, Kanäle, Handel/Fragen.md",
+    "Moderne und Gegenwart/Fragen.md",
+    "Republik und Revolution/Fragen.md",
+    "Wissenschaft und Technik/Fragen.md"
+   ],
+   "categories": [
+    "geschichte"
+   ],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "was-war-wann",
+   "title": "Was war wann?",
+   "subtitle": "Schätze, wie lange etwas her ist, von Urknall bis Eiszeit",
+   "description": "Rund 100 Fragen, bei denen man schätzen muss, wann etwas geschah oder lebte: Dinosaurier, Pilzwälder, erste Blumen, Sauerstoff, Eiszeiten, Neandertaler, Mammuts und mehr. Zu jeder Antwort gibt es einen kurzen Infotext.",
+   "language": "de",
+   "tags": [
+    "Erdgeschichte",
+    "Evolution",
+    "Dinosaurier",
+    "Urzeit",
+    "Quiz"
+   ],
+   "cardCount": 101,
+   "thumbnail": "thumbnail.jpg",
+   "folderName": "Was war wann?",
+   "revision": 2,
+   "size": 20858,
+   "files": [
+    "Dinosaurier und Echsen/Fragen.md",
+    "Fische, Amphibien und Landgang/Fragen.md",
+    "Frühes Leben/Fragen.md",
+    "Kosmos und Urerde/Fragen.md",
+    "Massenaussterben und Klima/Fragen.md",
+    "Menschheitsgeschichte/Fragen.md",
+    "Pilze, Pflanzen und Wälder/Fragen.md",
+    "Säugetiere und Eiszeitfauna/Fragen.md"
+   ],
+   "categories": [
+    "natur"
+   ],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "forschung-aktuell",
+   "title": "Forschung aktuell",
+   "subtitle": "Was Wissenschaft in den letzten Jahren bewegt hat",
+   "description": "Rund 100 Fragen zu neuen Forschungsthemen: KI, Gen-Editierung, mRNA, Abnehmspritzen, Exoplaneten, Webb-Teleskop, Quantencomputer, Klima, Urmenschen und die jüngsten Nobelpreise. Zu jeder Antwort gibt es einen Infotext. Stand: Mitte 2026.",
+   "language": "de",
+   "tags": [
+    "Forschung",
+    "Wissenschaft",
+    "KI",
+    "Medizin",
+    "Quiz"
+   ],
+   "cardCount": 100,
+   "thumbnail": "thumbnail.jpg",
+   "folderName": "Forschung aktuell",
+   "revision": 3,
+   "size": 23649,
+   "files": [
+    "Biologie, Genetik und Tiere/Fragen.md",
+    "KI und Computer/Fragen.md",
+    "Klima und Erde/Fragen.md",
+    "Kosmos und Teleskope/Fragen.md",
+    "Medizin und Biologie/Fragen.md",
+    "Physik und Materialien/Fragen.md",
+    "Raumfahrt und Planeten/Fragen.md",
+    "Urmenschen und Archäologie/Fragen.md"
+   ],
+   "categories": [
+    "wissenschaft"
+   ],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "akademiker-quiz",
+   "title": "Akademiker-Quiz",
+   "subtitle": "Schwere Fragen quer durch alle Fächer",
+   "description": "Rund 100 knifflige Fragen aus Naturwissenschaft, Mathematik, Philosophie, Wirtschaft, Recht, Literatur, Kunst, Musik, Medizin, Sprache und Geschichte. Sie sind schwer, aber so, dass man sie mit akademischer Bildung wissen könnte. Zu jeder Antwort gibt es einen Infotext.",
+   "language": "de",
+   "tags": [
+    "Allgemeinwissen",
+    "Wissenschaft",
+    "Philosophie",
+    "Mathematik",
+    "Quiz"
+   ],
+   "cardCount": 106,
+   "thumbnail": "thumbnail.jpg",
+   "folderName": "Akademiker-Quiz",
+   "revision": 2,
+   "size": 25693,
+   "files": [
+    "Geschichte und Erde/Fragen.md",
+    "Literatur, Kunst und Musik/Fragen.md",
+    "Mathematik/Fragen.md",
+    "Medizin und Biologie/Fragen.md",
+    "Naturwissenschaft/Fragen.md",
+    "Philosophie und Wissenschaftstheorie/Fragen.md",
+    "Sprache und Informatik/Fragen.md",
+    "Wirtschaft und Recht/Fragen.md"
+   ],
+   "categories": [
+    "quiz"
+   ],
+   "added": "2026-12-12"
   }
  ],
  "categories": [
@@ -1987,7 +2252,7 @@
    "title": "Quiz und Allgemeinwissen",
    "symbol": "questionmark.bubble.fill",
    "color": "#E4572E",
-   "deckCount": 21
+   "deckCount": 22
   },
   {
    "id": "geografie",
@@ -2001,14 +2266,14 @@
    "title": "Schweiz",
    "symbol": "mountain.2.fill",
    "color": "#D7263D",
-   "deckCount": 2
+   "deckCount": 3
   },
   {
    "id": "geschichte",
    "title": "Geschichte",
    "symbol": "building.columns.fill",
    "color": "#A0702F",
-   "deckCount": 1
+   "deckCount": 3
   },
   {
    "id": "menschen",
@@ -2022,14 +2287,14 @@
    "title": "Wissenschaft und Technik",
    "symbol": "atom",
    "color": "#10A5A5",
-   "deckCount": 1
+   "deckCount": 4
   },
   {
    "id": "natur",
    "title": "Natur und Tiere",
    "symbol": "pawprint.fill",
    "color": "#3C9D4E",
-   "deckCount": 1
+   "deckCount": 2
   }
  ],
  "series": [

@@ -1,0 +1,21 @@
+{
+  "title": "Geschichte der Informatik",
+  "subtitle": "Von Babbage und Zuse bis zur KI, mit Hintergrund zu jeder Antwort",
+  "description": "Rund 100 Fragen zu Rechenmaschinen, Theorie, ersten Computern, Chips, Programmiersprachen, Betriebssystemen, Internet, Pionierinnen und Pionieren, KI und berühmten Pannen. Zu jeder Antwort gibt es einen kurzen Infotext.",
+  "tags": [
+    "Informatik",
+    "Computer",
+    "Geschichte",
+    "KI",
+    "Quiz"
+  ],
+  "categories": [
+    "wissenschaft"
+  ],
+  "language": "de",
+  "folderName": "Geschichte der Informatik",
+  "thumbnail": "thumbnail.jpg",
+  "revision": 2,
+  "added": "2026-12-12",
+  "order": 34
+}

@@ -51,6 +51,14 @@ Deck aufgebaut ist und wie man den Katalog neu erzeugt, steht in [`Discover/READ
 | Pubquiz – Edition 18 | Deutsch | 101 | Neue Woche, neue Fragen in neun Kategorien |
 | Pubquiz – Edition 19 | Deutsch | 101 | Neue Woche, neue Fragen in neun Kategorien |
 | Pubquiz – Edition 20 | Deutsch | 101 | Neue Woche, neue Fragen in neun Kategorien |
+| Geschichte Europas | Deutsch | 101 | Rom bis EU, zu jeder Antwort ein Infotext |
+| Physik | Deutsch | 100 | Von Newton bis Higgs, mit Erklärung |
+| Geschichte der Informatik | Deutsch | 103 | Von Babbage bis KI, mit Hintergrund |
+| Schweizer Allgemeinwissen 2 | Deutsch | 97 | Schwer, auch für Schweizer |
+| Geschichte Chinas | Deutsch | 97 | Von den Shang bis heute |
+| Was war wann? | Deutsch | 101 | Schätzen, wann etwas lebte oder geschah |
+| Forschung aktuell | Deutsch | 100 | Neue Forschungsthemen, Stand Mitte 2026 |
+| Akademiker-Quiz | Deutsch | 106 | Schwere Fragen quer durch alle Fächer |
 | Geschichte und Erfindungen | Deutsch | 149 | Römisches Reich bis 2026, Revolutionen, Erfindungen und Zufallsentdeckungen |
 
 ## Lernordner

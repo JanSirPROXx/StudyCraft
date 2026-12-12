@@ -1,0 +1,21 @@
+{
+  "title": "Schweizer Allgemeinwissen 2",
+  "subtitle": "Schwer, auch für Schweizerinnen und Schweizer",
+  "description": "Rund 100 knifflige Fragen zu Geschichte, Politik, Recht, Geografie, Wirtschaft, Kultur und Wissenschaft der Schweiz. Wer den ersten Teil mühelos geschafft hat, kann sich hier die Zähne ausbeissen. Zu jeder Antwort gibt es einen Infotext.",
+  "tags": [
+    "Schweiz",
+    "Allgemeinwissen",
+    "Politik",
+    "Geschichte",
+    "Quiz"
+  ],
+  "categories": [
+    "schweiz"
+  ],
+  "language": "de",
+  "folderName": "Schweizer Allgemeinwissen 2",
+  "thumbnail": "thumbnail.jpg",
+  "revision": 4,
+  "added": "2026-12-12",
+  "order": 35
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Geschichte Europas",
+  "subtitle": "Von Rom bis zum Kalten Krieg, mit Hintergrund zu jeder Antwort",
+  "description": "Rund 80 Fragen zu Römischem Reich, Hannibal, Mittelalter, Reformation, Revolutionen, Weltkriegen und Kaltem Krieg. Zu jeder Antwort gibt es einen kurzen Infotext, damit man nicht nur die Zahl, sondern auch die Geschichte dahinter kennt.",
+  "tags": [
+    "Geschichte",
+    "Europa",
+    "Römisches Reich",
+    "Kriege",
+    "Quiz"
+  ],
+  "categories": [
+    "geschichte"
+  ],
+  "featured": false,
+  "language": "de",
+  "folderName": "Geschichte Europas",
+  "thumbnail": "thumbnail.jpg",
+  "revision": 3,
+  "added": "2026-12-12",
+  "order": 32
+}

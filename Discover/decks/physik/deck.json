@@ -1,0 +1,21 @@
+{
+  "title": "Physik",
+  "subtitle": "Von Newton bis zum Higgs-Teilchen, mit Erklärung zu jeder Antwort",
+  "description": "Rund 100 Fragen aus Mechanik, Wärme, Elektrizität, Optik, Atom- und Quantenphysik, Relativität, Teilchenphysik und von den grossen Köpfen. Nichts für den Einstieg, eher Stoff, den man als Akademikerin oder Akademiker schon einmal gehört haben könnte. Zu jeder Antwort steht, warum sie stimmt.",
+  "tags": [
+    "Physik",
+    "Wissenschaft",
+    "Quantenphysik",
+    "Relativität",
+    "Quiz"
+  ],
+  "categories": [
+    "wissenschaft"
+  ],
+  "language": "de",
+  "folderName": "Physik",
+  "thumbnail": "thumbnail.jpg",
+  "revision": 4,
+  "added": "2026-12-12",
+  "order": 33
+}

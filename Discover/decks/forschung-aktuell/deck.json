@@ -1,0 +1,21 @@
+{
+  "title": "Forschung aktuell",
+  "subtitle": "Was Wissenschaft in den letzten Jahren bewegt hat",
+  "description": "Rund 100 Fragen zu neuen Forschungsthemen: KI, Gen-Editierung, mRNA, Abnehmspritzen, Exoplaneten, Webb-Teleskop, Quantencomputer, Klima, Urmenschen und die jüngsten Nobelpreise. Zu jeder Antwort gibt es einen Infotext. Stand: Mitte 2026.",
+  "tags": [
+    "Forschung",
+    "Wissenschaft",
+    "KI",
+    "Medizin",
+    "Quiz"
+  ],
+  "categories": [
+    "wissenschaft"
+  ],
+  "language": "de",
+  "folderName": "Forschung aktuell",
+  "thumbnail": "thumbnail.jpg",
+  "revision": 3,
+  "added": "2026-12-12",
+  "order": 38
+}
