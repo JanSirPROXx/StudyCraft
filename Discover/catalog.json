@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-29",
+ "updated": "2026-12-12",
  "decks": [
   {
    "id": "capitals-of-the-world",
@@ -1639,6 +1639,346 @@
    "seriesOrder": 10,
    "added": "2026-11-27",
    "leaderboard": "quiz.pubquiz_edition_10"
+  },
+  {
+   "id": "pubquiz-edition-11",
+   "title": "Pubquiz – Edition 11",
+   "subtitle": "Knifflige Fragen aus allen Gebieten, jede Woche neu",
+   "description": "Neun Kategorien mit je rund zehn Fragen: Geografie, Geschichte, Wissenschaft, Natur, Essen, Kultur, Sport, Sprache und Schätzfragen. Nicht die ganz leichten, sondern die, bei denen am Tisch diskutiert wird.",
+   "language": "de",
+   "tags": [
+    "Pubquiz",
+    "Allgemeinwissen",
+    "Quiz"
+   ],
+   "cardCount": 101,
+   "thumbnail": "thumbnail.jpg",
+   "folderName": "Pubquiz - Edition 11",
+   "revision": 1,
+   "size": 9385,
+   "files": [
+    "Essen und Trinken/Fragen.md",
+    "Geografie und Reisen/Fragen.md",
+    "Geschichte/Fragen.md",
+    "Kultur, Film und Musik/Fragen.md",
+    "Natur und Tiere/Fragen.md",
+    "Schätzfragen/Fragen.md",
+    "Sport/Fragen.md",
+    "Sprache und Wörter/Fragen.md",
+    "Wissenschaft und Technik/Fragen.md"
+   ],
+   "categories": [
+    "quiz"
+   ],
+   "series": "pubquiz",
+   "seriesOrder": 11,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "pubquiz-edition-12",
+   "title": "Pubquiz – Edition 12",
+   "subtitle": "Knifflige Fragen aus allen Gebieten, jede Woche neu",
+   "description": "Neun Kategorien mit je rund zehn Fragen: Geografie, Geschichte, Wissenschaft, Natur, Essen, Kultur, Sport, Sprache und Schätzfragen. Nicht die ganz leichten, sondern die, bei denen am Tisch diskutiert wird.",
+   "language": "de",
+   "tags": [
+    "Pubquiz",
+    "Allgemeinwissen",
+    "Quiz"
+   ],
+   "cardCount": 101,
+   "thumbnail": "thumbnail.jpg",
+   "folderName": "Pubquiz - Edition 12",
+   "revision": 1,
+   "size": 9102,
+   "files": [
+    "Essen und Trinken/Fragen.md",
+    "Geografie und Reisen/Fragen.md",
+    "Geschichte/Fragen.md",
+    "Kultur, Film und Musik/Fragen.md",
+    "Natur und Tiere/Fragen.md",
+    "Schätzfragen/Fragen.md",
+    "Sport/Fragen.md",
+    "Sprache und Wörter/Fragen.md",
+    "Wissenschaft und Technik/Fragen.md"
+   ],
+   "categories": [
+    "quiz"
+   ],
+   "series": "pubquiz",
+   "seriesOrder": 12,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "pubquiz-edition-13",
+   "title": "Pubquiz – Edition 13",
+   "subtitle": "Knifflige Fragen aus allen Gebieten, jede Woche neu",
+   "description": "Neun Kategorien mit je rund zehn Fragen: Geografie, Geschichte, Wissenschaft, Natur, Essen, Kultur, Sport, Sprache und Schätzfragen. Nicht die ganz leichten, sondern die, bei denen am Tisch diskutiert wird.",
+   "language": "de",
+   "tags": [
+    "Pubquiz",
+    "Allgemeinwissen",
+    "Quiz"
+   ],
+   "cardCount": 101,
+   "thumbnail": "thumbnail.jpg",
+   "folderName": "Pubquiz - Edition 13",
+   "revision": 1,
+   "size": 8887,
+   "files": [
+    "Essen und Trinken/Fragen.md",
+    "Geografie und Reisen/Fragen.md",
+    "Geschichte/Fragen.md",
+    "Kultur, Film und Musik/Fragen.md",
+    "Natur und Tiere/Fragen.md",
+    "Schätzfragen/Fragen.md",
+    "Sport/Fragen.md",
+    "Sprache und Wörter/Fragen.md",
+    "Wissenschaft und Technik/Fragen.md"
+   ],
+   "categories": [
+    "quiz"
+   ],
+   "series": "pubquiz",
+   "seriesOrder": 13,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "pubquiz-edition-14",
+   "title": "Pubquiz – Edition 14",
+   "subtitle": "Knifflige Fragen aus allen Gebieten, jede Woche neu",
+   "description": "Neun Kategorien mit je rund zehn Fragen: Geografie, Geschichte, Wissenschaft, Natur, Essen, Kultur, Sport, Sprache und Schätzfragen. Nicht die ganz leichten, sondern die, bei denen am Tisch diskutiert wird.",
+   "language": "de",
+   "tags": [
+    "Pubquiz",
+    "Allgemeinwissen",
+    "Quiz"
+   ],
+   "cardCount": 101,
+   "thumbnail": "thumbnail.jpg",
+   "folderName": "Pubquiz - Edition 14",
+   "revision": 1,
+   "size": 9317,
+   "files": [
+    "Essen und Trinken/Fragen.md",
+    "Geografie und Reisen/Fragen.md",
+    "Geschichte/Fragen.md",
+    "Kultur, Film und Musik/Fragen.md",
+    "Natur und Tiere/Fragen.md",
+    "Schätzfragen/Fragen.md",
+    "Sport/Fragen.md",
+    "Sprache und Wörter/Fragen.md",
+    "Wissenschaft und Technik/Fragen.md"
+   ],
+   "categories": [
+    "quiz"
+   ],
+   "series": "pubquiz",
+   "seriesOrder": 14,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "pubquiz-edition-15",
+   "title": "Pubquiz – Edition 15",
+   "subtitle": "Knifflige Fragen aus allen Gebieten, jede Woche neu",
+   "description": "Neun Kategorien mit je rund zehn Fragen: Geografie, Geschichte, Wissenschaft, Natur, Essen, Kultur, Sport, Sprache und Schätzfragen. Nicht die ganz leichten, sondern die, bei denen am Tisch diskutiert wird.",
+   "language": "de",
+   "tags": [
+    "Pubquiz",
+    "Allgemeinwissen",
+    "Quiz"
+   ],
+   "cardCount": 101,
+   "thumbnail": "thumbnail.jpg",
+   "folderName": "Pubquiz - Edition 15",
+   "revision": 1,
+   "size": 9048,
+   "files": [
+    "Essen und Trinken/Fragen.md",
+    "Geografie und Reisen/Fragen.md",
+    "Geschichte/Fragen.md",
+    "Kultur, Film und Musik/Fragen.md",
+    "Natur und Tiere/Fragen.md",
+    "Schätzfragen/Fragen.md",
+    "Sport/Fragen.md",
+    "Sprache und Wörter/Fragen.md",
+    "Wissenschaft und Technik/Fragen.md"
+   ],
+   "categories": [
+    "quiz"
+   ],
+   "series": "pubquiz",
+   "seriesOrder": 15,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "pubquiz-edition-16",
+   "title": "Pubquiz – Edition 16",
+   "subtitle": "Knifflige Fragen aus allen Gebieten, jede Woche neu",
+   "description": "Neun Kategorien mit je rund zehn Fragen: Geografie, Geschichte, Wissenschaft, Natur, Essen, Kultur, Sport, Sprache und Schätzfragen. Nicht die ganz leichten, sondern die, bei denen am Tisch diskutiert wird.",
+   "language": "de",
+   "tags": [
+    "Pubquiz",
+    "Allgemeinwissen",
+    "Quiz"
+   ],
+   "cardCount": 101,
+   "thumbnail": "thumbnail.jpg",
+   "folderName": "Pubquiz - Edition 16",
+   "revision": 1,
+   "size": 9482,
+   "files": [
+    "Essen und Trinken/Fragen.md",
+    "Geografie und Reisen/Fragen.md",
+    "Geschichte/Fragen.md",
+    "Kultur, Film und Musik/Fragen.md",
+    "Natur und Tiere/Fragen.md",
+    "Schätzfragen/Fragen.md",
+    "Sport/Fragen.md",
+    "Sprache und Wörter/Fragen.md",
+    "Wissenschaft und Technik/Fragen.md"
+   ],
+   "categories": [
+    "quiz"
+   ],
+   "series": "pubquiz",
+   "seriesOrder": 16,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "pubquiz-edition-17",
+   "title": "Pubquiz – Edition 17",
+   "subtitle": "Knifflige Fragen aus allen Gebieten, jede Woche neu",
+   "description": "Neun Kategorien mit je rund zehn Fragen: Geografie, Geschichte, Wissenschaft, Natur, Essen, Kultur, Sport, Sprache und Schätzfragen. Nicht die ganz leichten, sondern die, bei denen am Tisch diskutiert wird.",
+   "language": "de",
+   "tags": [
+    "Pubquiz",
+    "Allgemeinwissen",
+    "Quiz"
+   ],
+   "cardCount": 101,
+   "thumbnail": "thumbnail.jpg",
+   "folderName": "Pubquiz - Edition 17",
+   "revision": 1,
+   "size": 9139,
+   "files": [
+    "Essen und Trinken/Fragen.md",
+    "Geografie und Reisen/Fragen.md",
+    "Geschichte/Fragen.md",
+    "Kultur, Film und Musik/Fragen.md",
+    "Natur und Tiere/Fragen.md",
+    "Schätzfragen/Fragen.md",
+    "Sport/Fragen.md",
+    "Sprache und Wörter/Fragen.md",
+    "Wissenschaft und Technik/Fragen.md"
+   ],
+   "categories": [
+    "quiz"
+   ],
+   "series": "pubquiz",
+   "seriesOrder": 17,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "pubquiz-edition-18",
+   "title": "Pubquiz – Edition 18",
+   "subtitle": "Knifflige Fragen aus allen Gebieten, jede Woche neu",
+   "description": "Neun Kategorien mit je rund zehn Fragen: Geografie, Geschichte, Wissenschaft, Natur, Essen, Kultur, Sport, Sprache und Schätzfragen. Nicht die ganz leichten, sondern die, bei denen am Tisch diskutiert wird.",
+   "language": "de",
+   "tags": [
+    "Pubquiz",
+    "Allgemeinwissen",
+    "Quiz"
+   ],
+   "cardCount": 101,
+   "thumbnail": "thumbnail.jpg",
+   "folderName": "Pubquiz - Edition 18",
+   "revision": 1,
+   "size": 10078,
+   "files": [
+    "Essen und Trinken/Fragen.md",
+    "Geografie und Reisen/Fragen.md",
+    "Geschichte/Fragen.md",
+    "Kultur, Film und Musik/Fragen.md",
+    "Natur und Tiere/Fragen.md",
+    "Schätzfragen/Fragen.md",
+    "Sport/Fragen.md",
+    "Sprache und Wörter/Fragen.md",
+    "Wissenschaft und Technik/Fragen.md"
+   ],
+   "categories": [
+    "quiz"
+   ],
+   "series": "pubquiz",
+   "seriesOrder": 18,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "pubquiz-edition-19",
+   "title": "Pubquiz – Edition 19",
+   "subtitle": "Knifflige Fragen aus allen Gebieten, jede Woche neu",
+   "description": "Neun Kategorien mit je rund zehn Fragen: Geografie, Geschichte, Wissenschaft, Natur, Essen, Kultur, Sport, Sprache und Schätzfragen. Nicht die ganz leichten, sondern die, bei denen am Tisch diskutiert wird.",
+   "language": "de",
+   "tags": [
+    "Pubquiz",
+    "Allgemeinwissen",
+    "Quiz"
+   ],
+   "cardCount": 101,
+   "thumbnail": "thumbnail.jpg",
+   "folderName": "Pubquiz - Edition 19",
+   "revision": 1,
+   "size": 9734,
+   "files": [
+    "Essen und Trinken/Fragen.md",
+    "Geografie und Reisen/Fragen.md",
+    "Geschichte/Fragen.md",
+    "Kultur, Film und Musik/Fragen.md",
+    "Natur und Tiere/Fragen.md",
+    "Schätzfragen/Fragen.md",
+    "Sport/Fragen.md",
+    "Sprache und Wörter/Fragen.md",
+    "Wissenschaft und Technik/Fragen.md"
+   ],
+   "categories": [
+    "quiz"
+   ],
+   "series": "pubquiz",
+   "seriesOrder": 19,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "pubquiz-edition-20",
+   "title": "Pubquiz – Edition 20",
+   "subtitle": "Knifflige Fragen aus allen Gebieten, jede Woche neu",
+   "description": "Neun Kategorien mit je rund zehn Fragen: Geografie, Geschichte, Wissenschaft, Natur, Essen, Kultur, Sport, Sprache und Schätzfragen. Nicht die ganz leichten, sondern die, bei denen am Tisch diskutiert wird.",
+   "language": "de",
+   "tags": [
+    "Pubquiz",
+    "Allgemeinwissen",
+    "Quiz"
+   ],
+   "cardCount": 101,
+   "thumbnail": "thumbnail.jpg",
+   "folderName": "Pubquiz - Edition 20",
+   "revision": 1,
+   "size": 9516,
+   "files": [
+    "Essen und Trinken/Fragen.md",
+    "Geografie und Reisen/Fragen.md",
+    "Geschichte/Fragen.md",
+    "Kultur, Film und Musik/Fragen.md",
+    "Natur und Tiere/Fragen.md",
+    "Schätzfragen/Fragen.md",
+    "Sport/Fragen.md",
+    "Sprache und Wörter/Fragen.md",
+    "Wissenschaft und Technik/Fragen.md"
+   ],
+   "categories": [
+    "quiz"
+   ],
+   "series": "pubquiz",
+   "seriesOrder": 20,
+   "added": "2026-12-12"
   }
  ],
  "categories": [
@@ -1647,7 +1987,7 @@
    "title": "Quiz und Allgemeinwissen",
    "symbol": "questionmark.bubble.fill",
    "color": "#E4572E",
-   "deckCount": 11
+   "deckCount": 21
   },
   {
    "id": "geografie",
@@ -1697,7 +2037,7 @@
    "id": "pubquiz",
    "title": "Pubquiz",
    "subtitle": "Jede Edition mit rund 100 Fragen aus neun Kategorien",
-   "deckCount": 10
+   "deckCount": 20
   },
   {
    "id": "famous-persons",

@@ -41,6 +41,16 @@ Deck aufgebaut ist und wie man den Katalog neu erzeugt, steht in [`Discover/READ
 | Pubquiz – Edition 8 | Deutsch | 102 | Neue Woche, neue Fragen in neun Kategorien |
 | Pubquiz – Edition 9 | Deutsch | 102 | Neue Woche, neue Fragen in neun Kategorien |
 | Pubquiz – Edition 10 | Deutsch | 102 | Neue Woche, neue Fragen in neun Kategorien |
+| Pubquiz – Edition 11 | Deutsch | 101 | Neue Woche, neue Fragen in neun Kategorien |
+| Pubquiz – Edition 12 | Deutsch | 101 | Neue Woche, neue Fragen in neun Kategorien |
+| Pubquiz – Edition 13 | Deutsch | 101 | Neue Woche, neue Fragen in neun Kategorien |
+| Pubquiz – Edition 14 | Deutsch | 101 | Neue Woche, neue Fragen in neun Kategorien |
+| Pubquiz – Edition 15 | Deutsch | 101 | Neue Woche, neue Fragen in neun Kategorien |
+| Pubquiz – Edition 16 | Deutsch | 101 | Neue Woche, neue Fragen in neun Kategorien |
+| Pubquiz – Edition 17 | Deutsch | 101 | Neue Woche, neue Fragen in neun Kategorien |
+| Pubquiz – Edition 18 | Deutsch | 101 | Neue Woche, neue Fragen in neun Kategorien |
+| Pubquiz – Edition 19 | Deutsch | 101 | Neue Woche, neue Fragen in neun Kategorien |
+| Pubquiz – Edition 20 | Deutsch | 101 | Neue Woche, neue Fragen in neun Kategorien |
 | Geschichte und Erfindungen | Deutsch | 149 | Römisches Reich bis 2026, Revolutionen, Erfindungen und Zufallsentdeckungen |
 
 ## Lernordner
