@@ -12,14 +12,6 @@
 ---
 **Super Bowl**.
 ===
-**Wie viele Farben haben die Olympischen Ringe?**
----
-**Fünf** (plus Weiss als Hintergrund).
-===
-**In welcher Stadt wurden die ersten modernen Olympischen Spiele 1896 abgehalten?**
----
-In **Athen**.
-===
 **Welcher Spieler hält den Torrekord in der Fussball-Bundesliga mit 41 Treffern in einer Saison?**
 ---
 **Robert Lewandowski**.
@@ -31,10 +23,6 @@ Die **USA**.
 **Welche Mannschaft ist Rekordmeister der NBA, gemeinsam mit den Celtics?**
 ---
 Die **Boston Celtics** und **Los Angeles Lakers**.
-===
-**Welche Zeit lief Usain Bolt 2009 über 100 m?**
----
-**9,58 Sekunden**.
 ===
 **Welcher Fussballklub spielt im Stadion Anfield?**
 ---

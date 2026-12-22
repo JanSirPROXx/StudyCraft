@@ -4,10 +4,6 @@
 ---
 Der **Gepard**.
 ===
-**Welcher Baum liefert Kork?**
----
-Die **Korkeiche**.
-===
 **Welches Tier ziert das Wappen des Kantons Graubünden?**
 ---
 Der **Steinbock**.
@@ -28,17 +24,9 @@ Das **Chamäleon**.
 ---
 Die **Rosengewächse**.
 ===
-**Welche Schlange wird mit bis zu rund 7 m am längsten?**
----
-Die **Netzpython**.
-===
 **Welches Tier ist das Logo des WWF?**
 ---
 Der **Grosse Panda**.
-===
-**Wie heisst der Nagetierbau, den Biber im Wasser errichten?**
----
-Die **Biberburg**.
 ===
 **Welches Tier verbindet man mit der Göttin Athene als Symbol der Weisheit?**
 ---

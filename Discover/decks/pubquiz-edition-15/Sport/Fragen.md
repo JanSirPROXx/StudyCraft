@@ -8,10 +8,6 @@
 ---
 In **London**.
 ===
-**In welchem Land wurde Judo begründet?**
----
-In **Japan**.
-===
 **Wie heisst die grosse spanische Radrundfahrt?**
 ---
 **Vuelta a España**.
@@ -31,10 +27,6 @@ Im **Cricket**.
 **Wie viele Grand-Slam-Einzeltitel hat Novak Djokovic gewonnen (Stand 2025)?**
 ---
 **24**.
-===
-**Wie heisst die Schweizer Eishockey-Spitzenliga?**
----
-Die **National League**.
 ===
 **Welcher Fussballer wurde 2022 mit Argentinien Weltmeister?**
 ---

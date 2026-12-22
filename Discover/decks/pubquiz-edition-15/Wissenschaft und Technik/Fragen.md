@@ -12,10 +12,6 @@
 ---
 **E = mc²**.
 ===
-**Wie heisst die 2014 von Apple vorgestellte Programmiersprache für iOS-Apps?**
----
-**Swift**.
-===
 **Welches Mineral ist der Hauptbestandteil von Sand?**
 ---
 **Quarz**.
@@ -28,18 +24,6 @@ In **Hektopascal**.
 ---
 In **Sievert**.
 ===
-**Welcher Mathematiker gab dem Satz über Dreiecke mit rechtem Winkel seinen Namen?**
----
-**Pythagoras**.
-===
-**Welches Gas macht rund 78 % der Erdatmosphäre aus?**
----
-**Stickstoff**.
-===
 **Wie heisst das Blutgefäss, das Blut vom Herzen wegführt?**
 ---
 **Arterie**.
-===
-**Wie heisst das chemische Symbol für Gold?**
----
-**Au**.

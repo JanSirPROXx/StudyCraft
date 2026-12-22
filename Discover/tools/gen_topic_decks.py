@@ -15,18 +15,21 @@ sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.join(HERE, "topics"))
 import gen_text_decks
 from gen_thumbnails import BOLD, TH, TW, banner, font, gradient, save, text_shadow
-from PIL import ImageDraw
+from PIL import Image, ImageDraw, ImageOps
 
 DECKS = os.path.join(HERE, "..", "decks")
 
 
 def thumbnail(deck_id, meta, theme):
     img = gradient(theme["top"], theme["bottom"])
+    if theme.get("photo"):  # picture of the deck as cover instead of a glyph
+        photo = Image.open(os.path.join(DECKS, deck_id, "Bilder", theme["photo"])).convert("RGB")
+        img = ImageOps.fit(photo, img.size, Image.LANCZOS).convert(img.mode)
     d = ImageDraw.Draw(img, "RGBA")
-    for cx, cy, r, a in [(660, 110, 200, 38), (740, 340, 140, 28), (110, 400, 150, 22)]:
+    for cx, cy, r, a in [] if theme.get("photo") else [(660, 110, 200, 38), (740, 340, 140, 28), (110, 400, 150, 22)]:
         d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(255, 255, 255, a))
-    big = theme["glyph"]
-    f = font(BOLD, theme.get("glyph_size", 230))
+    big = theme.get("glyph", "")
+    f = font(theme.get("glyph_font", BOLD), theme.get("glyph_size", 230))
     w = d.textlength(big, font=f)
     d.text((610 - w / 2 + 6, 30 + 6), big, font=f, fill=(0, 0, 0, 70))
     d.text((610 - w / 2, 30), big, font=f, fill=theme["accent"] + (235,))

@@ -39,7 +39,3 @@
 **Wer schrieb „Dracula“?**
 ---
 **Bram Stoker**.
-===
-**Welcher Film mit Tom Hanks gewann 1995 den Oscar als bester Film?**
----
-**Forrest Gump**.

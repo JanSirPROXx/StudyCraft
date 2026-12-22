@@ -1,0 +1,22 @@
+{
+  "title": "Schätzen mit Grössenordnungen",
+  "subtitle": "Wie viele Atome hat ein Sandkorn? Hauptsache, die Nullen stimmen",
+  "description": "Über 70 Schätzfragen von Atomen bis Galaxien. Es geht nicht um die genaue Zahl, sondern um die Grössenordnung: Wer höchstens um den Faktor 10 danebenliegt, hat gewonnen. Viele Antworten zeigen den Rechenweg, damit man es beim nächsten Mal selber kann.",
+  "tags": [
+    "Schätzen",
+    "Zahlen",
+    "Physik",
+    "Mathematik",
+    "Quiz"
+  ],
+  "categories": [
+    "wissenschaft",
+    "quiz"
+  ],
+  "language": "de",
+  "folderName": "Schätzen mit Grössenordnungen",
+  "thumbnail": "thumbnail.jpg",
+  "revision": 1,
+  "added": "2026-12-19",
+  "order": 43
+}

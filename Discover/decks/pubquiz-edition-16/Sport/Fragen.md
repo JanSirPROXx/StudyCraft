@@ -12,17 +12,9 @@ In **Siena**.
 ---
 **Wimbledon**.
 ===
-**Welcher Rennfahrer wurde siebenmal Formel-1-Weltmeister, so wie Michael Schumacher?**
----
-**Lewis Hamilton**.
-===
 **Welcher FC wurde 2024 erstmals Deutscher Meister und blieb ungeschlagen?**
 ---
 **Bayer Leverkusen**.
-===
-**Welche Disziplin kombiniert Skilanglauf und Schiessen?**
----
-**Biathlon**.
 ===
 **Welches Team gewann 2023 die NBA-Meisterschaft mit Nikola Jokić?**
 ---

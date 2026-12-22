@@ -16,17 +16,9 @@ Die **Tulpe**.
 ---
 Die **Honigbiene**.
 ===
-**Welcher Baum hat die höchsten Exemplare der Welt in Kalifornien?**
----
-Der **Küstenmammutbaum** (Redwood).
-===
 **Welches Tier hängt mit den Krallen an Ästen und bewegt sich sehr langsam?**
 ---
 Das **Faultier**.
-===
-**Wie viele Mägen hat eine Kuh?**
----
-**Vier** (Pansen, Netzmagen, Blättermagen, Labmagen).
 ===
 **Welche Raubkatze lebt in den Hochgebirgen Zentralasiens?**
 ---

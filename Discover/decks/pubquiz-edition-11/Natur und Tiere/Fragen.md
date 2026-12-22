@@ -1,9 +1,5 @@
 @studyCraft_List
 
-**Wie lange dauert die Tragzeit eines Elefanten ungefähr?**
----
-Rund **22 Monate**.
-===
 **Wie heisst die Zirbelkiefer in der Schweiz?**
 ---
 **Arve**.
@@ -27,10 +23,6 @@ Der **Koala**.
 **Welches ist das grösste lebende Säugetier an Land?**
 ---
 Der **Afrikanische Elefant**.
-===
-**Welches ist das grösste lebende Reptil?**
----
-Das **Leistenkrokodil**.
 ===
 **Wie nennt man eine Gruppe von Wölfen?**
 ---

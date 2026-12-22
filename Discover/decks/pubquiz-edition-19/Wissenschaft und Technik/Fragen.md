@@ -1,24 +1,12 @@
 @studyCraft_List
 
-**Wie heisst der Wissenschaftler, der das Gesetz „Kraft gleich Masse mal Beschleunigung“ aufstellte?**
----
-**Isaac Newton**.
-===
 **Welches Instrument misst Windgeschwindigkeit?**
 ---
 Das **Anemometer**.
 ===
-**Welches Vitamin verhindert Skorbut?**
----
-**Vitamin C**.
-===
 **Wer entwickelte das erste funktionsfähige Flugzeug 1903?**
 ---
 Die **Brüder Wright**.
-===
-**Welcher Planet hat den höchsten Berg im Sonnensystem, den Olympus Mons?**
----
-Der **Mars**.
 ===
 **Welches Edelgas leuchtet in roter Farbe in Neonröhren?**
 ---

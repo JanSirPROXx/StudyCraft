@@ -12,17 +12,9 @@ Der **Bernhardiner**.
 ---
 Die **Rauchschwalbe**.
 ===
-**Wie nennt man ein Tier, das nur Pflanzen frisst?**
----
-**Pflanzenfresser** (Herbivor).
-===
 **Welches Meerestier vergräbt seine Eier am Strand und schlüpft nachts ins Meer?**
 ---
 Die **Meeresschildkröte**.
-===
-**Welcher Fisch kann elektrische Schläge von über 600 Volt abgeben?**
----
-Der **Zitteraal**.
 ===
 **Welche Pflanze ist die Nahrung des Pandabären?**
 ---

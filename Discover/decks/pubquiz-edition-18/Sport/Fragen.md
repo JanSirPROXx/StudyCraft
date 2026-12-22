@@ -16,10 +16,6 @@
 ---
 **Kanada**.
 ===
-**Welcher Ort in Frankreich ist Heimat des 24-Stunden-Rennens für Sportwagen?**
----
-**Le Mans**.
-===
 **Welche Mannschaft gewann 2022 den Super Bowl?**
 ---
 Die **Los Angeles Rams**.
@@ -32,14 +28,6 @@ Die **Los Angeles Rams**.
 ---
 Der **FA Cup**.
 ===
-**Welches Schweizer Dorf ist für das Lauberhornrennen bekannt?**
----
-**Wengen**.
-===
 **Wie heisst der Schweizer Eishockeyklub aus Zürich?**
 ---
 Die **ZSC Lions**.
-===
-**Welcher Spieler schoss im WM-Finale 1966 einen Hattrick für England?**
----
-**Geoff Hurst**.

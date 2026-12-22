@@ -8,14 +8,6 @@
 ---
 Aus **Südkorea**.
 ===
-**Welcher Verein ist Schweizer Rekordmeister im Fussball?**
----
-Der **Grasshopper Club Zürich**.
-===
-**Wie viele Runden hat ein Boxkampf um einen WM-Titel bei den Profis?**
----
-**Zwölf**.
-===
 **Wie heisst die Startposition ganz vorn in der Formel 1?**
 ---
 **Pole Position**.

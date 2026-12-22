@@ -8,10 +8,6 @@
 ---
 Das **Capybara** (Wasserschwein).
 ===
-**Welcher Zugvogel legt jährlich den längsten Weg zurück, von der Arktis in die Antarktis?**
----
-Die **Küstenseeschwalbe**.
-===
 **Wie heisst der Speisepilz mit dem gelben Hut, auch Eierschwamm genannt?**
 ---
 Der **Pfifferling**.
@@ -23,10 +19,6 @@ Der **Stier** (Urner Stier).
 **Welche heimische Pflanze fängt Insekten mit klebrigen Tropfen?**
 ---
 Der **Sonnentau**.
-===
-**Welche Farbe hat das Blut eines Oktopus?**
----
-**Blau**.
 ===
 **Welcher Vogel ist in den Alpen der grösste Greifvogel, der wieder angesiedelt wurde?**
 ---

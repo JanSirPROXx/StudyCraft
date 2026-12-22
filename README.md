@@ -32,33 +32,52 @@ Deck aufgebaut ist und wie man den Katalog neu erzeugt, steht in [`Discover/READ
 | Sehenswürdigkeiten der Welt | Deutsch | 75 | Foto → Name, Land und Ort |
 | Seltene Tiere | Deutsch | 42 | Foto → Name, lateinischer Name, Vorkommen |
 | Pubquiz – Edition 1 | Deutsch | 101 | Knifflige Fragen in neun Kategorien, jede Woche eine neue Edition |
-| Pubquiz – Edition 2 | Deutsch | 102 | Die zweite Woche, wieder neun Kategorien |
-| Pubquiz – Edition 3 | Deutsch | 102 | Neue Woche, neue Fragen in neun Kategorien |
+| Pubquiz – Edition 2 | Deutsch | 98 | Die zweite Woche, wieder neun Kategorien |
+| Pubquiz – Edition 3 | Deutsch | 100 | Neue Woche, neue Fragen in neun Kategorien |
 | Pubquiz – Edition 4 | Deutsch | 102 | Neue Woche, neue Fragen in neun Kategorien |
-| Pubquiz – Edition 5 | Deutsch | 102 | Neue Woche, neue Fragen in neun Kategorien |
+| Pubquiz – Edition 5 | Deutsch | 99 | Neue Woche, neue Fragen in neun Kategorien |
 | Pubquiz – Edition 6 | Deutsch | 102 | Neue Woche, neue Fragen in neun Kategorien |
 | Pubquiz – Edition 7 | Deutsch | 102 | Neue Woche, neue Fragen in neun Kategorien |
-| Pubquiz – Edition 8 | Deutsch | 102 | Neue Woche, neue Fragen in neun Kategorien |
+| Pubquiz – Edition 8 | Deutsch | 101 | Neue Woche, neue Fragen in neun Kategorien |
 | Pubquiz – Edition 9 | Deutsch | 102 | Neue Woche, neue Fragen in neun Kategorien |
-| Pubquiz – Edition 10 | Deutsch | 102 | Neue Woche, neue Fragen in neun Kategorien |
-| Pubquiz – Edition 11 | Deutsch | 101 | Neue Woche, neue Fragen in neun Kategorien |
-| Pubquiz – Edition 12 | Deutsch | 101 | Neue Woche, neue Fragen in neun Kategorien |
-| Pubquiz – Edition 13 | Deutsch | 101 | Neue Woche, neue Fragen in neun Kategorien |
-| Pubquiz – Edition 14 | Deutsch | 101 | Neue Woche, neue Fragen in neun Kategorien |
-| Pubquiz – Edition 15 | Deutsch | 101 | Neue Woche, neue Fragen in neun Kategorien |
-| Pubquiz – Edition 16 | Deutsch | 101 | Neue Woche, neue Fragen in neun Kategorien |
-| Pubquiz – Edition 17 | Deutsch | 101 | Neue Woche, neue Fragen in neun Kategorien |
-| Pubquiz – Edition 18 | Deutsch | 101 | Neue Woche, neue Fragen in neun Kategorien |
-| Pubquiz – Edition 19 | Deutsch | 101 | Neue Woche, neue Fragen in neun Kategorien |
-| Pubquiz – Edition 20 | Deutsch | 101 | Neue Woche, neue Fragen in neun Kategorien |
+| Pubquiz – Edition 10 | Deutsch | 100 | Neue Woche, neue Fragen in neun Kategorien |
+| Pubquiz – Edition 11 | Deutsch | 67 | Neue Woche, neue Fragen in neun Kategorien |
+| Pubquiz – Edition 12 | Deutsch | 72 | Neue Woche, neue Fragen in neun Kategorien |
+| Pubquiz – Edition 13 | Deutsch | 77 | Neue Woche, neue Fragen in neun Kategorien |
+| Pubquiz – Edition 14 | Deutsch | 77 | Neue Woche, neue Fragen in neun Kategorien |
+| Pubquiz – Edition 15 | Deutsch | 76 | Neue Woche, neue Fragen in neun Kategorien |
+| Pubquiz – Edition 16 | Deutsch | 76 | Neue Woche, neue Fragen in neun Kategorien |
+| Pubquiz – Edition 17 | Deutsch | 77 | Neue Woche, neue Fragen in neun Kategorien |
+| Pubquiz – Edition 18 | Deutsch | 76 | Neue Woche, neue Fragen in neun Kategorien |
+| Pubquiz – Edition 19 | Deutsch | 81 | Neue Woche, neue Fragen in neun Kategorien |
+| Pubquiz – Edition 20 | Deutsch | 78 | Neue Woche, neue Fragen in neun Kategorien |
 | Geschichte Europas | Deutsch | 101 | Rom bis EU, zu jeder Antwort ein Infotext |
 | Physik | Deutsch | 100 | Von Newton bis Higgs, mit Erklärung |
+| Physik 2 | Deutsch | 100 | Alltagsfragen, die man durch Nachdenken lösen kann |
 | Geschichte der Informatik | Deutsch | 103 | Von Babbage bis KI, mit Hintergrund |
 | Schweizer Allgemeinwissen 2 | Deutsch | 97 | Schwer, auch für Schweizer |
 | Geschichte Chinas | Deutsch | 97 | Von den Shang bis heute |
 | Was war wann? | Deutsch | 101 | Schätzen, wann etwas lebte oder geschah |
 | Forschung aktuell | Deutsch | 100 | Neue Forschungsthemen, Stand Mitte 2026 |
 | Akademiker-Quiz | Deutsch | 106 | Schwere Fragen quer durch alle Fächer |
+| Historische Frauen | Deutsch | 157 | Porträt → Name, Lebensdaten und eine Besonderheit |
+| Das 20. Jahrhundert | Deutsch | 164 | Ein Unterdeck pro Jahrzehnt, zu jeder Antwort ein Infotext |
+| Wie funktioniert das? | Deutsch | 81 | Technik aus dem Alltag, in wenigen Sätzen erklärt |
+| Paradoxa und Denkfallen | Deutsch | 64 | Situation → Auflösung, von Ziegenproblem bis Zwillingsparadox |
+| Das Periodensystem | Deutsch | 133 | Alle 118 Elemente plus Fragen zum Aufbau |
+| Schätzen mit Grössenordnungen | Deutsch | 72 | Vom Atom bis zur Galaxie, viele Antworten mit Rechenweg |
+| Weltraum | Deutsch | 110 | Bilder von Planeten, Nebeln und Missionen, dazu Wissensfragen |
+| Griechische Mythologie | Deutsch | 95 | Götter, Helden, Ungeheuer und was davon in der Sprache blieb |
+| Wer hat’s gesagt? | Deutsch | 107 | Zitat → Person, Quelle und Geschichte, auch falsche Zitate |
+| Köpfe der Mathematik | Deutsch | 81 | 39 Porträts erkennen, dazu „Wer war’s?“ ohne Namen in der Frage und Rechenzeichen |
+| Was passiert, wenn …? | Deutsch | 54 | Gedankenexperimente vom Weltall bis in die Küche, Antwort mit Erklärung |
+| Einheiten und Konstanten | Deutsch | 63 | Namensgeber, SI-System, alte Masse, Naturkonstanten und teure Verwechslungen |
+| Extreme der Natur | Deutsch | 62 | Rekorde von Bergen, Meeren, Wetter, Tieren und Pflanzen |
+| Pubquiz – Special Edition 1 | Deutsch | 100 | Der grosse Mix: je zehn neue Fragen aus zehn Gebieten |
+| Pubquiz – Special Edition 2 | Deutsch | 100 | Der grosse Mix: je zehn neue Fragen aus zehn Gebieten |
+| Pubquiz – Special Edition 3 | Deutsch | 100 | Der grosse Mix: je zehn neue Fragen aus zehn Gebieten |
+| Pubquiz – Special Edition 4 | Deutsch | 100 | Der grosse Mix: je zehn neue Fragen aus zehn Gebieten |
+| Pubquiz – Special Edition 5 | Deutsch | 100 | Der grosse Mix: je zehn neue Fragen aus zehn Gebieten |
 | Geschichte und Erfindungen | Deutsch | 149 | Römisches Reich bis 2026, Revolutionen, Erfindungen und Zufallsentdeckungen |
 
 ## Lernordner

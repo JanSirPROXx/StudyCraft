@@ -12,10 +12,6 @@ Die **Königskobra**.
 ---
 Der **Zuckerahorn**.
 ===
-**Wie heisst der giftigste Pilz Europas, der oft mit Champignons verwechselt wird?**
----
-Der **Grüne Knollenblätterpilz**.
-===
 **Welches Tier benutzt Werkzeuge, indem es Steine zum Öffnen von Muscheln einsetzt?**
 ---
 Der **Seeotter**.
@@ -28,18 +24,6 @@ Der **Seeotter**.
 ---
 Die **Kreuzotter** und die **Aspisviper**.
 ===
-**Wie heisst der grösste in der Schweiz vorkommende Raubvogel mit über 2,5 m Spannweite?**
----
-Der **Bartgeier**.
-===
 **Welcher Schwanzlurch kann ganze Gliedmassen und sogar Teile des Gehirns nachwachsen lassen?**
 ---
 Der **Axolotl**.
-===
-**Welcher Wal legt bei seinen Wanderungen mit rund 20 000 km hin und zurück eine der längsten Strecken aller Säugetiere zurück?**
----
-Der **Grauwal**.
-===
-**Welches Tier hat Streifen und ist in Südamerika nicht heimisch, sondern lebt in Afrika?**
----
-Das **Zebra**.

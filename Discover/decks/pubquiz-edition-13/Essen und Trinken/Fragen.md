@@ -20,10 +20,6 @@ Aus **Tschechien** (Pilsen).
 ---
 **Chasselas** (Gutedel).
 ===
-**Was ist Wasabi?**
----
-**Japanischer Meerrettich**.
-===
 **Welche österreichische Süssspeise besteht aus zerrissenem Pfannkuchen?**
 ---
 **Kaiserschmarrn**.
@@ -31,10 +27,6 @@ Aus **Tschechien** (Pilsen).
 **Welches Geflügel kommt traditionell an Thanksgiving auf den Tisch?**
 ---
 **Truthahn**.
-===
-**Wie heisst die Sauce aus Eigelb, Butter und Zitronensaft zu Spargel und Eiern Benedict?**
----
-**Sauce Hollandaise**.
 ===
 **Welche beiden Früchte stecken in einer Piña Colada?**
 ---

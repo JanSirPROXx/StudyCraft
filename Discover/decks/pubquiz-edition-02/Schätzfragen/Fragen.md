@@ -8,14 +8,6 @@ Rund **9 Millionen**.
 ---
 Rund **161,5 m**.
 ===
-**Wie viele Tasten hat ein Standard-Klavier?**
----
-**88**: 52 weisse und 36 schwarze.
-===
-**Wie viele Staaten sind Mitglied der Vereinten Nationen?**
----
-**193**.
-===
 **Wie viele Kilometer entspricht eine Seemeile?**
 ---
 **1,852 km**.
@@ -31,10 +23,6 @@ Rund **243 Erdtage**, länger als ihr Jahr (225 Tage).
 **Wie viel Blut hat ein erwachsener Mensch ungefähr?**
 ---
 Rund **5 bis 6 Liter**.
-===
-**Wie tief ist die tiefste bekannte Stelle der Ozeane, das Challengertief?**
----
-Rund **11 000 m** (etwa 10 935 m).
 ===
 **Wie lang ist der Rhein von der Quelle bis zur Mündung?**
 ---

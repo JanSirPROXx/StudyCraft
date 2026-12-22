@@ -31,15 +31,3 @@ Aus **Äpfeln** und **Walnüssen**.
 **Wie heisst das französische Dessert aus Eischnee, Zucker und Vanillesauce?**
 ---
 **Île flottante** (Schwimmende Insel).
-===
-**Aus welcher Pflanze gewinnt man Sirup in Nordamerika?**
----
-Aus dem **Zuckerahorn**.
-===
-**Aus welchem Getreide wird Bulgur hergestellt?**
----
-Aus **Weizen**.
-===
-**Welche Zutat gibt Tzatziki den typischen Geschmack neben Joghurt?**
----
-**Knoblauch** und **Gurke**.

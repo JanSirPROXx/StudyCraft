@@ -28,10 +28,6 @@ Der **Furkapass**.
 ---
 Im **Indischen Ozean**.
 ===
-**Welche Stadt war 2024 Austragungsort der Olympischen Sommerspiele?**
----
-**Paris**.
-===
 **Welcher Staat wird auch „Land der aufgehenden Sonne“ genannt?**
 ---
 **Japan**.
@@ -43,7 +39,3 @@ In **Peru**.
 **Welche Stadt liegt am Zusammenfluss von Rhein und Mosel?**
 ---
 **Koblenz**.
-===
-**Wie heisst der längste Fluss Asiens?**
----
-Der **Jangtse**.

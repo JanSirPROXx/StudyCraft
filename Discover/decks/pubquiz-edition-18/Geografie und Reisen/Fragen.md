@@ -1,17 +1,5 @@
 @studyCraft_List
 
-**Welches Land hat die meisten Zeitzonen, wenn man Überseegebiete mitzählt?**
----
-**Frankreich** (zwölf).
-===
-**Wie heisst der tiefste See der Welt?**
----
-Der **Baikalsee** (rund 1640 m).
-===
-**Welche Hauptstadt liegt auf der höchsten Höhe der Welt?**
----
-**La Paz** (Regierungssitz Boliviens, rund 3600 m).
-===
 **Wie heisst der Fluss, der den Genfersee speist?**
 ---
 Die **Rhone**.
@@ -23,10 +11,6 @@ Die **Rhone**.
 **Wie heisst der Pass, der die Ostschweiz mit dem Tessin über den San Bernardino verbindet?**
 ---
 Der **San-Bernardino-Pass**.
-===
-**Welcher Strom fliesst durch Bagdad?**
----
-Der **Tigris**.
 ===
 **Welche Stadt in Ungarn ist für ihr Thermalbad Széchenyi bekannt?**
 ---

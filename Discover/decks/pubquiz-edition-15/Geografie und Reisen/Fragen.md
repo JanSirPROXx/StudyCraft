@@ -1,9 +1,5 @@
 @studyCraft_List
 
-**Welche Meerenge verbindet die Ägäis mit dem Marmarameer?**
----
-Die **Dardanellen**.
-===
 **Welcher Bündner Kurort ist mit rund 1560 m die höchstgelegene Stadt der Schweiz?**
 ---
 **Davos**.
@@ -31,10 +27,6 @@ In **Slowenien**.
 **Welche Hafenstadt ist die zweitgrösste Frankreichs am Mittelmeer?**
 ---
 **Marseille**.
-===
-**Welcher Kanton hat Sitten (Sion) als Hauptstadt?**
----
-Das **Wallis**.
 ===
 **Welche Stadt in Texas ist die Hauptstadt des Bundesstaates?**
 ---

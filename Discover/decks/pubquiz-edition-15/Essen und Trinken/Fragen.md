@@ -4,14 +4,6 @@
 ---
 **Prosciutto di Parma**.
 ===
-**Welcher französische Weichkäse ist nach einem Dorf in der Normandie benannt?**
----
-**Camembert**.
-===
-**Aus welcher Pflanzenfamilie stammt Vanille?**
----
-Aus den **Orchideen**.
-===
 **Wie heissen die polnischen Teigtaschen?**
 ---
 **Pierogi**.
@@ -19,10 +11,6 @@ Aus den **Orchideen**.
 **Wie heisst die japanische Nudelsuppe mit Weizennudeln?**
 ---
 **Ramen**.
-===
-**Aus welchem Land stammt der Tresterbrand Grappa?**
----
-Aus **Italien**.
 ===
 **Welcher Schweizer Unternehmer erfand die Maggi-Würze?**
 ---

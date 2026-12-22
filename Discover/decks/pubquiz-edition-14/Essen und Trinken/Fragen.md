@@ -20,22 +20,6 @@ In **Teig frittiertes Gemüse oder Meeresfrüchte** aus Japan.
 ---
 Ein **Tresterbrand** aus Italien.
 ===
-**Welches alkoholische Getränk wird in Japan aus Reis vergoren?**
----
-**Sake**.
-===
-**Was ist die Hauptzutat von Pesto Genovese?**
----
-**Basilikum**.
-===
-**Was bedeutet „al dente“ bei Pasta?**
----
-**Bissfest**.
-===
-**Welche Reissorte nimmt man typischerweise für Risotto?**
----
-**Arborio** (auch Carnaroli, Vialone).
-===
 **Welches Getränk besteht aus Weisswein und Mineralwasser?**
 ---
 Die **Weissweinschorle** (Spritzer).

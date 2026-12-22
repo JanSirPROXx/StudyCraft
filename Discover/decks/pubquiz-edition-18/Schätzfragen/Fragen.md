@@ -1,16 +1,8 @@
 @studyCraft_List
 
-**Wie viele Kilometer lang ist der Gotthard-Basistunnel?**
----
-Rund **57 km**.
-===
 **Wie schwer ist ein Liter Milch ungefähr?**
 ---
 Rund **1,03 kg**.
-===
-**Wie viele Länder haben den Euro als Währung (Stand 2026)?**
----
-**21**.
 ===
 **Wie viele Brücken hat Venedig ungefähr?**
 ---
@@ -19,10 +11,6 @@ Rund **400**.
 **Wie viele Stunden dauert ein Flug von Zürich nach Dubai ungefähr?**
 ---
 Rund **6 Stunden**.
-===
-**Wie viele Stufen hat der Eiffelturm bis zur zweiten Etage ungefähr?**
----
-Rund **670**.
 ===
 **Wie viele Kilogramm wiegt ein Sack Zement für den Bau üblicherweise?**
 ---

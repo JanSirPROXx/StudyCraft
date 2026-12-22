@@ -1,0 +1,22 @@
+{
+  "title": "Pubquiz – Special Edition 3",
+  "subtitle": "100 Fragen quer durch alle Themen",
+  "description": "Der grosse Mix: je zehn Fragen zu Ländern, Geschichte, Rätseln, Physik und Chemie, Weltall, Tieren, Technik, Mythen und Sprache, Kultur und Sport sowie Körper und Alltag. Jede Antwort erzählt kurz, was dahintersteckt.",
+  "tags": [
+    "Pubquiz",
+    "Special Edition",
+    "Allgemeinwissen",
+    "Quiz"
+  ],
+  "categories": [
+    "quiz"
+  ],
+  "series": "pubquiz-special",
+  "seriesOrder": 3,
+  "language": "de",
+  "folderName": "Pubquiz – Special Edition 3",
+  "thumbnail": "thumbnail.jpg",
+  "revision": 1,
+  "added": "2026-12-22",
+  "order": 53
+}

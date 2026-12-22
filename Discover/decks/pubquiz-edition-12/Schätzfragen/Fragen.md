@@ -8,14 +8,6 @@ Rund **24 Stunden und 37 Minuten**.
 ---
 Rund **900 km/h**.
 ===
-**Wie lang ist die Chinesische Mauer insgesamt ungefähr?**
----
-Rund **21 000 km**.
-===
-**Wie schnell schlägt das Herz eines Erwachsenen in Ruhe pro Minute?**
----
-Etwa **60 bis 80 Mal**.
-===
 **Wie hoch ist der Säntis?**
 ---
 **2502 m**.

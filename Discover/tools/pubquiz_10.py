@@ -96,8 +96,6 @@ CATEGORIES = {
          "Der **Buckelwal**."),
         ("Welche Pflanze hat den schwersten Samen der Welt?",
          "Die **Seychellenpalme** (Coco de Mer), bis rund 25 kg."),
-        ("Wie viele Arme haben Seesterne meistens?",
-         "**Fünf**."),
         ("Welcher Käfer trägt seinen Namen von seinem „Horn“ auf dem Kopf?",
          "Der **Nashornkäfer**."),
         ("Wie nennt man das Haus eines Bibers?",

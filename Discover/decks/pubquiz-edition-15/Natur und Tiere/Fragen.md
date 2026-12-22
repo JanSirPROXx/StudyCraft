@@ -16,10 +16,6 @@ Der **Andenkondor**.
 ---
 Der **Marienkäfer**.
 ===
-**Welche Meeressäuger nennt man Seekühe?**
----
-**Manatis und Dugongs**.
-===
 **Welcher Menschenaffe lebt auf Borneo und Sumatra?**
 ---
 Der **Orang-Utan**.
@@ -27,10 +23,6 @@ Der **Orang-Utan**.
 **Wie nennt man ein männliches Hausschwein?**
 ---
 Einen **Eber**.
-===
-**Welches Tier legt Eier und hat einen Schnabel, ist aber ein Säugetier?**
----
-Das **Schnabeltier**.
 ===
 **Welche Farbe hat Hämoglobin im sauerstoffreichen Blut?**
 ---

@@ -36,10 +36,6 @@ Das **Croissant**.
 ---
 Die **Türkei** (Döner Kebab, in Berlin populär geworden).
 ===
-**Welche Frucht ist die Basis von Calvados?**
----
-**Äpfel**.
-===
 **Aus welchem Land stammt Gouda?**
 ---
 Aus den **Niederlanden**.

@@ -8,10 +8,6 @@
 ---
 **Raclette**.
 ===
-**Wie heisst das italienische Dessert mit Löffelbiskuit, Mascarpone und Kaffee?**
----
-**Tiramisu**.
-===
 **Wie heisst der Bündner Eintopf mit Gerste, Gemüse und Rauchfleisch?**
 ---
 Die **Bündner Gerstensuppe**.

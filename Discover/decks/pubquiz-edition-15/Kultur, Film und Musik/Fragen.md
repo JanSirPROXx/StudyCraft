@@ -28,10 +28,6 @@ Das **Montreux Jazz Festival**.
 ---
 **Leo Tolstoi**.
 ===
-**Wie heisst das Hauptwerk von Dante Alighieri?**
----
-Die **Göttliche Komödie**.
-===
 **Welcher Schauspieler spielte die Titelrolle in „Die Truman Show“?**
 ---
 **Jim Carrey**.

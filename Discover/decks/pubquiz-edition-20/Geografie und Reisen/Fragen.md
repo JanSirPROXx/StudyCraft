@@ -4,10 +4,6 @@
 ---
 Der **Gardasee**.
 ===
-**Welches ist das kleinste Land der Erde?**
----
-Der **Vatikanstaat**.
-===
 **Welche Insel ist die Heimat der Moai-Statuen?**
 ---
 Die **Osterinsel**.
@@ -24,10 +20,6 @@ In **Madrid**.
 ---
 **Dodoma**.
 ===
-**Welcher Fluss mündet in Duisburg-Ruhrort in den Rhein?**
----
-Die **Ruhr**.
-===
 **Welches Land in Südostasien hat die Hauptstadt Phnom Penh?**
 ---
 **Kambodscha**.
@@ -35,10 +27,6 @@ Die **Ruhr**.
 **Wie heisst die grösste Insel der Philippinen?**
 ---
 **Luzon**.
-===
-**Welche Stadt ist Hauptstadt von Kenia und grenzt an einen Nationalpark?**
----
-**Nairobi**.
 ===
 **Welche Stadt in Südtirol ist die Landeshauptstadt?**
 ---

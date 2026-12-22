@@ -16,10 +16,6 @@
 ---
 **Chihiros Reise ins Zauberland**.
 ===
-**Wer schuf die Comicfigur Asterix?**
----
-**René Goscinny** (Texte) und **Albert Uderzo** (Zeichnungen).
-===
 **In welchem Film sagt Arnold Schwarzenegger „Hasta la vista, baby“?**
 ---
 In **Terminator 2**.

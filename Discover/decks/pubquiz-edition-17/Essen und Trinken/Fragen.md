@@ -24,21 +24,9 @@ Die **Preiselbeere** (Cranberry).
 ---
 **Conchiglie**.
 ===
-**Wie heisst die berühmte Torte aus Wien mit Schokolade und Aprikosenmarmelade?**
----
-Die **Sachertorte**.
-===
-**Welche Pilzart ist besonders teuer und wird von Schweinen gesucht?**
----
-Die **Trüffel**.
-===
 **Welche Basler Firma ist für Kräuterbonbons bekannt?**
 ---
 **Ricola** (aus Laufen BL).
-===
-**Welche Früchte nimmt man klassisch für britische Orangenmarmelade (Marmalade)?**
----
-**Bitterorangen** (Marmalade).
 ===
 **Wie heisst die traditionelle italienische Fladenbrot-Spezialität mit Tomaten und Mozzarella?**
 ---

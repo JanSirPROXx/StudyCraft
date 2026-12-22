@@ -8,10 +8,6 @@
 ---
 **Seismograf**.
 ===
-**Wie viele Chromosomen hat der Mensch?**
----
-**46** (23 Paare).
-===
 **Wer erfand in Europa den Buchdruck mit beweglichen Lettern?**
 ---
 **Johannes Gutenberg**.

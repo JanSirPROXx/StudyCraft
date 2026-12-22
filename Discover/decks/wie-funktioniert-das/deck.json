@@ -1,0 +1,22 @@
+{
+  "title": "Wie funktioniert das?",
+  "subtitle": "Die Technik hinter den Dingen, in drei Sätzen",
+  "description": "Warum wird es im Kühlschrank kalt? Woran merkt der Touchscreen den Finger? Wie sieht ein MRT in den Körper? Rund 80 Fragen zur Technik, die wir täglich benutzen, jede in wenigen Sätzen erklärt. Erst selber erklären, dann umdrehen.",
+  "tags": [
+    "Technik",
+    "Alltag",
+    "Erklärt",
+    "Wissenschaft",
+    "Quiz"
+  ],
+  "categories": [
+    "wissenschaft"
+  ],
+  "featured": true,
+  "language": "de",
+  "folderName": "Wie funktioniert das?",
+  "thumbnail": "thumbnail.jpg",
+  "revision": 1,
+  "added": "2026-12-19",
+  "order": 40
+}

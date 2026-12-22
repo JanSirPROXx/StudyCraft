@@ -20,10 +20,6 @@ Ein **Limerick**.
 ---
 **Teşekkürler**.
 ===
-**Welche Zeichen bilden die Morse-Notrufzeichen SOS?**
----
-**Drei kurze, drei lange, drei kurze** Zeichen.
-===
 **Wie nennt man Fachbegriffe aus einem bestimmten Berufsfeld?**
 ---
 **Fachsprache**.

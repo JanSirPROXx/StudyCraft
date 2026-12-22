@@ -12,22 +12,6 @@
 ---
 **Karl Marx**.
 ===
-**Welcher Vertrag von 1919 beendete den Ersten Weltkrieg mit Deutschland?**
----
-Der **Versailler Vertrag**.
-===
-**In welchem Jahr wurde der moderne Schweizer Bundesstaat gegründet?**
----
-**1848**.
-===
-**Welche Krankheit bekämpfte Edward Jenner 1796 mit der ersten Impfung?**
----
-Die **Pocken**.
-===
-**Welcher Pharao führte den Kult um den Sonnengott Aton ein?**
----
-**Echnaton**.
-===
 **Welches der sieben Weltwunder der Antike stand bei Alexandria?**
 ---
 Der **Leuchtturm von Alexandria** (Pharos).

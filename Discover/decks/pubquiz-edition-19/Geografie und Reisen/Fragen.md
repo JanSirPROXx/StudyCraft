@@ -8,10 +8,6 @@
 ---
 **Basel-Landschaft**.
 ===
-**Wie heisst die Insel vor Süditalien, auf der Palermo liegt?**
----
-**Sizilien**.
-===
 **Welcher Berg im Berner Oberland bildet mit Mönch und Jungfrau das berühmte Trio?**
 ---
 Der **Eiger**.
@@ -39,10 +35,6 @@ Der **Tajo**.
 **Wie heisst die Hauptstadt von Georgien (Kaukasus)?**
 ---
 **Tiflis**.
-===
-**Welche Stadt ist Sitz der UNO in Europa und liegt am Genfersee?**
----
-**Genf**.
 ===
 **Wie heisst der höchste Berg der Alpen?**
 ---

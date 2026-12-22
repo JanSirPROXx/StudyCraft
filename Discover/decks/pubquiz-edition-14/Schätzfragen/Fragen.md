@@ -8,10 +8,6 @@ Rund **288 km**.
 ---
 Rund **150 Millionen km**.
 ===
-**Wie viele Tage braucht die Erde für eine Umrundung der Sonne?**
----
-Rund **365,25 Tage**.
-===
 **Wie lang ist die Schweiz von Nord nach Süd ungefähr?**
 ---
 Rund **220 km**.
@@ -35,10 +31,6 @@ Rund **17 Jahre**.
 **Wie viele Stunden Schlaf braucht ein Erwachsener pro Nacht laut Empfehlung?**
 ---
 Rund **7 bis 9 Stunden**.
-===
-**Wie viel wiegt ein Neugeborenes im Durchschnitt?**
----
-Rund **3,4 kg**.
 ===
 **Wie gross ist die Fläche Deutschlands ungefähr?**
 ---

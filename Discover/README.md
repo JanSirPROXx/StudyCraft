@@ -84,10 +84,12 @@ unsicheren Pfaden (`..`, absolute Pfade, versteckte Dateien) oder anderen Dateit
 | `gen_switzerland.py` | Schweiz – Allgemeinwissen (Kantonskarten aus `ne_10m_admin_1_states_provinces.geojson`, Wappen von Wikimedia) |
 | `gen_swiss_map.py` | Schweiz auf der Karte (Seen aus OpenStreetMap über die Overpass-API, `swissgeo.py`, Daten in `swiss_map_data.py`) |
 | `gen_persons.py` | Famous Persons (Wikipedia-Titelbilder mit Lizenzprüfung) |
+| `gen_women.py` | Historische Frauen (Daten und Texte in `women_data.py`, Porträts über `wmphotos.py`) |
 | `gen_photo_decks.py` | Sehenswürdigkeiten der Welt und Seltene Tiere (Daten in `landmarks_data.py`, `animals_data.py`; Fotos über `wmphotos.py`) |
 | `gen_flags.py` | Flaggen der Welt (Bilder von flagcdn.com, Namen in `countries_de.py`) |
 | `gen_cs.py` | 100 Computer Science Questions |
 | `gen_text_decks.py` | Pubquiz-Editionen, Geschichte und Erfindungen (Daten in `pubquiz_NN.py`, `history_data.py`) |
+| `gen_topic_decks.py` | Themen-Decks mit Infotext, zum Beispiel Das 20. Jahrhundert, Weltraum oder Periodensystem (Daten in `topics/`) |
 | `gen_thumbnails.py` | Vorschaubilder |
 | `new_pubquiz_edition.py` | legt eine neue Pubquiz-Woche an |
 | `build_catalog.py` | `catalog.json` |

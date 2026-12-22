@@ -8,14 +8,6 @@
 ---
 **Queen**.
 ===
-**Welches Opernhaus in Mailand ist weltberühmt?**
----
-Das **Teatro alla Scala**.
-===
-**In welcher Tessiner Stadt wird der Goldene Leopard verliehen?**
----
-In **Locarno**.
-===
 **Welcher Film von James Cameron gewann 1998 elf Oscars?**
 ---
 **Titanic**.

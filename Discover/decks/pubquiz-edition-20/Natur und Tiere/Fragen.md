@@ -8,10 +8,6 @@ Der **Fliegende Fisch**.
 ---
 Die **Baumwollpflanze**.
 ===
-**Welches Meerestier hat drei Herzen?**
----
-Der **Oktopus**.
-===
 **Welches Tier hat einen Stachel am Schwanzende und gehört zu den Spinnentieren?**
 ---
 Der **Skorpion**.
@@ -28,17 +24,9 @@ Der **Kaffeestrauch**.
 ---
 Die **Bienenelfe** (Kuba).
 ===
-**Welches Tier schläft im Schnitt rund 22 Stunden täglich?**
----
-Das **Faultier**.
-===
 **Welches Säugetier hat die dicksten Haare und lebt in der Arktis, das Moschusochse oder Elch?**
 ---
 Der **Moschusochse**.
-===
-**Welche Tiere sind die nächsten lebenden Verwandten des Menschen?**
----
-**Schimpansen** und **Bonobos**.
 ===
 **Welcher Vogel brütet im Winter auf dem Eis der Antarktis?**
 ---

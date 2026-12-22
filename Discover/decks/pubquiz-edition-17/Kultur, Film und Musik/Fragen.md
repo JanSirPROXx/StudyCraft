@@ -12,10 +12,6 @@ Die **Beatles**.
 ---
 **Clara Schumann**.
 ===
-**Welcher Film erhielt 1998 elf Oscars und handelt vom Untergang eines Schiffes?**
----
-**Titanic**.
-===
 **Wer schrieb „Der Steppenwolf“ und „Siddhartha“?**
 ---
 **Hermann Hesse**.
@@ -35,10 +31,6 @@ In **Dresden**.
 **Wer schrieb „Die Schachnovelle“?**
 ---
 **Stefan Zweig**.
-===
-**Wer komponierte die „Unvollendete“ Sinfonie?**
----
-**Franz Schubert**.
 ===
 **Wer komponierte „Der Karneval der Tiere“?**
 ---

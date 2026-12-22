@@ -1,9 +1,5 @@
 @studyCraft_List
 
-**Welche Nation hat die meisten Fussball-WM-Titel gewonnen?**
----
-**Brasilien** mit fünf Titeln.
-===
 **Wie nennt man drei Tore eines Spielers in einem Spiel?**
 ---
 **Hattrick**.

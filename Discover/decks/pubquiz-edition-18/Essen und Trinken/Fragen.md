@@ -20,17 +20,9 @@ Aus **Frankreich**.
 ---
 **Stevia**.
 ===
-**Wie heisst der scharfe Grünling, den man zum Sushi isst?**
----
-**Wasabi**.
-===
 **Wie heisst das portugiesische Gebäck mit Vanillecreme?**
 ---
 **Pastel de Nata**.
-===
-**Welches Getränk besteht aus Rum, Limette, Zucker, Minze und Soda?**
----
-**Mojito**.
 ===
 **Wie heisst der klassische Schweizer Kuchen mit Zwiebeln und Speck?**
 ---

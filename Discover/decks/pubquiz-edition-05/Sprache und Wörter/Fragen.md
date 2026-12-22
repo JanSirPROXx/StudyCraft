@@ -1,9 +1,5 @@
 @studyCraft_List
 
-**Was bedeutet „Carpe diem“ wörtlich?**
----
-**„Pflücke den Tag“**.
-===
 **Welcher Buchstabe kommt im Deutschen am häufigsten vor?**
 ---
 Das **E**.
@@ -11,10 +7,6 @@ Das **E**.
 **Wie nennt man das Wort für ein Wort mit ähnlicher Bedeutung?**
 ---
 **Synonym**.
-===
-**Aus welcher Sprache stammt „Kindergarten“, und wie heisst das Wort im Englischen?**
----
-Aus dem **Deutschen**; im Englischen wird es unverändert übernommen.
 ===
 **Wie nennt man die Betonung einer Silbe im Wort?**
 ---

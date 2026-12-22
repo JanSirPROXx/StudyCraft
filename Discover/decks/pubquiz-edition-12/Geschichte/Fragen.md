@@ -1,9 +1,5 @@
 @studyCraft_List
 
-**Welche Stadt wurde im Jahr 79 n. Chr. vom Vesuv verschüttet, zusammen mit Herculaneum?**
----
-**Pompeji**.
-===
 **Wann endete der Zweite Weltkrieg in Europa?**
 ---
 Am **8. Mai 1945** mit der bedingungslosen Kapitulation Deutschlands.

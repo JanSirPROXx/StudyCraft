@@ -1,0 +1,23 @@
+{
+  "title": "Wer hat’s gesagt?",
+  "subtitle": "Berühmte Sätze und wer wirklich dahintersteckt",
+  "description": "Über 100 Zitate aus Wissenschaft, Politik, Literatur, Sport und Film. Vorne der Satz, hinten die Person, die Quelle und die Geschichte dazu. Und eine ganze Kategorie mit berühmten Sätzen, die so nie gefallen sind.",
+  "tags": [
+    "Zitate",
+    "Allgemeinwissen",
+    "Geschichte",
+    "Wissenschaft",
+    "Quiz"
+  ],
+  "categories": [
+    "quiz",
+    "menschen"
+  ],
+  "featured": true,
+  "language": "de",
+  "folderName": "Wer hat’s gesagt?",
+  "thumbnail": "thumbnail.jpg",
+  "revision": 1,
+  "added": "2026-12-19",
+  "order": 46
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Weltraum",
+  "subtitle": "Planeten, Monde, Nebel und Raumfahrt in Bildern und Fragen",
+  "description": "Erkennst du den Saturnmond, der aussieht wie der Todesstern? Rund 70 Bilder von NASA, ESA und ESO zeigen Planeten, Monde, Nebel, Galaxien und berühmte Missionen. Dazu gut 40 Fragen, vom Weinen in der Schwerelosigkeit bis zu Sternen aus Diamant. Zu jeder Antwort gibt es einen kurzen Infotext.",
+  "tags": [
+    "Weltraum",
+    "Astronomie",
+    "Raumfahrt",
+    "Planeten",
+    "Bilder"
+  ],
+  "categories": [
+    "wissenschaft"
+  ],
+  "featured": true,
+  "language": "de",
+  "folderName": "Weltraum",
+  "thumbnail": "thumbnail.jpg",
+  "revision": 1,
+  "added": "2026-12-19",
+  "order": 44
+}

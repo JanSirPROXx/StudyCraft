@@ -80,6 +80,7 @@ def fetch_photos(entries, out_dir, prefix, max_side=800, lang="en", log=print):
     Entries without a usable free image are dropped; returns (kept, skipped)."""
     titles = [e["title"] for e in entries]
     leads = lead_files(titles, lang)
+    leads.update({e["title"]: e["file"].replace(" ", "_") for e in entries if e.get("file")})  # chosen by hand
     files = sorted({f for f in leads.values() if f})
     infos = file_infos(files)
     os.makedirs(out_dir, exist_ok=True)
@@ -103,6 +104,8 @@ def fetch_photos(entries, out_dir, prefix, max_side=800, lang="en", log=print):
         time.sleep(0.8)
         name = f"{prefix}-{e['slug']}.jpg"
         im = Image.open(raw).convert("RGB")
+        if e.get("crop"):  # fractions (left, top, right, bottom)
+            im = im.crop([round(c * s) for c, s in zip(e["crop"], im.size * 2)])
         im.thumbnail((max_side, max_side), Image.LANCZOS)
         im.save(os.path.join(out_dir, name), "JPEG", quality=80, optimize=True, progressive=True)
         artist = clean(info["extmetadata"].get("Artist", {}).get("value", ""))

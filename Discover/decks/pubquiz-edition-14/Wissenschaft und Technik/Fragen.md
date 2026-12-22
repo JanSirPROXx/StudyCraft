@@ -8,10 +8,6 @@
 ---
 **Marie Curie**.
 ===
-**Welches Element macht aus Eisen Stahl?**
----
-**Kohlenstoff**.
-===
 **Wie nennt man die Grenze eines Schwarzen Lochs, hinter der nichts entkommen kann?**
 ---
 **Ereignishorizont**.
@@ -31,10 +27,6 @@ In **Joule**.
 **Wie nennt man die Theorie, dass sich die Kontinente auf beweglichen Platten verschieben?**
 ---
 **Plattentektonik**.
-===
-**Wer begründete mit „Über die Entstehung der Arten“ die Evolutionstheorie?**
----
-**Charles Darwin**.
 ===
 **Welches Metall leitet Strom am besten?**
 ---

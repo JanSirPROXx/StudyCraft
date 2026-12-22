@@ -24,10 +24,6 @@ Die **Nordische Kombination**.
 ---
 **Norwegen**.
 ===
-**Wie viele Löcher spielt man bei einem Golfturnier pro Runde?**
----
-**18**.
-===
 **Welche Radsport-Rundfahrt führt durch Italien?**
 ---
 Der **Giro d’Italia**, mit dem rosa Trikot.

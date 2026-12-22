@@ -1,9 +1,5 @@
 @studyCraft_List
 
-**Welches Tier hat die längste Tragzeit aller Säugetiere?**
----
-Der **Elefant**.
-===
 **Welcher Fisch wird in Japan als Delikatesse Fugu zubereitet und ist giftig?**
 ---
 Der **Kugelfisch**.
@@ -12,17 +8,9 @@ Der **Kugelfisch**.
 ---
 Der **Webervogel**.
 ===
-**Welche Baumart wird in der Schweiz Arve genannt?**
----
-Die **Zirbelkiefer**.
-===
 **Welches Tier ist als „Schiff der Wüste“ bekannt?**
 ---
 Das **Kamel**.
-===
-**Welcher Hai ist der grösste Fisch der Welt?**
----
-Der **Walhai**.
 ===
 **Welches Raubtier lebt in Rudeln und heult?**
 ---

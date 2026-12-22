@@ -2,7 +2,7 @@
   "order": 26,
   "title": "Pubquiz – Edition 15",
   "subtitle": "Knifflige Fragen aus allen Gebieten, jede Woche neu",
-  "description": "Neun Kategorien mit je rund zehn Fragen: Geografie, Geschichte, Wissenschaft, Natur, Essen, Kultur, Sport, Sprache und Schätzfragen. Nicht die ganz leichten, sondern die, bei denen am Tisch diskutiert wird.",
+  "description": "Rund 75 Fragen in neun Kategorien: Geografie, Geschichte, Wissenschaft, Natur, Essen, Kultur, Sport, Sprache und Schätzfragen. Nicht die ganz leichten, sondern die, bei denen am Tisch diskutiert wird.",
   "language": "de",
   "tags": [
     "Pubquiz",
@@ -10,7 +10,7 @@
     "Quiz"
   ],
   "folderName": "Pubquiz - Edition 15",
-  "revision": 1,
+  "revision": 2,
   "thumbnail": "thumbnail.jpg",
   "categories": [
     "quiz"

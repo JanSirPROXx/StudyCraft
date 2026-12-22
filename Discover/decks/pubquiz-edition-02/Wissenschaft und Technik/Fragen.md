@@ -28,10 +28,6 @@ Ein Mangel an **Vitamin C**, früher die Seefahrerkrankheit.
 ---
 Rund **27 km**.
 ===
-**Wie lange braucht das Licht von der Sonne zur Erde?**
----
-Rund **8 Minuten und 20 Sekunden**.
-===
 **Welches Element ist im Universum das häufigste?**
 ---
 **Wasserstoff** (rund drei Viertel der normalen Materie).

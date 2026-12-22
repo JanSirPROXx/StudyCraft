@@ -1,0 +1,22 @@
+{
+  "title": "Das 20. Jahrhundert",
+  "subtitle": "Von 1900 bis 2000, Jahrzehnt für Jahrzehnt",
+  "description": "Rund 165 Fragen zu hundert Jahren Weltgeschichte: Kriege und Revolutionen, aber auch Minirock, Mondlandung, Barbie, Zauberwürfel und Tamagotchi. Ein Unterdeck pro Jahrzehnt, und zu jeder Antwort gibt es einen kurzen Infotext.",
+  "tags": [
+    "Geschichte",
+    "20. Jahrhundert",
+    "Zeitgeschichte",
+    "Kultur",
+    "Quiz"
+  ],
+  "categories": [
+    "geschichte"
+  ],
+  "featured": true,
+  "language": "de",
+  "folderName": "Das 20. Jahrhundert",
+  "thumbnail": "thumbnail.jpg",
+  "revision": 1,
+  "added": "2026-12-19",
+  "order": 11
+}

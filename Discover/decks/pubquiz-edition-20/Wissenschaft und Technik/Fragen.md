@@ -24,10 +24,6 @@ Die **Photosphäre**.
 ---
 Die **Turingmaschine**.
 ===
-**Welcher Planet hat die kürzeste Umlaufzeit um die Sonne?**
----
-**Merkur** (88 Tage).
-===
 **Wie heisst die Wissenschaft, die Zellgewebe untersucht?**
 ---
 **Histologie**.
@@ -35,10 +31,6 @@ Die **Turingmaschine**.
 **Welches Gas macht Luftballons schwebend?**
 ---
 **Helium**.
-===
-**Wer erfand 1752 den Blitzableiter?**
----
-**Benjamin Franklin** (praktisch eingesetzt).
 ===
 **Wie heisst das Gesetz, nach dem der Druck eines Gases bei konstanter Temperatur mit dem Volumen abnimmt?**
 ---

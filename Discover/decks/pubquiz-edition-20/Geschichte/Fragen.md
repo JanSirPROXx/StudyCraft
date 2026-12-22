@@ -12,21 +12,9 @@
 ---
 **Renaissance**.
 ===
-**Wer führte 1521 die Spanier bei der Eroberung des Aztekenreichs an?**
----
-**Hernán Cortés**.
-===
 **Welche Stadt war Hauptstadt des Aztekenreichs?**
 ---
 **Tenochtitlán**.
-===
-**Welche Völker plünderten 410 n. Chr. Rom unter Alarich?**
----
-Die **Westgoten**.
-===
-**Welcher Krieg endete 1648 mit dem Westfälischen Frieden?**
----
-Der **Dreissigjährige Krieg**.
 ===
 **Welche Stadt wurde 1945 durch die erste Atombombe im Krieg zerstört?**
 ---

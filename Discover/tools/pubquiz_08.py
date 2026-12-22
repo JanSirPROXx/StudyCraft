@@ -166,8 +166,6 @@ CATEGORIES = {
          "Die **Nordische Kombination**."),
         ("Welches Land gewann die meisten Medaillen bei den Olympischen Winterspielen insgesamt?",
          "**Norwegen**."),
-        ("Wie viele Löcher spielt man bei einem Golfturnier pro Runde?",
-         "**18**."),
         ("Welche Radsport-Rundfahrt führt durch Italien?",
          "Der **Giro d’Italia**, mit dem rosa Trikot."),
         ("Wie viele Sekunden hat ein Spieler beim Tennis für den Aufschlag?",

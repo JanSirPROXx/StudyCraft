@@ -9,7 +9,8 @@
   {"id": "natur", "title": "Natur und Tiere", "symbol": "pawprint.fill", "color": "#3C9D4E"}
  ],
  "series": [
-  {"id": "pubquiz", "title": "Pubquiz", "subtitle": "Jede Edition mit rund 100 Fragen aus neun Kategorien"},
+  {"id": "pubquiz", "title": "Pubquiz", "subtitle": "Jede Edition mit rund 70 bis 100 Fragen aus neun Kategorien"},
+  {"id": "pubquiz-special", "title": "Pubquiz Special", "subtitle": "Je 100 neue Fragen, gemischt aus den Themen aller Decks"},
   {"id": "famous-persons", "title": "Famous Persons", "subtitle": "Gesichter erkennen und Namen lernen"}
  ]
 }

@@ -12,10 +12,6 @@ Den **Schwarzen Tod**.
 ---
 **Aristoteles**.
 ===
-**Gegen wen siegten die Eidgenossen 1476 bei Murten?**
----
-Gegen **Karl den Kühnen** von Burgund.
-===
 **In welchem Jahr wurde der Staat Israel gegründet?**
 ---
 **1948**.
@@ -31,14 +27,6 @@ In **Dallas**.
 **Welche Stadt gründete Zar Peter der Grosse 1703?**
 ---
 **Sankt Petersburg**.
-===
-**Welcher Mönch löste 1517 mit seinen Thesen die Reformation aus?**
----
-**Martin Luther**.
-===
-**Welcher US-Präsident verkündete 1863 die Aufhebung der Sklaverei in den Südstaaten?**
----
-**Abraham Lincoln**.
 ===
 **Welche Frau wurde 1431 in Rouen als Ketzerin verbrannt?**
 ---

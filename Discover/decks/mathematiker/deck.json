@@ -1,0 +1,23 @@
+{
+  "title": "Köpfe der Mathematik",
+  "subtitle": "Wer ist das, und wer hat's entdeckt?",
+  "description": "Von Pythagoras bis Terence Tao: Erkennst du die Gesichter? Dazu Fragen, wer was bewiesen, erfunden oder zuerst aufgeschrieben hat, vom Gleichheitszeichen bis zur Kachel, die sich nie wiederholt. Der Name steht nie in der Frage, zu jeder Antwort gibt es die Geschichte dazu.",
+  "tags": [
+    "Mathematik",
+    "Personen",
+    "Porträts",
+    "Geschichte",
+    "Bilder"
+  ],
+  "categories": [
+    "wissenschaft",
+    "menschen"
+  ],
+  "featured": true,
+  "language": "de",
+  "folderName": "Köpfe der Mathematik",
+  "thumbnail": "thumbnail.jpg",
+  "revision": 1,
+  "added": "2026-12-20",
+  "order": 47
+}

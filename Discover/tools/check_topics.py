@@ -4,7 +4,7 @@ excluding the decks being checked) and with each other. Flags: similar wording (
 answer with some shared words."""
 import glob, importlib, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(HERE, "topics"))
+sys.path[:0] = [HERE, os.path.join(HERE, "topics")]
 STOP = set("der die das den dem des ein eine einen einem einer eines und oder von vom zu zum zur im in am an auf mit für wie was wer wo wann wie welche welcher welches welchen welchem ist sind war wurde wurden hat haben hiess heisst man sich nicht auch als bei aus nach über um durch es sie er ihr ihre sein seine wird viele ungefähr".split())
 def words(t): return {w for w in re.findall(r"[a-zäöüß0-9]+", t.lower().replace("**", "")) if w not in STOP and len(w) > 2}
 def key(a):

@@ -4,17 +4,9 @@
 ---
 Aus der **Teepflanze** (Camellia sinensis).
 ===
-**Wie heisst die Käsespezialität aus Griechenland aus Schafsmilch?**
----
-**Feta**.
-===
 **Aus welchem Korn wird Pumpernickel gebacken?**
 ---
 Aus **Roggen**.
-===
-**Wie heisst der französische Käse mit blauem Schimmel, der mit Schafsmilch gemacht wird?**
----
-**Roquefort**.
 ===
 **Welche Frucht wird zu Rosinen getrocknet?**
 ---
@@ -28,17 +20,9 @@ Aus **Roggen**.
 ---
 **Gelatine**.
 ===
-**Wie heisst die Sauce aus Basilikum, Pinienkernen, Parmesan und Olivenöl?**
----
-**Pesto**.
-===
 **Wie heisst der Schweizer Kräuterlikör aus dem Kanton Appenzell?**
 ---
 **Appenzeller Alpenbitter**.
-===
-**Welches Gemüse ist die Hauptzutat von Ratatouille?**
----
-**Auberginen, Zucchini und Tomaten**.
 ===
 **Aus welchem Land stammt die Pasta Carbonara?**
 ---

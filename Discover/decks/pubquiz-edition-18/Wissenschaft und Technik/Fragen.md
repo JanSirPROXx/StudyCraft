@@ -36,10 +36,6 @@ Ein **Gen**.
 ---
 **Kosmologie**.
 ===
-**Welche Einheit misst die Lautstärke?**
----
-**Dezibel**.
-===
 **Wie heisst der Wissenschaftler, der das Periodensystem 1869 entwarf?**
 ---
 **Dmitri Mendelejew**.

@@ -8,10 +8,6 @@ Die **Pyrenäen**.
 ---
 **Köln**.
 ===
-**Wie heisst der Fluss, der durch Prag fliesst?**
----
-Die **Moldau**.
-===
 **Welches Grossherzogtum liegt zwischen Frankreich, Belgien und Deutschland?**
 ---
 **Luxemburg**.
@@ -19,10 +15,6 @@ Die **Moldau**.
 **Welche zwei Kantone grenzen an den Bodensee?**
 ---
 **Thurgau** und **St. Gallen**.
-===
-**Welches Land hat Sofia als Hauptstadt?**
----
-**Bulgarien**.
 ===
 **Welcher See ist der grösste, der ganz in Deutschland liegt?**
 ---
@@ -32,17 +24,9 @@ Die **Müritz** in Mecklenburg.
 ---
 Das **Mittelmeer**.
 ===
-**Welcher Fluss fliesst durch Budapest?**
----
-Die **Donau**.
-===
 **Welcher Fluss ist der Hauptzufluss des Bodensees?**
 ---
 Der **Alpenrhein**.
-===
-**Welche Meerenge trennt Asien und Nordamerika?**
----
-Die **Beringstrasse**.
 ===
 **Welche Stadt liegt am Fuss des Vesuvs?**
 ---

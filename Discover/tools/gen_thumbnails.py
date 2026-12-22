@@ -119,9 +119,11 @@ def switzerland(polys_admin1):
     save(img, "schweiz-allgemeinwissen")
 
 
-def persons(deck="famous-persons", title="Famous Persons", colors=((53, 28, 96), (18, 12, 44))):
+def persons(deck="famous-persons", title="Famous Persons", colors=((53, 28, 96), (18, 12, 44)), cover=None):
     files = sorted(glob.glob(os.path.join(DECKS, deck, "Bilder", "*.jpg")))
     random.Random(7).shuffle(files)
+    if cover:  # hand-picked file names
+        files = [os.path.join(DECKS, deck, "Bilder", name) for name in cover]
     img = gradient(*colors)
     d = ImageDraw.Draw(img, "RGBA")
     for _ in range(40):  # confetti dots
@@ -297,6 +299,27 @@ def history_deck():
     save(img, "geschichte-und-erfindungen")
 
 
+def aha_deck():
+    img = gradient((255, 176, 46), (226, 62, 87))
+    d = ImageDraw.Draw(img, "RGBA")
+    rnd = random.Random(11)
+    for _ in range(26):  # rays and sparks around the exclamation mark
+        x, y, r = rnd.randint(0, TW), rnd.randint(0, TH), rnd.randint(6, 26)
+        d.ellipse([x - r, y - r, x + r, y + r], fill=(255, 255, 255, rnd.randint(20, 55)))
+    cx, cy = 600, 190
+    for i in range(16):
+        a = i * math.pi / 8
+        d.line([(cx + 120 * math.cos(a), cy + 120 * math.sin(a)), (cx + 190 * math.cos(a), cy + 190 * math.sin(a))], fill=(255, 255, 255, 120), width=7)
+    d.ellipse([cx - 100, cy - 100, cx + 100, cy + 100], fill=(255, 255, 255, 235))
+    f = font(BOLD, 190)
+    d.text((cx - 28, cy - 128), "!", font=f, fill=(226, 62, 87))
+    img = banner(img, 190, (90, 12, 40))
+    d = ImageDraw.Draw(img)
+    text_shadow(d, (36, TH - 112), "Aha!", font(BOLD, 74), (255, 255, 255))
+    text_shadow(d, (38, TH - 44), "Mythen, Rätsel, Reihenfolgen", font(BOLD, 28), (255, 224, 150), offset=2)
+    save(img, "aha")
+
+
 def economics_deck():
     img = gradient((6, 40, 36), (4, 14, 20))
     d = ImageDraw.Draw(img, "RGBA")
@@ -380,6 +403,8 @@ if __name__ == "__main__":
         history_deck()
     if not only or "economics" in only:
         economics_deck()
+    if not only or "aha" in only:
+        aha_deck()
     if not only or "pubquiz" in only:
         import glob
         nums = sorted(int(a) for a in only if a.isdigit())

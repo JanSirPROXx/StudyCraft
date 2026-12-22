@@ -8,10 +8,6 @@
 ---
 **Lara Gut-Behrami**.
 ===
-**Auf welchem Belag wird das Turnier von Roland-Garros gespielt?**
----
-Auf **Sand**.
-===
 **Wie viele Punkte bekommt der Sieger eines Formel-1-Rennens?**
 ---
 **25**.
@@ -35,10 +31,6 @@ Der **Circuit de Monaco** im Fürstentum.
 **Wie heisst die jährliche Auszeichnung der Zeitschrift „France Football“ für den besten Fussballer?**
 ---
 Der **Ballon d’Or**.
-===
-**Wer hält den 100-m-Weltrekord mit 9,58 Sekunden?**
----
-**Usain Bolt**.
 ===
 **Wie heisst die Trophäe der nordamerikanischen Eishockeyliga NHL?**
 ---

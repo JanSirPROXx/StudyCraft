@@ -16,10 +16,6 @@ Bei **Morgarten**.
 ---
 Der **Zweite Weltkrieg** mit dem Überfall auf Polen.
 ===
-**Wer wurde 1206 zum Herrscher aller Mongolen ausgerufen?**
----
-**Dschingis Khan**.
-===
 **Welche Expedition umsegelte 1519 bis 1522 erstmals die Erde?**
 ---
 Die von **Ferdinand Magellan**.
@@ -28,21 +24,9 @@ Die von **Ferdinand Magellan**.
 ---
 **Uri, Schwyz und Unterwalden**.
 ===
-**Welcher französische König wurde der „Sonnenkönig“ genannt?**
----
-**Ludwig XIV.**
-===
-**Wer wurde 1963 in Dallas erschossen?**
----
-**John F. Kennedy**.
-===
 **Wie hiess die Frau des ägyptischen Pharaos Echnaton, deren Büste berühmt ist?**
 ---
 **Nofretete**.
-===
-**Welcher Pharao liess die Cheops-Pyramide bauen?**
----
-**Cheops** (Chufu).
 ===
 **Welcher Seefahrer erreichte 1498 auf dem Seeweg Indien?**
 ---

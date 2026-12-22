@@ -8,10 +8,6 @@
 ---
 **Vier Jahre**.
 ===
-**Wie viele Nationalratssitze gibt es?**
----
-**200**.
-===
 **Wie lange dauert ein Flug von Zürich nach London ungefähr?**
 ---
 Rund **1 Stunde 40 Minuten**.
@@ -19,10 +15,6 @@ Rund **1 Stunde 40 Minuten**.
 **Wie viele Kilogramm Käse isst eine Person in der Schweiz im Jahr ungefähr?**
 ---
 Rund **22 kg**.
-===
-**Wie viele Einwohner hat Tokio mit Umland ungefähr?**
----
-Rund **37 Millionen**.
 ===
 **Wie gross ist ein Hektar?**
 ---

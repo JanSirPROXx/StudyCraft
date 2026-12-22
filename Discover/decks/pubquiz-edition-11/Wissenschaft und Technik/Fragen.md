@@ -4,10 +4,6 @@
 ---
 **Johannes Kepler**.
 ===
-**Welche physikalische Grösse misst man in Pascal?**
----
-Den **Druck**.
-===
 **Wie heisst der grosse Teilchenbeschleuniger am CERN bei Genf?**
 ---
 Der **LHC** (Large Hadron Collider).
@@ -31,10 +27,6 @@ In **Watt**.
 **Auf welchem Planeten steht der Olympus Mons, der höchste Vulkan des Sonnensystems?**
 ---
 Auf dem **Mars**.
-===
-**Wie nennt man den direkten Übergang vom festen in den gasförmigen Zustand?**
----
-**Sublimation**.
 ===
 **Welches Hormon schütten die Nebennieren bei Stress aus und beschleunigt den Puls?**
 ---

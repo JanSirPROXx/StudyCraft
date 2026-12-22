@@ -20,10 +20,6 @@ In **Nyon**.
 ---
 **Friedrich Schiller**.
 ===
-**Wer komponierte das Ballett „Schwanensee“?**
----
-**Pjotr Tschaikowski**.
-===
 **Welche Zeichentrickfigur lebt in Bikini Bottom?**
 ---
 **SpongeBob Schwammkopf**.
@@ -31,10 +27,6 @@ In **Nyon**.
 **Wer komponierte die Musik zu „Peer Gynt“?**
 ---
 **Edvard Grieg**.
-===
-**In welchem Star-Wars-Film erfährt Luke die Wahrheit über seinen Vater?**
----
-In **Das Imperium schlägt zurück**.
 ===
 **Welche Band veröffentlichte 1977 das Album „Rumours“?**
 ---

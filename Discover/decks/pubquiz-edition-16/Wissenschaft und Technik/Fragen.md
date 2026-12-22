@@ -1,9 +1,5 @@
 @studyCraft_List
 
-**Welcher Planet hat die Monde Phobos und Deimos?**
----
-Der **Mars**.
-===
 **Welche Stadt beherbergt das Forschungszentrum CERN?**
 ---
 **Genf**.
@@ -24,10 +20,6 @@ Das **Atom**.
 ---
 Die **Magnetresonanztomographie** (MRT).
 ===
-**Wer entwickelte 1876 das erste praktisch nutzbare Telefon?**
----
-**Alexander Graham Bell**.
-===
 **Wie heisst das Teleskop, das seit 1990 die Erde umkreist?**
 ---
 Das **Hubble-Weltraumteleskop**.
@@ -39,7 +31,3 @@ Das **Hubble-Weltraumteleskop**.
 **Wie heisst das schwerste Element mit der Ordnungszahl 118?**
 ---
 **Oganesson**.
-===
-**Welche Blutgruppe gilt als Universalspender?**
----
-**Null negativ**.

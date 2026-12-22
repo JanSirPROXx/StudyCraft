@@ -1,0 +1,22 @@
+{
+  "title": "Das Periodensystem",
+  "subtitle": "Alle 118 Elemente und wo sie dir begegnen",
+  "description": "Alle 118 chemischen Elemente: Vorne siehst du Symbol, Ordnungszahl und den Platz in der Tabelle, hinten stehen der Name, woher er kommt und wo das Element im Alltag steckt. Dazu 15 Fragen rund um die Tabelle selbst.",
+  "tags": [
+    "Chemie",
+    "Elemente",
+    "Periodensystem",
+    "Wissenschaft",
+    "Lernen"
+  ],
+  "categories": [
+    "wissenschaft"
+  ],
+  "featured": true,
+  "language": "de",
+  "folderName": "Das Periodensystem",
+  "thumbnail": "thumbnail.jpg",
+  "revision": 1,
+  "added": "2026-12-19",
+  "order": 42
+}

@@ -1,9 +1,5 @@
 @studyCraft_List
 
-**Wie nennt man eine Redewendung, die nicht wörtlich zu verstehen ist?**
----
-Eine **Redensart** (Idiom).
-===
 **Wie nennt man ein Wort, das an die Stelle eines Nomens tritt, wie „er“ oder „sie“?**
 ---
 **Pronomen**.
@@ -28,17 +24,9 @@ Die **französischsprachige Schweiz**.
 ---
 **Kompositum**.
 ===
-**Wie heisst der Plural von „Lexikon“?**
----
-**Lexika**.
-===
 **Wie nennt man ein Wort mit gleicher Schreibung, aber verschiedener Aussprache und Bedeutung, wie „Modern“?**
 ---
 **Heteronym**.
-===
-**Welche Sprache nutzt die Schriftzeichen Hiragana und Katakana?**
----
-**Japanisch**.
 ===
 **Wie nennt man die Mehrzahl von „Praxis“?**
 ---

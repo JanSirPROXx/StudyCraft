@@ -8,14 +8,6 @@
 ---
 **Johann Wolfgang von Goethe**.
 ===
-**Welche Stadt ist der Austragungsort des Filmfestivals im Tessin?**
----
-**Locarno**.
-===
-**Wer spielte den Joker in „The Dark Knight“?**
----
-**Heath Ledger**.
-===
 **Wie heisst die Hauptfigur in „Der Alchimist“ von Paulo Coelho?**
 ---
 Der Hirtenjunge **Santiago**.
@@ -39,7 +31,3 @@ Der Hirtenjunge **Santiago**.
 **Welcher Rapper veröffentlichte das Album „The Marshall Mathers LP“?**
 ---
 **Eminem**.
-===
-**Welcher Autor schrieb „Die Verwandlung“, in der sich Gregor Samsa in einen Käfer verwandelt?**
----
-**Franz Kafka**.

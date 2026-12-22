@@ -8,10 +8,6 @@
 ---
 Einen **Nominalsatz**.
 ===
-**Wie nennt man die Ableitung eines Wortes aus seiner Herkunft?**
----
-**Etymologie**.
-===
 **Wie lautet die Abkürzung für „et cetera“?**
 ---
 **etc.**
@@ -19,10 +15,6 @@ Einen **Nominalsatz**.
 **Wie sagt man „Hallo“ auf Japanisch?**
 ---
 **Konnichiwa**.
-===
-**Wie nennt man ein Wort, das aus den Anfangsbuchstaben besteht, wie „NATO“?**
----
-Ein **Akronym**.
 ===
 **Wie lautet die Mehrzahl von „Museum“?**
 ---

@@ -43,7 +43,3 @@ In **San Francisco**.
 **Welches Land hat die Hauptstadt Kopenhagen?**
 ---
 **Dänemark**.
-===
-**Welches Land hat die Hauptstadt Nairobi?**
----
-**Kenia**.
